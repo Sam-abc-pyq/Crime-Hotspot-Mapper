@@ -1,0 +1,701 @@
+incident_id,date,crime_type,latitude,longitude,description,state,city,year,incident_count
+1a08851e-9056-4470-9271-a74d161df2cf,2023-06-03,Fraud,14.457363,86.159661,"Fraud reported in Mysore, Karnataka. Estimated 222 incidents.",Karnataka,Mysore,2017,222
+7f79f7cf-b86a-4c15-8c16-55b8308e5513,2021-06-22,Kidnapping,18.387744,72.932055,"Kidnapping reported in Bangalore, Karnataka. Estimated 1080 incidents.",Karnataka,Bangalore,2016,1080
+07338765-f864-4f03-8675-8a1283e62d00,2020-11-01,Fraud,14.46292,84.039564,"Fraud reported in Salem, Tamil Nadu. Estimated 1099 incidents.",Tamil Nadu,Salem,2021,1099
+4fd685c5-08e0-4e85-8ccc-773eb9418f10,2022-07-11,Drug Trafficking,8.797403,83.495319,"Drug Trafficking reported in Chennai, Tamil Nadu. Estimated 1273 incidents.",Tamil Nadu,Chennai,2016,1273
+0c05e0b9-8c0f-4517-8c5f-d74481fcd3f1,2020-01-19,Robbery,22.456908,76.980786,"Robbery reported in Hubli, Karnataka. Estimated 1806 incidents.",Karnataka,Hubli,2017,1806
+02b280f7-025b-42ff-a2b1-3e9596a4fd82,2015-04-27,Drug Trafficking,26.632579,95.625556,"Drug Trafficking reported in Pune, Maharashtra. Estimated 1527 incidents.",Maharashtra,Pune,2019,1527
+4e619ec0-2d25-4bba-b7cc-fa27a24b3609,2019-07-15,Assault,32.604485,76.91526,"Assault reported in Chennai, Tamil Nadu. Estimated 1519 incidents.",Tamil Nadu,Chennai,2021,1519
+1e7c7348-cff8-485b-a65c-562d81225216,2024-02-09,Drug Trafficking,28.669715,90.278027,"Drug Trafficking reported in Patna, Bihar. Estimated 109 incidents.",Bihar,Patna,2024,109
+c74a7780-0dd1-426d-87e5-5ab5d32eeff3,2024-05-27,Domestic Violence,27.636021,90.157722,"Domestic Violence reported in Trichy, Tamil Nadu. Estimated 772 incidents.",Tamil Nadu,Trichy,2024,772
+b12da31d-40f5-4d6c-ad36-83917a918060,2018-01-15,Drug Trafficking,11.476094,91.928653,"Drug Trafficking reported in Agra, Uttar Pradesh. Estimated 1421 incidents.",Uttar Pradesh,Agra,2019,1421
+d583f689-eb43-41e6-b174-c9db8d6d4c4e,2021-12-14,Assault,17.086494,72.509348,"Assault reported in Ahmedabad, Gujarat. Estimated 447 incidents.",Gujarat,Ahmedabad,2023,447
+fcc17956-212c-4b9a-bebe-9382c883d159,2017-05-20,Drug Trafficking,22.731349,72.093183,"Drug Trafficking reported in Nashik, Maharashtra. Estimated 1951 incidents.",Maharashtra,Nashik,2020,1951
+8980b70a-5221-49d4-ba19-da5c51732fa5,2023-06-01,Domestic Violence,13.890176,85.70707,"Domestic Violence reported in Lucknow, Uttar Pradesh. Estimated 1230 incidents.",Uttar Pradesh,Lucknow,2021,1230
+3270b5f6-14b6-4efd-b2cd-f97ef57fcd81,2024-03-20,Assault,13.294098,94.778242,"Assault reported in Varanasi, Uttar Pradesh. Estimated 318 incidents.",Uttar Pradesh,Varanasi,2016,318
+145c31e6-8c02-4c02-92ba-5bbbe4a2b782,2023-04-20,Drug Trafficking,28.028513,72.869097,"Drug Trafficking reported in Hubli, Karnataka. Estimated 252 incidents.",Karnataka,Hubli,2021,252
+f92927f7-e6f9-4825-889a-49110d05df39,2019-05-26,Drug Trafficking,9.830878,72.15635,"Drug Trafficking reported in Bhagalpur, Bihar. Estimated 773 incidents.",Bihar,Bhagalpur,2016,773
+6cebe881-af5d-4137-a25c-008c3f1e4918,2022-08-18,Murder,24.32165,83.696498,"Murder reported in Thane, Maharashtra. Estimated 518 incidents.",Maharashtra,Thane,2020,518
+df2230aa-5f8b-4b89-a116-274d7249dde4,2019-01-14,Robbery,12.975732,69.747265,"Robbery reported in Madurai, Tamil Nadu. Estimated 1995 incidents.",Tamil Nadu,Madurai,2023,1995
+b7f855e6-2bc1-41fb-8f1b-38094de100a4,2018-09-11,Robbery,12.801506,93.883228,"Robbery reported in Karol Bagh, Delhi. Estimated 1555 incidents.",Delhi,Karol Bagh,2017,1555
+6df1ee30-dbb8-40cc-8c8c-2db24461c254,2024-09-08,Domestic Violence,26.2274,83.016241,"Domestic Violence reported in Darbhanga, Bihar. Estimated 1603 incidents.",Bihar,Darbhanga,2015,1603
+18585e79-05dd-48d0-b45c-89fa4c43f1eb,2024-04-11,Cyber Crime,16.004136,71.974491,"Cyber Crime reported in Durgapur, West Bengal. Estimated 1278 incidents.",West Bengal,Durgapur,2018,1278
+8318522b-0b63-447f-a60b-694037d855db,2017-12-28,Robbery,33.172461,82.984993,"Robbery reported in Nashik, Maharashtra. Estimated 1174 incidents.",Maharashtra,Nashik,2020,1174
+3b620e94-a2d5-4c2b-8cfa-f9b579664573,2021-10-26,Drug Trafficking,28.099656,80.75629,"Drug Trafficking reported in Darbhanga, Bihar. Estimated 1209 incidents.",Bihar,Darbhanga,2016,1209
+2e927da9-0bae-4e15-a34a-a82e7f16dff0,2018-08-04,Kidnapping,15.57023,83.693795,"Kidnapping reported in Salem, Tamil Nadu. Estimated 1183 incidents.",Tamil Nadu,Salem,2022,1183
+461fc657-7f84-44fe-8e00-995b3f8f3571,2019-09-21,Fraud,11.883765,76.838458,"Fraud reported in Pune, Maharashtra. Estimated 870 incidents.",Maharashtra,Pune,2017,870
+5deb7c4a-733f-4ff7-8b66-fcaa5445d2de,2015-02-02,Assault,21.5622,74.411265,"Assault reported in Jodhpur, Rajasthan. Estimated 1161 incidents.",Rajasthan,Jodhpur,2022,1161
+c65e3561-5fe3-42a8-98d8-1120fe7e3795,2024-02-09,Cyber Crime,26.758939,83.326294,"Cyber Crime reported in Bhopal, Madhya Pradesh. Estimated 539 incidents.",Madhya Pradesh,Bhopal,2022,539
+51cb889b-0d21-4e68-bb58-bd91e6de3a22,2022-07-11,Cyber Crime,25.479691,95.287588,"Cyber Crime reported in Darbhanga, Bihar. Estimated 1264 incidents.",Bihar,Darbhanga,2022,1264
+838cf4f2-ed79-4798-a149-08361b9f68ee,2023-01-02,Domestic Violence,27.917887,82.285982,"Domestic Violence reported in Kolkata, West Bengal. Estimated 801 incidents.",West Bengal,Kolkata,2018,801
+a8e31230-270c-436d-89f8-58af57edfcf4,2020-01-22,Domestic Violence,12.048817,78.831566,"Domestic Violence reported in Ujjain, Madhya Pradesh. Estimated 1828 incidents.",Madhya Pradesh,Ujjain,2016,1828
+08af78bc-11e7-4421-b894-409aefbf5d64,2023-08-28,Cyber Crime,17.029025,70.937142,"Cyber Crime reported in Dwarka, Delhi. Estimated 1368 incidents.",Delhi,Dwarka,2023,1368
+d87f5222-6b99-4428-afa5-6687becfacf9,2021-12-20,Drug Trafficking,9.757407,91.411402,"Drug Trafficking reported in Dwarka, Delhi. Estimated 991 incidents.",Delhi,Dwarka,2018,991
+0525fa30-852e-41ba-a79e-9e1202af8095,2020-07-26,Murder,10.396653,93.63592,"Murder reported in Nashik, Maharashtra. Estimated 1070 incidents.",Maharashtra,Nashik,2021,1070
+ad6754e8-1bff-4884-a4cc-4fb434cb64eb,2019-03-21,Domestic Violence,8.678099,75.645166,"Domestic Violence reported in Kanpur, Uttar Pradesh. Estimated 877 incidents.",Uttar Pradesh,Kanpur,2018,877
+4114fbfd-2f3a-4a44-8024-4d8916bf622c,2017-03-01,Drug Trafficking,33.744621,81.272288,"Drug Trafficking reported in Bhagalpur, Bihar. Estimated 402 incidents.",Bihar,Bhagalpur,2017,402
+5c49557c-5057-447e-979c-950e2727f313,2019-01-10,Drug Trafficking,17.361203,90.109096,"Drug Trafficking reported in Gaya, Bihar. Estimated 1104 incidents.",Bihar,Gaya,2018,1104
+aff40489-0575-4bbf-9dfe-de1e4c1f137a,2019-07-22,Robbery,31.78707,86.08996,"Robbery reported in Kolkata, West Bengal. Estimated 1072 incidents.",West Bengal,Kolkata,2016,1072
+86aac59c-e4be-485b-ab4b-54bcb21b2c2e,2021-09-20,Murder,11.517041,74.888073,"Murder reported in Pune, Maharashtra. Estimated 1318 incidents.",Maharashtra,Pune,2019,1318
+07ebc840-8979-486e-9b65-567e4e19f590,2021-03-31,Cyber Crime,15.251344,76.66418,"Cyber Crime reported in Ujjain, Madhya Pradesh. Estimated 738 incidents.",Madhya Pradesh,Ujjain,2015,738
+94b7da40-683a-4755-969f-b3a13a4a8f1a,2016-12-04,Fraud,8.202442,82.196429,"Fraud reported in Saket, Delhi. Estimated 600 incidents.",Delhi,Saket,2022,600
+ca5e35b8-f875-4ae8-8da4-b6f84f351782,2019-03-17,Domestic Violence,25.409535,73.370145,"Domestic Violence reported in Mumbai, Maharashtra. Estimated 155 incidents.",Maharashtra,Mumbai,2015,155
+af910b0f-876f-4b11-ae15-bc55963d980b,2024-12-22,Cyber Crime,23.256523,81.303693,"Cyber Crime reported in Siliguri, West Bengal. Estimated 304 incidents.",West Bengal,Siliguri,2015,304
+ae1f3676-dbdf-4fac-8493-9a8906279bd7,2015-12-12,Drug Trafficking,9.971955,68.754948,"Drug Trafficking reported in Udaipur, Rajasthan. Estimated 1162 incidents.",Rajasthan,Udaipur,2024,1162
+209fb637-7a39-496f-a396-1477cff376a5,2016-05-29,Drug Trafficking,32.793562,86.530362,"Drug Trafficking reported in Siliguri, West Bengal. Estimated 1078 incidents.",West Bengal,Siliguri,2021,1078
+dd629541-9a24-4307-879b-54e96354ad52,2024-03-09,Drug Trafficking,11.721795,70.238051,"Drug Trafficking reported in Jaipur, Rajasthan. Estimated 255 incidents.",Rajasthan,Jaipur,2017,255
+66f66d21-a04a-4cd2-914e-0f6434b2d3ed,2015-12-21,Drug Trafficking,18.286346,69.608489,"Drug Trafficking reported in Howrah, West Bengal. Estimated 1237 incidents.",West Bengal,Howrah,2015,1237
+7323cd96-bf1c-4f76-8ec9-5de24759402e,2024-11-18,Drug Trafficking,18.299973,71.505712,"Drug Trafficking reported in Gwalior, Madhya Pradesh. Estimated 858 incidents.",Madhya Pradesh,Gwalior,2023,858
+6047861f-9a68-46a3-9b9b-499199e4e33f,2020-06-11,Kidnapping,25.713064,89.647528,"Kidnapping reported in Bangalore, Karnataka. Estimated 233 incidents.",Karnataka,Bangalore,2021,233
+9de92dee-2c9b-46c9-91fe-f2b171c229e9,2022-12-03,Kidnapping,30.769952,90.99997,"Kidnapping reported in Kolkata, West Bengal. Estimated 1649 incidents.",West Bengal,Kolkata,2019,1649
+07d20441-a162-4374-a3b5-439d5e9db4fe,2020-05-08,Assault,33.537709,80.164334,"Assault reported in Vadodara, Gujarat. Estimated 1710 incidents.",Gujarat,Vadodara,2023,1710
+3a621c69-eb88-44a9-a82a-10853c3e735f,2024-08-02,Robbery,13.287368,82.878594,"Robbery reported in Kanpur, Uttar Pradesh. Estimated 1296 incidents.",Uttar Pradesh,Kanpur,2017,1296
+83d48caa-b4df-4fbd-a849-bc40fbd2edec,2022-06-19,Kidnapping,30.321102,75.477242,"Kidnapping reported in Patna, Bihar. Estimated 195 incidents.",Bihar,Patna,2022,195
+4d4e696d-04d0-487d-ab05-e7c79587daff,2023-12-12,Cyber Crime,22.482188,73.222491,"Cyber Crime reported in Agra, Uttar Pradesh. Estimated 1941 incidents.",Uttar Pradesh,Agra,2017,1941
+4686ac1a-1721-4d39-b44e-5c4ce964cbe4,2016-06-01,Murder,29.786426,89.059461,"Murder reported in Mangalore, Karnataka. Estimated 605 incidents.",Karnataka,Mangalore,2022,605
+b19b22ca-39a5-472f-8c6c-c2ca52dc6982,2016-06-21,Domestic Violence,16.985157,88.144535,"Domestic Violence reported in Jaipur, Rajasthan. Estimated 1011 incidents.",Rajasthan,Jaipur,2022,1011
+9b11e18e-fd4b-41e2-99eb-1a5a4db266b6,2015-04-30,Fraud,17.86177,91.317928,"Fraud reported in Surat, Gujarat. Estimated 1611 incidents.",Gujarat,Surat,2023,1611
+abcf55fe-af1c-47c2-aadf-facde620094a,2022-07-27,Murder,31.35007,89.553506,"Murder reported in Saket, Delhi. Estimated 1800 incidents.",Delhi,Saket,2018,1800
+81a6771f-beab-4309-a886-383bf73d1b2c,2023-09-15,Kidnapping,15.354682,79.579587,"Kidnapping reported in Madurai, Tamil Nadu. Estimated 393 incidents.",Tamil Nadu,Madurai,2019,393
+acda2f61-803d-409a-8848-ffa7ac2c5de9,2019-03-13,Robbery,11.00007,75.822761,"Robbery reported in Lucknow, Uttar Pradesh. Estimated 347 incidents.",Uttar Pradesh,Lucknow,2022,347
+34093a06-a3b0-4f17-8bde-942861b76de7,2018-12-18,Murder,19.751934,72.374823,"Murder reported in Jodhpur, Rajasthan. Estimated 805 incidents.",Rajasthan,Jodhpur,2023,805
+6bd3348f-fb4a-4eac-92d3-a2c4bdef33ff,2015-12-06,Fraud,17.705573,95.042851,"Fraud reported in Lucknow, Uttar Pradesh. Estimated 1914 incidents.",Uttar Pradesh,Lucknow,2017,1914
+2e5087fe-b7e6-484c-8b48-35b9935e6d61,2024-02-18,Cyber Crime,24.429009,80.139251,"Cyber Crime reported in Bhavnagar, Gujarat. Estimated 872 incidents.",Gujarat,Bhavnagar,2020,872
+3b139327-bbbb-43ab-9f36-34354e1369ed,2015-03-21,Assault,30.410866,81.497745,"Assault reported in Darbhanga, Bihar. Estimated 720 incidents.",Bihar,Darbhanga,2016,720
+a969e22b-6d6d-4120-bfa9-3380705c5f88,2017-09-04,Murder,13.273133,76.236882,"Murder reported in Darbhanga, Bihar. Estimated 343 incidents.",Bihar,Darbhanga,2021,343
+dacedbcf-2c58-474c-a241-6c635c715b03,2023-02-15,Domestic Violence,23.146351,68.871031,"Domestic Violence reported in Hubli, Karnataka. Estimated 1063 incidents.",Karnataka,Hubli,2016,1063
+fc1aef5e-816b-4e68-8d63-c37082d3e4b4,2017-09-12,Fraud,34.642871,74.002576,"Fraud reported in Coimbatore, Tamil Nadu. Estimated 1896 incidents.",Tamil Nadu,Coimbatore,2016,1896
+2e7bc04e-deb8-4f47-9097-a1cbff18ac9c,2023-07-23,Fraud,17.963882,71.053843,"Fraud reported in Jodhpur, Rajasthan. Estimated 860 incidents.",Rajasthan,Jodhpur,2015,860
+5c75a9f2-7560-44c7-b7e5-728e1fa4c3fe,2016-08-04,Drug Trafficking,15.270978,94.294056,"Drug Trafficking reported in Madurai, Tamil Nadu. Estimated 1965 incidents.",Tamil Nadu,Madurai,2015,1965
+733e48a4-34e5-4e3b-9da5-e4ed364a3a2b,2021-02-24,Fraud,23.333983,89.357893,"Fraud reported in Rajkot, Gujarat. Estimated 1556 incidents.",Gujarat,Rajkot,2023,1556
+a1483f68-8baa-4d44-b5ca-349232e2d4cb,2023-03-21,Kidnapping,19.10062,85.237857,"Kidnapping reported in Durgapur, West Bengal. Estimated 1880 incidents.",West Bengal,Durgapur,2022,1880
+0592c392-0593-4a71-986d-e85ccea7640f,2019-11-02,Assault,21.523799,68.269976,"Assault reported in Jabalpur, Madhya Pradesh. Estimated 351 incidents.",Madhya Pradesh,Jabalpur,2019,351
+f38875d1-1900-453c-bad8-69a2ac1fd82e,2022-03-29,Assault,33.74356,94.058009,"Assault reported in Salem, Tamil Nadu. Estimated 1349 incidents.",Tamil Nadu,Salem,2021,1349
+644145f9-4dcf-4bf5-9933-fd01201c06f7,2024-03-06,Murder,13.616917,83.753125,"Murder reported in Lucknow, Uttar Pradesh. Estimated 1388 incidents.",Uttar Pradesh,Lucknow,2023,1388
+9bb161a8-1596-461b-8e54-82310371396c,2015-01-16,Drug Trafficking,32.895055,73.981258,"Drug Trafficking reported in Muzaffarpur, Bihar. Estimated 1798 incidents.",Bihar,Muzaffarpur,2018,1798
+0efea7ed-d046-460e-908d-3ea4c977c694,2018-04-23,Cyber Crime,28.807015,75.723796,"Cyber Crime reported in Bangalore, Karnataka. Estimated 89 incidents.",Karnataka,Bangalore,2023,89
+4cb7a934-e0f1-441f-832c-6c72ff8a4395,2020-07-28,Assault,31.631994,87.306775,"Assault reported in Hubli, Karnataka. Estimated 934 incidents.",Karnataka,Hubli,2021,934
+bca513af-502d-4fd6-9299-86bc026c7079,2017-11-11,Robbery,28.047062,81.026278,"Robbery reported in Saket, Delhi. Estimated 1157 incidents.",Delhi,Saket,2019,1157
+5f4e3293-5b5d-452f-8db2-9e9ceae13d0f,2019-08-16,Murder,26.291926,83.943703,"Murder reported in Jaipur, Rajasthan. Estimated 507 incidents.",Rajasthan,Jaipur,2018,507
+c3375c41-df4b-4f58-9346-5c22b23c1d30,2023-03-21,Assault,28.241007,96.883339,"Assault reported in New Delhi, Delhi. Estimated 934 incidents.",Delhi,New Delhi,2018,934
+908e2f15-aaa2-4262-9049-d231204210cf,2016-12-21,Fraud,8.08101,95.10415,"Fraud reported in Kanpur, Uttar Pradesh. Estimated 1816 incidents.",Uttar Pradesh,Kanpur,2018,1816
+1502ce13-12b7-48c2-904c-615bbda0af32,2024-03-07,Domestic Violence,23.600751,68.258278,"Domestic Violence reported in Asansol, West Bengal. Estimated 896 incidents.",West Bengal,Asansol,2024,896
+ab7d72d8-96a5-4914-9052-4e4421b03623,2016-12-04,Domestic Violence,20.34188,84.34955,"Domestic Violence reported in Muzaffarpur, Bihar. Estimated 1568 incidents.",Bihar,Muzaffarpur,2016,1568
+c94f6a96-f36e-4a0f-ad4c-8eeb1bb7d289,2024-04-25,Assault,11.618145,85.156563,"Assault reported in Nashik, Maharashtra. Estimated 661 incidents.",Maharashtra,Nashik,2015,661
+84ca9746-f8a2-4d56-8a7b-48cd6222908c,2015-01-26,Cyber Crime,29.399558,78.463056,"Cyber Crime reported in Udaipur, Rajasthan. Estimated 285 incidents.",Rajasthan,Udaipur,2015,285
+d73d5010-a7e5-4ceb-9f89-85a8a715941a,2023-04-29,Fraud,11.725692,76.803106,"Fraud reported in Udaipur, Rajasthan. Estimated 756 incidents.",Rajasthan,Udaipur,2021,756
+3cf8bc2a-e83d-48d3-9992-d3dc9d5565f5,2024-01-27,Drug Trafficking,33.301906,70.72528,"Drug Trafficking reported in Rohini, Delhi. Estimated 701 incidents.",Delhi,Rohini,2021,701
+de806ae1-ddb1-445f-921f-d24016744d22,2021-11-03,Fraud,34.791842,78.737759,"Fraud reported in Dwarka, Delhi. Estimated 1272 incidents.",Delhi,Dwarka,2022,1272
+7bacf664-9aa7-49ca-89cd-bc144e48ba41,2015-06-22,Murder,14.29495,75.62071,"Murder reported in Mysore, Karnataka. Estimated 1412 incidents.",Karnataka,Mysore,2016,1412
+2667c4d5-2980-49cb-ada9-b3d314d309f9,2019-12-24,Drug Trafficking,15.806454,83.494986,"Drug Trafficking reported in Siliguri, West Bengal. Estimated 859 incidents.",West Bengal,Siliguri,2015,859
+7a979754-5735-4b1d-9f63-0160ab300674,2021-05-25,Robbery,34.128029,83.757078,"Robbery reported in New Delhi, Delhi. Estimated 1223 incidents.",Delhi,New Delhi,2018,1223
+4ab20fe8-1fee-4b19-ae91-fc0544dca658,2018-02-26,Fraud,15.019989,95.659091,"Fraud reported in Durgapur, West Bengal. Estimated 1030 incidents.",West Bengal,Durgapur,2020,1030
+4495cf80-2978-48d2-b65b-04b8039a5e6e,2024-09-24,Kidnapping,31.979285,75.17433,"Kidnapping reported in Surat, Gujarat. Estimated 1115 incidents.",Gujarat,Surat,2024,1115
+00513f6f-9271-4bb5-be6c-19db5b91ce24,2020-10-16,Domestic Violence,31.633173,89.360514,"Domestic Violence reported in Bhagalpur, Bihar. Estimated 72 incidents.",Bihar,Bhagalpur,2016,72
+4c7b5963-341e-4205-bd7c-0af5302afe7d,2019-12-23,Cyber Crime,13.75441,93.038698,"Cyber Crime reported in New Delhi, Delhi. Estimated 1533 incidents.",Delhi,New Delhi,2017,1533
+35508f03-edae-4441-a997-58008d8a93e3,2017-08-15,Kidnapping,14.04725,95.428557,"Kidnapping reported in Surat, Gujarat. Estimated 1528 incidents.",Gujarat,Surat,2018,1528
+d5371ed5-d070-43af-a240-d52b33a05258,2019-11-02,Assault,17.308148,86.635507,"Assault reported in Patna, Bihar. Estimated 564 incidents.",Bihar,Patna,2019,564
+3419b1f1-a3dd-4d42-8473-991b66267329,2022-06-26,Murder,16.254318,78.622436,"Murder reported in Gwalior, Madhya Pradesh. Estimated 788 incidents.",Madhya Pradesh,Gwalior,2023,788
+95913166-4453-487e-a741-5c7eb569c5c0,2019-06-12,Assault,9.226949,88.034737,"Assault reported in Karol Bagh, Delhi. Estimated 1368 incidents.",Delhi,Karol Bagh,2016,1368
+84925400-897d-45d9-bdb8-1d59a521a694,2018-12-07,Robbery,34.298933,95.791281,"Robbery reported in New Delhi, Delhi. Estimated 1719 incidents.",Delhi,New Delhi,2022,1719
+e6a4e3f3-f79c-4fde-82b8-cd1b6df90a96,2016-11-04,Robbery,21.876289,78.680356,"Robbery reported in Coimbatore, Tamil Nadu. Estimated 1369 incidents.",Tamil Nadu,Coimbatore,2019,1369
+2b4f95b2-d9e0-4f4a-a4d9-9165d23bc6f8,2021-05-14,Cyber Crime,32.181834,93.63182,"Cyber Crime reported in Karol Bagh, Delhi. Estimated 598 incidents.",Delhi,Karol Bagh,2023,598
+e71f2ef2-cdf0-4b30-9752-e6c201b87616,2019-06-03,Assault,33.282047,84.821592,"Assault reported in Hubli, Karnataka. Estimated 1923 incidents.",Karnataka,Hubli,2020,1923
+e5def963-cc34-4c81-b1b4-ebf74eae4bf8,2019-11-26,Drug Trafficking,16.666917,79.451742,"Drug Trafficking reported in Surat, Gujarat. Estimated 1763 incidents.",Gujarat,Surat,2020,1763
+b9caf231-8a15-434b-9689-6ef3538c8f58,2016-07-23,Domestic Violence,34.093471,86.620736,"Domestic Violence reported in Bhavnagar, Gujarat. Estimated 707 incidents.",Gujarat,Bhavnagar,2023,707
+2acc469a-1402-4594-be2a-f6c6fd49c472,2016-06-29,Drug Trafficking,12.779737,72.050555,"Drug Trafficking reported in Belgaum, Karnataka. Estimated 1990 incidents.",Karnataka,Belgaum,2023,1990
+8dbbb414-f392-4bdd-90d1-2f07e495fd12,2022-08-18,Cyber Crime,23.991986,90.177404,"Cyber Crime reported in Durgapur, West Bengal. Estimated 333 incidents.",West Bengal,Durgapur,2015,333
+f226298c-2547-4037-8ad7-c530f214dd23,2024-09-24,Kidnapping,20.657144,68.738633,"Kidnapping reported in Ajmer, Rajasthan. Estimated 1193 incidents.",Rajasthan,Ajmer,2017,1193
+72451331-3b09-47b8-a273-c2d56561d31b,2022-06-11,Assault,18.760643,94.487215,"Assault reported in Udaipur, Rajasthan. Estimated 1617 incidents.",Rajasthan,Udaipur,2022,1617
+a62ef20b-025e-4b83-b0dd-6663d9a4ecf1,2021-07-01,Drug Trafficking,10.073176,80.012024,"Drug Trafficking reported in Saket, Delhi. Estimated 1619 incidents.",Delhi,Saket,2016,1619
+647a6550-2fb9-4da8-b7ac-d34f6a7ed6ea,2015-11-06,Fraud,11.541043,94.211816,"Fraud reported in Durgapur, West Bengal. Estimated 1869 incidents.",West Bengal,Durgapur,2023,1869
+f05f12b6-c009-4b5a-a474-3947eb56c0b7,2015-09-06,Robbery,18.144202,77.659026,"Robbery reported in Asansol, West Bengal. Estimated 813 incidents.",West Bengal,Asansol,2017,813
+a8d792ab-2500-4546-9143-bbae87c868f7,2019-02-17,Murder,16.548333,77.452615,"Murder reported in Dwarka, Delhi. Estimated 719 incidents.",Delhi,Dwarka,2023,719
+b8737080-9cc4-4aaa-a44b-1d5e91fad81e,2020-05-30,Drug Trafficking,25.027947,96.815454,"Drug Trafficking reported in Kota, Rajasthan. Estimated 1311 incidents.",Rajasthan,Kota,2023,1311
+a42e8ff4-b8ba-479a-9b31-2e634971ed60,2020-02-16,Kidnapping,21.62674,71.774606,"Kidnapping reported in Jodhpur, Rajasthan. Estimated 622 incidents.",Rajasthan,Jodhpur,2018,622
+4b993a7a-84f8-4678-8d1b-6bb1ce0d9798,2016-11-24,Fraud,29.698557,87.794443,"Fraud reported in Vadodara, Gujarat. Estimated 550 incidents.",Gujarat,Vadodara,2016,550
+120745f0-38cc-49ef-81dd-0402d3b5bc1e,2022-11-19,Murder,8.656383,68.089415,"Murder reported in Rajkot, Gujarat. Estimated 1488 incidents.",Gujarat,Rajkot,2017,1488
+a26ce12e-18c6-4e7c-8df3-54824b3d0556,2015-06-10,Murder,22.160263,78.049566,"Murder reported in Jaipur, Rajasthan. Estimated 683 incidents.",Rajasthan,Jaipur,2023,683
+7ea6989a-74a8-4614-838e-ab2852fb249a,2021-09-04,Domestic Violence,24.425455,96.744659,"Domestic Violence reported in Kolkata, West Bengal. Estimated 785 incidents.",West Bengal,Kolkata,2017,785
+bf2b6a0e-e8e4-4004-b92b-0c34bbe2ebe7,2024-11-26,Kidnapping,14.395828,91.709333,"Kidnapping reported in Mysore, Karnataka. Estimated 116 incidents.",Karnataka,Mysore,2017,116
+9a97a30d-5391-4c2e-882c-b08dcf8d15d9,2023-04-24,Murder,26.925493,83.894344,"Murder reported in Patna, Bihar. Estimated 631 incidents.",Bihar,Patna,2020,631
+b5333df3-9061-406f-ad68-57cbd4816865,2024-11-21,Robbery,33.015542,68.004011,"Robbery reported in Varanasi, Uttar Pradesh. Estimated 1769 incidents.",Uttar Pradesh,Varanasi,2016,1769
+50c8ab8e-4586-4a38-ae6f-dc363e3f68cf,2020-05-10,Kidnapping,34.445214,94.998761,"Kidnapping reported in Kolkata, West Bengal. Estimated 1173 incidents.",West Bengal,Kolkata,2017,1173
+6d4e63f3-9304-4d65-acfc-0a691aea1463,2022-04-24,Fraud,11.234929,77.134624,"Fraud reported in Gaya, Bihar. Estimated 1831 incidents.",Bihar,Gaya,2024,1831
+4ff2056e-ab3b-4f9b-8e2a-8bb2fc5a53c1,2023-11-27,Assault,29.79673,84.610117,"Assault reported in Ahmedabad, Gujarat. Estimated 1520 incidents.",Gujarat,Ahmedabad,2024,1520
+268121bc-06ba-449b-93aa-54558f816d15,2020-05-20,Fraud,16.932923,69.062935,"Fraud reported in Patna, Bihar. Estimated 1150 incidents.",Bihar,Patna,2017,1150
+559310b8-c489-4a8b-856b-5dc077daceda,2017-04-18,Kidnapping,22.83081,93.817235,"Kidnapping reported in Rohini, Delhi. Estimated 1570 incidents.",Delhi,Rohini,2019,1570
+7bd08940-def1-426e-ab5d-216b2cba771c,2015-11-09,Cyber Crime,31.634725,94.191255,"Cyber Crime reported in Noida, Uttar Pradesh. Estimated 1151 incidents.",Uttar Pradesh,Noida,2022,1151
+ff183b72-2e5a-481e-8fca-adcc13153211,2019-05-17,Robbery,31.71899,80.317197,"Robbery reported in Bhagalpur, Bihar. Estimated 1701 incidents.",Bihar,Bhagalpur,2021,1701
+e0adf150-7af7-4c5a-bfc2-624ba24532f3,2020-08-04,Assault,33.905033,83.783796,"Assault reported in Lucknow, Uttar Pradesh. Estimated 1289 incidents.",Uttar Pradesh,Lucknow,2019,1289
+5896341a-c378-491f-88d8-9501edd0cfe2,2017-03-13,Kidnapping,28.878438,69.031798,"Kidnapping reported in Saket, Delhi. Estimated 297 incidents.",Delhi,Saket,2017,297
+b3f0e667-592d-417d-ba94-b4d339bdfcad,2022-12-08,Cyber Crime,10.461494,69.176952,"Cyber Crime reported in Thane, Maharashtra. Estimated 409 incidents.",Maharashtra,Thane,2024,409
+5c0d42aa-594b-4008-af6f-32deeeda49e1,2016-01-20,Domestic Violence,8.978669,92.462695,"Domestic Violence reported in Noida, Uttar Pradesh. Estimated 831 incidents.",Uttar Pradesh,Noida,2020,831
+cead5bdb-b3d2-44f7-b5d8-70f584608848,2019-04-13,Kidnapping,22.636887,72.299084,"Kidnapping reported in Jabalpur, Madhya Pradesh. Estimated 1126 incidents.",Madhya Pradesh,Jabalpur,2015,1126
+b324802f-9915-45cb-83cf-73434fc64e15,2015-06-27,Domestic Violence,29.290083,96.000408,"Domestic Violence reported in Varanasi, Uttar Pradesh. Estimated 1395 incidents.",Uttar Pradesh,Varanasi,2020,1395
+b4e46e87-bfb1-4a6c-88d8-5727e0eba540,2020-01-12,Cyber Crime,9.013919,95.969478,"Cyber Crime reported in Ahmedabad, Gujarat. Estimated 1043 incidents.",Gujarat,Ahmedabad,2018,1043
+a1c9ba08-2ed2-45a4-989c-0367b680fce9,2016-04-25,Cyber Crime,29.497921,85.954415,"Cyber Crime reported in Kolkata, West Bengal. Estimated 800 incidents.",West Bengal,Kolkata,2022,800
+0711c4bf-16b3-4e8c-b9a1-62ed559548dc,2022-03-15,Robbery,14.561638,87.687905,"Robbery reported in Jodhpur, Rajasthan. Estimated 1517 incidents.",Rajasthan,Jodhpur,2022,1517
+a854e122-243d-4b6e-a05a-191826b58a26,2021-06-23,Domestic Violence,30.932314,88.878371,"Domestic Violence reported in Mumbai, Maharashtra. Estimated 461 incidents.",Maharashtra,Mumbai,2022,461
+74d11e1f-bfad-42d9-9f49-96575e5ee5b4,2018-01-02,Domestic Violence,30.556517,86.348427,"Domestic Violence reported in Coimbatore, Tamil Nadu. Estimated 1894 incidents.",Tamil Nadu,Coimbatore,2020,1894
+2d00eb57-64de-4c51-831a-fd4d84b5ad53,2019-08-10,Cyber Crime,32.539548,81.758694,"Cyber Crime reported in Karol Bagh, Delhi. Estimated 1980 incidents.",Delhi,Karol Bagh,2018,1980
+53e7480e-3cde-47d9-b183-f4a8cfe5970e,2016-12-15,Domestic Violence,25.077609,95.319125,"Domestic Violence reported in Kanpur, Uttar Pradesh. Estimated 582 incidents.",Uttar Pradesh,Kanpur,2020,582
+df70a53f-6d9c-438a-b511-9c790bd1aa44,2018-01-13,Assault,26.300506,78.599437,"Assault reported in Saket, Delhi. Estimated 178 incidents.",Delhi,Saket,2022,178
+b3e26319-023b-4a4e-ab40-8d7bd13b8cb3,2024-10-06,Domestic Violence,25.010167,70.0854,"Domestic Violence reported in Belgaum, Karnataka. Estimated 1620 incidents.",Karnataka,Belgaum,2020,1620
+f724d7da-8e08-49be-bb61-0d4768f4fd0d,2024-03-24,Kidnapping,16.211836,81.981678,"Kidnapping reported in Asansol, West Bengal. Estimated 1389 incidents.",West Bengal,Asansol,2017,1389
+60549487-f743-40b3-97d9-f242a69a1101,2017-03-04,Kidnapping,13.898168,89.90037,"Kidnapping reported in Ujjain, Madhya Pradesh. Estimated 716 incidents.",Madhya Pradesh,Ujjain,2017,716
+405d3cb0-9eb3-480a-908e-141e385ffe65,2023-01-31,Domestic Violence,9.02906,71.049365,"Domestic Violence reported in Ajmer, Rajasthan. Estimated 1557 incidents.",Rajasthan,Ajmer,2021,1557
+bfa21b73-957c-46c8-911e-f9ae27699e5c,2023-03-23,Murder,16.260935,88.731455,"Murder reported in Mumbai, Maharashtra. Estimated 1445 incidents.",Maharashtra,Mumbai,2021,1445
+2db8344b-c45c-468b-a602-9d76c8686740,2020-07-21,Domestic Violence,21.949724,83.351511,"Domestic Violence reported in Varanasi, Uttar Pradesh. Estimated 782 incidents.",Uttar Pradesh,Varanasi,2016,782
+ee8b33e8-1ee6-4416-acd1-5b3be1d63f75,2020-12-19,Kidnapping,16.212984,75.014644,"Kidnapping reported in Rohini, Delhi. Estimated 1397 incidents.",Delhi,Rohini,2021,1397
+5e5582d3-2e59-4194-a473-4a24391d7dab,2020-07-15,Drug Trafficking,30.215231,72.713161,"Drug Trafficking reported in Vadodara, Gujarat. Estimated 172 incidents.",Gujarat,Vadodara,2015,172
+b9eb8fec-0863-48e3-aee7-3107bb4215a8,2015-03-02,Robbery,22.803529,93.817279,"Robbery reported in Bhavnagar, Gujarat. Estimated 769 incidents.",Gujarat,Bhavnagar,2018,769
+fd56404e-a17a-4403-8ec4-d9cffab3d205,2018-07-18,Drug Trafficking,9.544484,81.9864,"Drug Trafficking reported in Ahmedabad, Gujarat. Estimated 1461 incidents.",Gujarat,Ahmedabad,2018,1461
+ffb45f2a-02a4-46c6-91a9-31d228eef4c4,2015-12-05,Domestic Violence,20.543388,81.166883,"Domestic Violence reported in Durgapur, West Bengal. Estimated 751 incidents.",West Bengal,Durgapur,2024,751
+4815a9ce-ad28-48b1-af99-7df23ae9b647,2017-04-17,Kidnapping,14.33829,80.946834,"Kidnapping reported in Muzaffarpur, Bihar. Estimated 1012 incidents.",Bihar,Muzaffarpur,2016,1012
+e4c77b8c-2214-46e8-9438-a0eb04dfc3f5,2017-01-16,Murder,18.388539,93.823986,"Murder reported in Mysore, Karnataka. Estimated 1590 incidents.",Karnataka,Mysore,2021,1590
+c8ac2b7b-5790-4d43-b70e-97f47f0c48e8,2016-05-31,Robbery,10.195665,95.318974,"Robbery reported in Patna, Bihar. Estimated 1948 incidents.",Bihar,Patna,2021,1948
+5027aab8-7815-48fc-9d82-8bd519905d5f,2020-06-06,Robbery,29.083666,82.75279,"Robbery reported in Saket, Delhi. Estimated 1102 incidents.",Delhi,Saket,2016,1102
+bbe446ce-ce99-4f87-badf-d8498c5cb453,2024-04-20,Drug Trafficking,22.760476,78.66261,"Drug Trafficking reported in Siliguri, West Bengal. Estimated 1623 incidents.",West Bengal,Siliguri,2020,1623
+eb444bef-4e24-4fe3-a79d-2ba73238ca9e,2022-01-05,Kidnapping,17.825419,80.075233,"Kidnapping reported in Ajmer, Rajasthan. Estimated 516 incidents.",Rajasthan,Ajmer,2023,516
+f51aae5a-c703-4aa9-8414-bb31740db4ed,2021-10-25,Domestic Violence,17.046488,82.255213,"Domestic Violence reported in New Delhi, Delhi. Estimated 217 incidents.",Delhi,New Delhi,2019,217
+8736aa38-de1e-4799-8f98-f9373e79100d,2021-04-03,Drug Trafficking,21.338765,94.519081,"Drug Trafficking reported in New Delhi, Delhi. Estimated 227 incidents.",Delhi,New Delhi,2020,227
+1196713f-d50e-4855-986a-07293a35522f,2016-12-14,Fraud,8.371831,77.195976,"Fraud reported in Dwarka, Delhi. Estimated 1645 incidents.",Delhi,Dwarka,2015,1645
+0434a027-0658-4963-b43e-5d3b6a09406f,2023-02-23,Assault,9.896729,79.487928,"Assault reported in Lucknow, Uttar Pradesh. Estimated 1910 incidents.",Uttar Pradesh,Lucknow,2021,1910
+7ed101af-02d2-42e1-8ecc-3a32e4463df3,2021-05-31,Robbery,18.760706,78.706514,"Robbery reported in Ujjain, Madhya Pradesh. Estimated 640 incidents.",Madhya Pradesh,Ujjain,2015,640
+201c79d8-bcd7-4cd0-8c3a-09a624de26e7,2016-01-05,Robbery,24.963045,68.247566,"Robbery reported in Nagpur, Maharashtra. Estimated 525 incidents.",Maharashtra,Nagpur,2023,525
+5992bb9c-4c74-4484-a1d4-beafda48af6c,2023-02-16,Domestic Violence,29.794423,68.358382,"Domestic Violence reported in Darbhanga, Bihar. Estimated 71 incidents.",Bihar,Darbhanga,2024,71
+93ae64b0-75ab-44ad-8f01-6afebf403f44,2023-10-02,Murder,16.193499,95.288313,"Murder reported in Kanpur, Uttar Pradesh. Estimated 256 incidents.",Uttar Pradesh,Kanpur,2016,256
+bef1e33d-ae82-4090-8808-ece1901c7366,2016-06-03,Murder,14.535054,95.644466,"Murder reported in Karol Bagh, Delhi. Estimated 468 incidents.",Delhi,Karol Bagh,2024,468
+c5b9363c-7dcf-42f2-b603-0ee0714bce02,2016-06-23,Drug Trafficking,21.726944,75.524326,"Drug Trafficking reported in Kota, Rajasthan. Estimated 63 incidents.",Rajasthan,Kota,2022,63
+5c9fe43a-57f1-42f5-9ea6-c18654be81ee,2016-11-04,Fraud,15.283942,76.26103,"Fraud reported in Rohini, Delhi. Estimated 1585 incidents.",Delhi,Rohini,2024,1585
+f72e0e01-e9cc-4237-8b6b-c87618ac13be,2023-02-27,Robbery,24.003147,77.343022,"Robbery reported in Rajkot, Gujarat. Estimated 855 incidents.",Gujarat,Rajkot,2017,855
+fbb951c1-af87-4c76-a5b6-18e43cc4e1f1,2015-11-09,Murder,20.205837,96.515,"Murder reported in Mumbai, Maharashtra. Estimated 1690 incidents.",Maharashtra,Mumbai,2024,1690
+0fd2a54f-c6d2-4481-a1c4-300174095eba,2021-10-06,Fraud,24.559207,96.279141,"Fraud reported in Nagpur, Maharashtra. Estimated 356 incidents.",Maharashtra,Nagpur,2016,356
+4e9c0ed9-f21a-4397-b1da-50f1704502e0,2022-05-06,Cyber Crime,12.469986,95.416903,"Cyber Crime reported in Mangalore, Karnataka. Estimated 1853 incidents.",Karnataka,Mangalore,2022,1853
+036a12a1-f6f8-40e0-a986-b9f70f8ec14c,2017-08-03,Kidnapping,25.278373,90.382582,"Kidnapping reported in Dwarka, Delhi. Estimated 737 incidents.",Delhi,Dwarka,2023,737
+181f7f54-64e2-4b9a-a75a-7977408e31b5,2016-12-24,Assault,12.254758,94.980593,"Assault reported in Darbhanga, Bihar. Estimated 1628 incidents.",Bihar,Darbhanga,2024,1628
+ec2509ba-b5af-43a5-8593-dbdb7a90023d,2023-10-05,Domestic Violence,27.218177,84.029188,"Domestic Violence reported in Bhopal, Madhya Pradesh. Estimated 430 incidents.",Madhya Pradesh,Bhopal,2018,430
+695ac2d2-5f36-4e74-89a9-c7b30aa8eea1,2020-11-09,Kidnapping,27.922186,71.728884,"Kidnapping reported in Kolkata, West Bengal. Estimated 1141 incidents.",West Bengal,Kolkata,2024,1141
+87e79bb7-df79-4654-b7a2-8dd9b9bafe5d,2020-06-23,Robbery,25.574452,79.677956,"Robbery reported in Darbhanga, Bihar. Estimated 971 incidents.",Bihar,Darbhanga,2024,971
+0e57cc4d-258d-4b59-ae94-3088ea332e90,2020-07-04,Assault,8.654701,84.621623,"Assault reported in Madurai, Tamil Nadu. Estimated 1933 incidents.",Tamil Nadu,Madurai,2015,1933
+c79d257b-c988-4147-a0eb-0a3f3a4ca9c9,2022-03-09,Domestic Violence,20.985476,83.606605,"Domestic Violence reported in Rohini, Delhi. Estimated 256 incidents.",Delhi,Rohini,2021,256
+9fe5921f-01c6-434f-8a49-c7bf77787b51,2021-07-31,Drug Trafficking,28.942471,69.687627,"Drug Trafficking reported in Varanasi, Uttar Pradesh. Estimated 434 incidents.",Uttar Pradesh,Varanasi,2015,434
+0bb4736c-7fbf-424a-a28b-0c6a5b94fac6,2016-09-13,Domestic Violence,21.219685,93.934011,"Domestic Violence reported in Patna, Bihar. Estimated 1819 incidents.",Bihar,Patna,2024,1819
+5b3f6e97-f83e-44b6-8785-5341f085e720,2015-04-28,Fraud,32.399647,92.704087,"Fraud reported in Bhavnagar, Gujarat. Estimated 816 incidents.",Gujarat,Bhavnagar,2017,816
+d4746964-5213-4ee8-8bd8-c9418213f959,2023-03-08,Kidnapping,29.281285,79.27357,"Kidnapping reported in Nashik, Maharashtra. Estimated 1270 incidents.",Maharashtra,Nashik,2024,1270
+732d26e7-7e46-471b-8f8a-33f65359bfe1,2017-12-25,Murder,26.949325,88.392513,"Murder reported in Agra, Uttar Pradesh. Estimated 1444 incidents.",Uttar Pradesh,Agra,2017,1444
+c7641470-ecb0-4148-a084-8d0a000e2e0b,2020-01-16,Cyber Crime,16.661719,69.586121,"Cyber Crime reported in Agra, Uttar Pradesh. Estimated 1929 incidents.",Uttar Pradesh,Agra,2016,1929
+0bc5bce6-c64a-49aa-9fe5-097ce4e3dbe8,2022-01-25,Domestic Violence,20.65703,79.657621,"Domestic Violence reported in Kolkata, West Bengal. Estimated 436 incidents.",West Bengal,Kolkata,2017,436
+29735c1c-5bf5-49ef-9742-0d5d10a645c2,2021-07-04,Assault,24.763192,90.328489,"Assault reported in Kota, Rajasthan. Estimated 1824 incidents.",Rajasthan,Kota,2021,1824
+8aa8ce54-6a5a-4985-bc2e-34ac3cdaf57f,2018-10-19,Domestic Violence,17.337624,75.930698,"Domestic Violence reported in New Delhi, Delhi. Estimated 723 incidents.",Delhi,New Delhi,2018,723
+14992af0-f3d2-4906-b7f1-a527a50aa5ff,2023-11-28,Kidnapping,9.080429,92.803596,"Kidnapping reported in Surat, Gujarat. Estimated 1915 incidents.",Gujarat,Surat,2018,1915
+cfff6edc-7f8b-46ff-9159-814aca2fc06f,2022-03-12,Drug Trafficking,20.731763,85.865485,"Drug Trafficking reported in Gwalior, Madhya Pradesh. Estimated 561 incidents.",Madhya Pradesh,Gwalior,2017,561
+c9e03756-f103-4e3d-a44d-f47a276de010,2023-01-25,Cyber Crime,11.722679,80.574535,"Cyber Crime reported in Karol Bagh, Delhi. Estimated 1581 incidents.",Delhi,Karol Bagh,2024,1581
+8c8dd1e6-6e12-4ce2-a8d1-d25a9ac8b540,2018-11-29,Cyber Crime,30.555787,88.878923,"Cyber Crime reported in Vadodara, Gujarat. Estimated 550 incidents.",Gujarat,Vadodara,2018,550
+7aad0332-fb15-4d01-8f5a-76d5841cfde1,2021-01-01,Assault,17.209622,81.035825,"Assault reported in Karol Bagh, Delhi. Estimated 464 incidents.",Delhi,Karol Bagh,2019,464
+df75e2ec-4e8d-43c8-acdd-fbc2dec1984d,2016-01-05,Murder,26.225175,93.039513,"Murder reported in Kanpur, Uttar Pradesh. Estimated 816 incidents.",Uttar Pradesh,Kanpur,2022,816
+3edadab6-9547-4de7-b5f0-ff183227d6dc,2017-05-12,Kidnapping,34.010098,80.139229,"Kidnapping reported in Darbhanga, Bihar. Estimated 926 incidents.",Bihar,Darbhanga,2021,926
+24166d60-e466-4f0a-ae99-034c5db4c2d7,2024-06-15,Robbery,9.679513,71.937032,"Robbery reported in Jaipur, Rajasthan. Estimated 1458 incidents.",Rajasthan,Jaipur,2022,1458
+8457130b-e40b-47d0-91b4-cacf7d5fefc6,2018-10-11,Drug Trafficking,8.759257,70.078183,"Drug Trafficking reported in Jodhpur, Rajasthan. Estimated 1908 incidents.",Rajasthan,Jodhpur,2018,1908
+3a9dbfce-3bef-4000-8798-556efe029a69,2020-09-16,Domestic Violence,8.582027,84.580565,"Domestic Violence reported in Mumbai, Maharashtra. Estimated 1612 incidents.",Maharashtra,Mumbai,2020,1612
+d09bf8f3-dd14-4273-ab3a-723fd782ee0d,2015-11-30,Kidnapping,27.389413,81.529522,"Kidnapping reported in Muzaffarpur, Bihar. Estimated 1807 incidents.",Bihar,Muzaffarpur,2019,1807
+ed668dcf-95a1-4e67-b724-4879bb066a7c,2024-10-19,Fraud,34.271645,94.576122,"Fraud reported in Nashik, Maharashtra. Estimated 960 incidents.",Maharashtra,Nashik,2020,960
+45013267-2890-4731-8b01-8bdf04f1eed8,2015-11-22,Fraud,20.462994,72.949517,"Fraud reported in Trichy, Tamil Nadu. Estimated 1590 incidents.",Tamil Nadu,Trichy,2024,1590
+124d6cbc-09df-460f-8ea9-2620ede9d829,2019-10-24,Fraud,17.090322,80.414336,"Fraud reported in Mumbai, Maharashtra. Estimated 1802 incidents.",Maharashtra,Mumbai,2015,1802
+291c6c43-1539-414f-8078-3f2ea92f2ee3,2017-02-17,Murder,8.052382,92.622611,"Murder reported in Thane, Maharashtra. Estimated 1386 incidents.",Maharashtra,Thane,2017,1386
+81e7f5a9-6398-42db-9ce2-f6cc8c4e7710,2016-07-28,Fraud,26.054869,69.1108,"Fraud reported in Darbhanga, Bihar. Estimated 1652 incidents.",Bihar,Darbhanga,2024,1652
+af7d7923-19d4-4d5e-9f4c-0e1c534aeb5f,2019-09-29,Robbery,18.835754,83.532523,"Robbery reported in Indore, Madhya Pradesh. Estimated 292 incidents.",Madhya Pradesh,Indore,2020,292
+c9a0f880-5c43-4218-b0e6-21fbf2d87722,2023-06-26,Murder,9.01044,81.387597,"Murder reported in Ahmedabad, Gujarat. Estimated 1226 incidents.",Gujarat,Ahmedabad,2021,1226
+4428350d-73b3-409e-bb66-f10db4b492bd,2019-03-31,Domestic Violence,24.533634,83.745243,"Domestic Violence reported in Durgapur, West Bengal. Estimated 1496 incidents.",West Bengal,Durgapur,2019,1496
+111a5573-a3c1-4f24-8095-0b16e581ac89,2017-08-15,Cyber Crime,16.117577,85.831384,"Cyber Crime reported in Chennai, Tamil Nadu. Estimated 1702 incidents.",Tamil Nadu,Chennai,2017,1702
+5b76cd99-91b4-4b14-ad6a-d338378f845f,2022-02-03,Drug Trafficking,30.955002,88.453909,"Drug Trafficking reported in Kota, Rajasthan. Estimated 1649 incidents.",Rajasthan,Kota,2015,1649
+074f34e9-d051-4c58-8597-e9f5baf6559e,2017-10-12,Robbery,34.881263,71.133809,"Robbery reported in Kolkata, West Bengal. Estimated 255 incidents.",West Bengal,Kolkata,2024,255
+2e9faed0-8143-4aea-80e3-695c454553d2,2017-08-11,Kidnapping,26.141098,72.066532,"Kidnapping reported in Surat, Gujarat. Estimated 1950 incidents.",Gujarat,Surat,2016,1950
+1339f10c-f28e-4a77-9117-562370c7628a,2017-09-07,Robbery,21.281083,71.128389,"Robbery reported in Thane, Maharashtra. Estimated 896 incidents.",Maharashtra,Thane,2017,896
+da189e8d-83db-4de5-8054-d754b8c80700,2024-10-06,Fraud,33.415952,69.670932,"Fraud reported in Gaya, Bihar. Estimated 877 incidents.",Bihar,Gaya,2023,877
+d1bbefbc-2fa5-402b-9e83-480410c27b6f,2019-09-26,Drug Trafficking,8.231235,86.467512,"Drug Trafficking reported in Kota, Rajasthan. Estimated 1662 incidents.",Rajasthan,Kota,2022,1662
+fd12a7ad-70c7-449e-af83-0429606244f9,2024-05-03,Assault,33.495988,96.278043,"Assault reported in Thane, Maharashtra. Estimated 1471 incidents.",Maharashtra,Thane,2015,1471
+b1dc4692-b125-4424-8631-5ec787e5fd96,2018-12-12,Cyber Crime,34.809212,85.802195,"Cyber Crime reported in Hubli, Karnataka. Estimated 984 incidents.",Karnataka,Hubli,2015,984
+0ff64adf-225f-4904-99b6-88ba91b66cbb,2018-07-27,Kidnapping,28.891489,95.454138,"Kidnapping reported in Durgapur, West Bengal. Estimated 241 incidents.",West Bengal,Durgapur,2023,241
+94268a3b-c5ac-4ad0-86ce-7209d8b691c3,2022-04-20,Cyber Crime,32.537847,91.625228,"Cyber Crime reported in Asansol, West Bengal. Estimated 1383 incidents.",West Bengal,Asansol,2021,1383
+423cd9f8-0df6-47e8-8f29-d62127557634,2019-08-22,Kidnapping,21.3895,83.785346,"Kidnapping reported in Jaipur, Rajasthan. Estimated 876 incidents.",Rajasthan,Jaipur,2024,876
+0f4bc233-58af-4824-9130-ec0906ce56f7,2015-10-29,Domestic Violence,28.109236,94.772456,"Domestic Violence reported in Muzaffarpur, Bihar. Estimated 1244 incidents.",Bihar,Muzaffarpur,2016,1244
+63ab79aa-48b4-4bb0-8807-1bf6d020b504,2018-06-24,Robbery,17.987027,79.542538,"Robbery reported in Nagpur, Maharashtra. Estimated 1928 incidents.",Maharashtra,Nagpur,2019,1928
+999d906a-5147-4b46-a79d-2a3f8976a533,2015-11-19,Murder,15.847467,72.904755,"Murder reported in Muzaffarpur, Bihar. Estimated 1066 incidents.",Bihar,Muzaffarpur,2017,1066
+7992cf76-70c6-47bd-8f83-c98e3516762f,2023-12-14,Cyber Crime,25.750544,94.285278,"Cyber Crime reported in Mangalore, Karnataka. Estimated 1761 incidents.",Karnataka,Mangalore,2017,1761
+51d0cf82-071f-4f6e-98e3-115985f39b91,2024-07-08,Assault,26.056909,77.494045,"Assault reported in Rajkot, Gujarat. Estimated 688 incidents.",Gujarat,Rajkot,2020,688
+c17c38c4-6915-4655-8e64-7621d570657c,2016-12-29,Drug Trafficking,13.537103,79.896164,"Drug Trafficking reported in Nagpur, Maharashtra. Estimated 456 incidents.",Maharashtra,Nagpur,2015,456
+6733ac96-6746-488d-8c3b-1641b58e5768,2017-06-05,Murder,17.009485,95.935858,"Murder reported in Nagpur, Maharashtra. Estimated 1613 incidents.",Maharashtra,Nagpur,2023,1613
+09ca06f0-3d05-4a9f-b08f-ff2946e3961d,2022-01-20,Drug Trafficking,18.759407,86.449266,"Drug Trafficking reported in Siliguri, West Bengal. Estimated 837 incidents.",West Bengal,Siliguri,2017,837
+899a0399-608a-4855-aa6f-6aa2133d883f,2017-01-30,Drug Trafficking,10.784604,69.965421,"Drug Trafficking reported in Ahmedabad, Gujarat. Estimated 331 incidents.",Gujarat,Ahmedabad,2020,331
+a97ceb6d-03df-4db0-9f48-ee201a095863,2024-12-30,Cyber Crime,28.115398,93.316457,"Cyber Crime reported in Gwalior, Madhya Pradesh. Estimated 84 incidents.",Madhya Pradesh,Gwalior,2017,84
+970adc46-14eb-48fa-8fe5-3e7544e7f2e6,2022-12-27,Kidnapping,14.476773,80.146168,"Kidnapping reported in Darbhanga, Bihar. Estimated 877 incidents.",Bihar,Darbhanga,2015,877
+6c1336c5-6fe5-4935-8f63-38e4a586f2fb,2020-08-13,Kidnapping,27.382669,78.75074,"Kidnapping reported in Bhopal, Madhya Pradesh. Estimated 975 incidents.",Madhya Pradesh,Bhopal,2019,975
+a8264eb2-f371-4a35-a976-d87fb334c528,2022-11-08,Fraud,32.900874,89.832747,"Fraud reported in Ahmedabad, Gujarat. Estimated 496 incidents.",Gujarat,Ahmedabad,2022,496
+de975f43-54fc-4b75-9b14-c1c1607833f2,2019-04-26,Domestic Violence,33.893006,91.295177,"Domestic Violence reported in Noida, Uttar Pradesh. Estimated 922 incidents.",Uttar Pradesh,Noida,2020,922
+9cdd1832-0a0d-48bc-93c8-ecab9af59fbf,2019-04-04,Fraud,21.417516,70.839538,"Fraud reported in Varanasi, Uttar Pradesh. Estimated 907 incidents.",Uttar Pradesh,Varanasi,2015,907
+823e3d35-a521-4013-85a8-38060fe06736,2016-08-23,Robbery,28.229558,80.949466,"Robbery reported in Vadodara, Gujarat. Estimated 1495 incidents.",Gujarat,Vadodara,2018,1495
+2d084bd9-105b-4b0f-a5e0-4b977ddce429,2015-05-29,Murder,15.197247,79.770281,"Murder reported in Varanasi, Uttar Pradesh. Estimated 1317 incidents.",Uttar Pradesh,Varanasi,2024,1317
+fa9c51e4-04f1-440f-badc-0c6351f99b1f,2020-10-11,Fraud,20.306579,69.509722,"Fraud reported in Kota, Rajasthan. Estimated 53 incidents.",Rajasthan,Kota,2022,53
+a57614e5-f2d8-49cd-9f8c-e513b37acd46,2024-01-23,Fraud,16.494566,94.881428,"Fraud reported in Vadodara, Gujarat. Estimated 1972 incidents.",Gujarat,Vadodara,2015,1972
+ebce0680-f266-4e7f-8822-461f962ccd8c,2019-10-27,Murder,10.906725,79.680829,"Murder reported in Madurai, Tamil Nadu. Estimated 332 incidents.",Tamil Nadu,Madurai,2018,332
+cb40ac91-9a90-458d-8364-cc24dec6ee17,2024-11-27,Drug Trafficking,30.077771,70.191087,"Drug Trafficking reported in Kolkata, West Bengal. Estimated 445 incidents.",West Bengal,Kolkata,2018,445
+a8fb9bb5-f51f-4014-82b9-211dd31c6af3,2024-07-15,Domestic Violence,21.337733,93.888463,"Domestic Violence reported in Dwarka, Delhi. Estimated 1888 incidents.",Delhi,Dwarka,2018,1888
+fac5794e-07e7-482a-8338-e66ed117ee51,2022-05-17,Cyber Crime,12.47513,88.204868,"Cyber Crime reported in Ujjain, Madhya Pradesh. Estimated 1969 incidents.",Madhya Pradesh,Ujjain,2017,1969
+d21d74ad-c4cf-4665-b17d-9bb85d43b354,2017-04-12,Fraud,13.95979,89.113999,"Fraud reported in Asansol, West Bengal. Estimated 693 incidents.",West Bengal,Asansol,2020,693
+bb933641-6695-467e-8716-8fac59f907de,2016-06-25,Robbery,18.45267,78.130949,"Robbery reported in Jodhpur, Rajasthan. Estimated 1564 incidents.",Rajasthan,Jodhpur,2022,1564
+8c09b5ca-4fbe-43b8-9eb7-1514bfb01950,2016-04-08,Cyber Crime,8.771135,73.170133,"Cyber Crime reported in Rajkot, Gujarat. Estimated 1748 incidents.",Gujarat,Rajkot,2022,1748
+2598bd42-39cd-47c7-911b-cd092ccb7fdf,2016-08-12,Kidnapping,11.132346,77.19555,"Kidnapping reported in Jaipur, Rajasthan. Estimated 1249 incidents.",Rajasthan,Jaipur,2024,1249
+770f653b-3bf1-47be-96ef-8cd822feed53,2017-06-05,Cyber Crime,23.458685,89.44208,"Cyber Crime reported in Noida, Uttar Pradesh. Estimated 1003 incidents.",Uttar Pradesh,Noida,2019,1003
+e0356ce6-7d38-4658-9852-9f9774509fb6,2015-12-20,Robbery,30.24537,78.619346,"Robbery reported in Karol Bagh, Delhi. Estimated 69 incidents.",Delhi,Karol Bagh,2017,69
+26428caa-3e90-4391-b2bf-3693f0860311,2024-06-02,Drug Trafficking,26.785424,96.171352,"Drug Trafficking reported in Darbhanga, Bihar. Estimated 720 incidents.",Bihar,Darbhanga,2023,720
+fb2a4fad-8811-48fc-b9c0-d8810b4944cd,2017-09-04,Robbery,16.708222,76.402976,"Robbery reported in Bhagalpur, Bihar. Estimated 325 incidents.",Bihar,Bhagalpur,2019,325
+b787c7e7-6ce4-400f-a216-c7fbcf083f02,2017-03-19,Fraud,32.310184,88.478626,"Fraud reported in Chennai, Tamil Nadu. Estimated 365 incidents.",Tamil Nadu,Chennai,2020,365
+6986a5c1-372f-4a4e-856a-669826f62cb9,2018-04-16,Kidnapping,21.438689,75.387992,"Kidnapping reported in Muzaffarpur, Bihar. Estimated 716 incidents.",Bihar,Muzaffarpur,2022,716
+26e9b8eb-6866-42ba-a503-206c5d8ae509,2024-10-28,Drug Trafficking,31.078974,77.519385,"Drug Trafficking reported in Mumbai, Maharashtra. Estimated 1454 incidents.",Maharashtra,Mumbai,2023,1454
+88ee2e76-004f-48f8-b42e-424a29a4a609,2018-09-29,Robbery,31.090924,91.707141,"Robbery reported in Jaipur, Rajasthan. Estimated 1012 incidents.",Rajasthan,Jaipur,2020,1012
+ce641165-a46a-42cd-b7b9-0b3c48f9a407,2023-02-15,Drug Trafficking,34.680227,70.802779,"Drug Trafficking reported in Rajkot, Gujarat. Estimated 1878 incidents.",Gujarat,Rajkot,2022,1878
+7706c394-ea6a-4714-a7b7-8666c852d638,2021-10-22,Robbery,11.64429,94.123813,"Robbery reported in Hubli, Karnataka. Estimated 494 incidents.",Karnataka,Hubli,2023,494
+4f99c645-20c4-4023-9ddf-b876a8655951,2018-04-21,Drug Trafficking,15.851153,96.405376,"Drug Trafficking reported in Nagpur, Maharashtra. Estimated 1727 incidents.",Maharashtra,Nagpur,2023,1727
+8c64cf2c-dba1-4ea2-907e-121abeff582e,2022-01-12,Assault,26.148391,69.838579,"Assault reported in Mangalore, Karnataka. Estimated 378 incidents.",Karnataka,Mangalore,2024,378
+4f970f35-97b5-4946-bf0a-a26e3c485d30,2019-05-24,Fraud,18.915858,92.635188,"Fraud reported in Bhagalpur, Bihar. Estimated 775 incidents.",Bihar,Bhagalpur,2015,775
+a29ceef0-7bd7-475a-a637-e350ed6aee5d,2018-02-09,Robbery,12.281991,83.64146,"Robbery reported in Lucknow, Uttar Pradesh. Estimated 1690 incidents.",Uttar Pradesh,Lucknow,2017,1690
+642960bc-4851-40e4-927e-e28747204db9,2022-08-09,Assault,28.46517,79.689619,"Assault reported in Karol Bagh, Delhi. Estimated 1867 incidents.",Delhi,Karol Bagh,2018,1867
+bcd26764-fc57-43be-90c8-caf8ff0e30c2,2020-03-29,Kidnapping,27.248733,95.942208,"Kidnapping reported in Lucknow, Uttar Pradesh. Estimated 1751 incidents.",Uttar Pradesh,Lucknow,2019,1751
+24f8dc7b-c7ad-4c67-b203-e7d115593008,2019-02-10,Robbery,19.526039,78.092443,"Robbery reported in Rohini, Delhi. Estimated 1335 incidents.",Delhi,Rohini,2020,1335
+b1dcd343-9cbb-4160-aa0a-952ea25b9a9d,2021-06-25,Robbery,28.637018,79.421084,"Robbery reported in Darbhanga, Bihar. Estimated 586 incidents.",Bihar,Darbhanga,2024,586
+1c4d3ea9-3dd0-4756-a1e0-e592a6b47c6c,2022-01-10,Fraud,31.420627,87.115583,"Fraud reported in Mumbai, Maharashtra. Estimated 929 incidents.",Maharashtra,Mumbai,2017,929
+4c19ee6f-a117-4e7e-a5f7-91ba172e7c5e,2018-10-28,Domestic Violence,15.752522,78.198595,"Domestic Violence reported in Dwarka, Delhi. Estimated 1668 incidents.",Delhi,Dwarka,2022,1668
+c75a638d-3be8-44c1-a717-b737891b6824,2021-07-31,Drug Trafficking,9.833444,70.425191,"Drug Trafficking reported in Patna, Bihar. Estimated 220 incidents.",Bihar,Patna,2016,220
+db353b54-a1ff-49ed-a76f-3cbafb6767b6,2018-06-12,Cyber Crime,18.56085,72.735301,"Cyber Crime reported in Gwalior, Madhya Pradesh. Estimated 501 incidents.",Madhya Pradesh,Gwalior,2017,501
+8ca64a39-48c4-452d-a8d0-dae554548572,2016-08-28,Fraud,20.158673,92.409969,"Fraud reported in Indore, Madhya Pradesh. Estimated 1455 incidents.",Madhya Pradesh,Indore,2016,1455
+6df4207c-5837-42b2-96e9-ad8229b9725d,2019-02-11,Drug Trafficking,16.243485,79.005527,"Drug Trafficking reported in New Delhi, Delhi. Estimated 154 incidents.",Delhi,New Delhi,2015,154
+f9b08147-5aba-4873-b527-0da57d08bf05,2024-01-25,Assault,19.247727,90.184209,"Assault reported in Saket, Delhi. Estimated 859 incidents.",Delhi,Saket,2024,859
+b1ae1782-5260-4be0-b80d-1f370c76fd94,2016-10-21,Fraud,18.342872,96.737003,"Fraud reported in New Delhi, Delhi. Estimated 1754 incidents.",Delhi,New Delhi,2021,1754
+339c2eb7-3840-49c4-b341-5b262cda2c49,2016-08-18,Cyber Crime,25.98484,81.63287,"Cyber Crime reported in Hubli, Karnataka. Estimated 891 incidents.",Karnataka,Hubli,2023,891
+24920928-069a-4cfe-a030-a8a37448ff09,2016-08-14,Robbery,8.163306,87.760413,"Robbery reported in Saket, Delhi. Estimated 757 incidents.",Delhi,Saket,2020,757
+e9a8c647-86a9-4138-aabb-be927c0adadf,2022-11-01,Assault,16.244399,80.396304,"Assault reported in Agra, Uttar Pradesh. Estimated 1505 incidents.",Uttar Pradesh,Agra,2024,1505
+6646854d-be25-46a7-a511-0c9fd58bc962,2020-03-10,Assault,32.486827,76.582463,"Assault reported in Indore, Madhya Pradesh. Estimated 967 incidents.",Madhya Pradesh,Indore,2017,967
+421ca6b9-792d-4511-9c28-b72845dbf360,2023-03-26,Assault,16.177119,87.466806,"Assault reported in Mangalore, Karnataka. Estimated 593 incidents.",Karnataka,Mangalore,2024,593
+6df9bbdf-41e9-4f2d-b3d8-921e2ec5922d,2015-03-06,Assault,11.312454,69.101434,"Assault reported in Kota, Rajasthan. Estimated 371 incidents.",Rajasthan,Kota,2020,371
+c1e47df6-7efa-409c-9649-0984c775f7d3,2024-01-30,Robbery,14.576217,83.578512,"Robbery reported in Kanpur, Uttar Pradesh. Estimated 606 incidents.",Uttar Pradesh,Kanpur,2021,606
+7d57ecbf-363c-4fe3-8110-342fb8997f1f,2015-04-21,Fraud,24.504064,93.288104,"Fraud reported in Muzaffarpur, Bihar. Estimated 1474 incidents.",Bihar,Muzaffarpur,2019,1474
+2dfa8b7e-bbc6-4394-b53f-bfd35300a2f6,2019-07-28,Assault,12.065923,84.585086,"Assault reported in Asansol, West Bengal. Estimated 242 incidents.",West Bengal,Asansol,2023,242
+2edb6d4e-8178-4510-92d8-0c5ad9a74e9e,2019-06-05,Cyber Crime,28.029105,69.276442,"Cyber Crime reported in Jaipur, Rajasthan. Estimated 630 incidents.",Rajasthan,Jaipur,2022,630
+73860e3a-83ad-4f6c-b374-76d43f747825,2022-03-02,Assault,14.991707,73.989495,"Assault reported in Hubli, Karnataka. Estimated 761 incidents.",Karnataka,Hubli,2023,761
+94806f27-a6b1-4a21-a419-c307c9f062f9,2020-03-21,Drug Trafficking,10.889807,85.341182,"Drug Trafficking reported in Durgapur, West Bengal. Estimated 856 incidents.",West Bengal,Durgapur,2017,856
+5f3f6cf1-1d21-4bc3-95b7-2c5f2d4ee757,2021-12-13,Kidnapping,25.932428,70.921768,"Kidnapping reported in Darbhanga, Bihar. Estimated 796 incidents.",Bihar,Darbhanga,2017,796
+2aabec1c-06e5-4f06-b012-9234e448e351,2021-11-04,Domestic Violence,31.69769,89.090155,"Domestic Violence reported in Howrah, West Bengal. Estimated 803 incidents.",West Bengal,Howrah,2023,803
+f6b809ba-adc0-4fa7-a40a-abc6556a5446,2019-11-19,Robbery,13.12695,95.786452,"Robbery reported in Ujjain, Madhya Pradesh. Estimated 315 incidents.",Madhya Pradesh,Ujjain,2017,315
+52939ab8-aac4-4a08-b79b-ce9e46e99b50,2024-08-30,Assault,19.364195,82.18461,"Assault reported in Bangalore, Karnataka. Estimated 107 incidents.",Karnataka,Bangalore,2019,107
+c1723c66-4cf1-4770-a17d-30be74ebaba3,2017-07-28,Drug Trafficking,23.140929,78.08851,"Drug Trafficking reported in Ahmedabad, Gujarat. Estimated 1641 incidents.",Gujarat,Ahmedabad,2022,1641
+af4bdc2a-544d-49a1-8d2d-c24ede78c24e,2016-08-30,Cyber Crime,13.428826,77.640452,"Cyber Crime reported in Bhavnagar, Gujarat. Estimated 240 incidents.",Gujarat,Bhavnagar,2016,240
+aebf94d5-fb8e-490c-a087-01e958c5113b,2022-06-19,Drug Trafficking,9.123949,68.155903,"Drug Trafficking reported in Jabalpur, Madhya Pradesh. Estimated 264 incidents.",Madhya Pradesh,Jabalpur,2024,264
+45b17b8a-96d6-420e-8bb1-e88ffe0e27cd,2015-01-24,Assault,10.059886,92.757536,"Assault reported in Udaipur, Rajasthan. Estimated 1129 incidents.",Rajasthan,Udaipur,2017,1129
+82f91387-a272-4a71-be6c-439652c18df8,2018-07-02,Kidnapping,27.220599,71.822647,"Kidnapping reported in Ahmedabad, Gujarat. Estimated 1441 incidents.",Gujarat,Ahmedabad,2015,1441
+637aacb1-367d-476e-b86f-07e576582020,2019-07-23,Robbery,16.94758,96.187845,"Robbery reported in Saket, Delhi. Estimated 664 incidents.",Delhi,Saket,2024,664
+a8e2a957-89d6-4beb-9a2f-9354aabb0258,2018-03-03,Assault,8.937459,75.414642,"Assault reported in Varanasi, Uttar Pradesh. Estimated 1082 incidents.",Uttar Pradesh,Varanasi,2021,1082
+61589f73-1cfe-4df0-8933-71a24eb7f18e,2016-05-14,Assault,32.768748,87.519901,"Assault reported in Mysore, Karnataka. Estimated 1500 incidents.",Karnataka,Mysore,2020,1500
+751ee3b7-9678-42ec-aefc-58a96d953ea7,2018-04-25,Domestic Violence,22.943195,69.663922,"Domestic Violence reported in Howrah, West Bengal. Estimated 601 incidents.",West Bengal,Howrah,2017,601
+005edef0-9adb-41af-b9ca-966bbc17c02c,2017-08-10,Kidnapping,34.269457,78.288095,"Kidnapping reported in Trichy, Tamil Nadu. Estimated 338 incidents.",Tamil Nadu,Trichy,2020,338
+0fe21343-e61f-42e6-90f1-2b75b81f6935,2020-05-18,Cyber Crime,8.142714,91.581605,"Cyber Crime reported in Bangalore, Karnataka. Estimated 946 incidents.",Karnataka,Bangalore,2020,946
+8e1d75e5-fd03-4756-9bf7-4ee938071a6d,2020-05-14,Kidnapping,22.867964,70.785026,"Kidnapping reported in Kolkata, West Bengal. Estimated 1169 incidents.",West Bengal,Kolkata,2016,1169
+74136e5e-8eb8-46c5-be9f-4af682bffcf0,2023-05-03,Assault,31.575612,92.184719,"Assault reported in Nashik, Maharashtra. Estimated 1818 incidents.",Maharashtra,Nashik,2020,1818
+3ff728b7-45aa-41c0-a0d9-771b0df1cc07,2023-12-20,Fraud,15.778035,89.650289,"Fraud reported in Gaya, Bihar. Estimated 1548 incidents.",Bihar,Gaya,2016,1548
+17a9d401-c9aa-47c8-b0cc-22b427f88516,2015-12-22,Drug Trafficking,20.840526,70.870099,"Drug Trafficking reported in Gaya, Bihar. Estimated 293 incidents.",Bihar,Gaya,2020,293
+7387e65d-03ce-4b89-9c24-21b6406fae73,2016-02-07,Domestic Violence,18.802985,96.997449,"Domestic Violence reported in Bhavnagar, Gujarat. Estimated 1757 incidents.",Gujarat,Bhavnagar,2021,1757
+f4b6d964-688c-47b5-a3e1-cc1829b68331,2023-10-28,Robbery,27.838347,77.149061,"Robbery reported in Siliguri, West Bengal. Estimated 1574 incidents.",West Bengal,Siliguri,2024,1574
+d89423c0-d22e-4793-87dc-f00152e35d3c,2015-04-01,Murder,19.103471,94.733658,"Murder reported in Belgaum, Karnataka. Estimated 306 incidents.",Karnataka,Belgaum,2023,306
+19924cc2-1f54-4e70-9e17-fec307fd22e9,2015-06-13,Cyber Crime,13.558383,89.861234,"Cyber Crime reported in Surat, Gujarat. Estimated 617 incidents.",Gujarat,Surat,2016,617
+1e135f17-81cf-4def-9b54-b976de4a0e51,2015-09-05,Cyber Crime,32.102986,74.111953,"Cyber Crime reported in New Delhi, Delhi. Estimated 67 incidents.",Delhi,New Delhi,2020,67
+38985904-0e5a-42a0-944f-3273998ba2f4,2022-03-26,Robbery,19.17837,82.305727,"Robbery reported in Gwalior, Madhya Pradesh. Estimated 1837 incidents.",Madhya Pradesh,Gwalior,2021,1837
+41a3defd-07da-4ef0-9fbf-abb62e321f4a,2023-07-07,Domestic Violence,29.540729,80.348278,"Domestic Violence reported in Patna, Bihar. Estimated 1562 incidents.",Bihar,Patna,2022,1562
+a1d2bea2-8a0e-4477-8372-d53ce4d2ad76,2017-06-28,Murder,18.406819,85.902774,"Murder reported in Nagpur, Maharashtra. Estimated 205 incidents.",Maharashtra,Nagpur,2018,205
+6196273e-dbfa-4d56-b62e-5d98256f6445,2018-01-18,Cyber Crime,20.950839,95.489356,"Cyber Crime reported in Bhavnagar, Gujarat. Estimated 634 incidents.",Gujarat,Bhavnagar,2017,634
+d4d1f7a8-775d-4fcc-af60-fb2d60c267c7,2016-03-14,Assault,23.273477,80.966729,"Assault reported in Agra, Uttar Pradesh. Estimated 1224 incidents.",Uttar Pradesh,Agra,2024,1224
+9074a6ed-da77-42ae-ae44-0216b87543df,2019-04-09,Domestic Violence,14.322202,69.162643,"Domestic Violence reported in Trichy, Tamil Nadu. Estimated 643 incidents.",Tamil Nadu,Trichy,2020,643
+3e715295-25cf-4ce6-8eae-c257a845afb4,2018-02-13,Cyber Crime,20.279778,83.365144,"Cyber Crime reported in Mysore, Karnataka. Estimated 611 incidents.",Karnataka,Mysore,2020,611
+3cc2ccd0-eb34-4ddb-a620-29f02e90b5c6,2020-03-26,Cyber Crime,15.709571,89.54676,"Cyber Crime reported in Noida, Uttar Pradesh. Estimated 1488 incidents.",Uttar Pradesh,Noida,2020,1488
+ed8ba55d-0ac6-4202-b645-9ad8ed16d53a,2023-12-26,Murder,30.514666,73.963894,"Murder reported in Chennai, Tamil Nadu. Estimated 1321 incidents.",Tamil Nadu,Chennai,2015,1321
+bbea2068-eb92-449c-963b-5e12969433d3,2017-10-15,Domestic Violence,32.761294,68.108369,"Domestic Violence reported in Lucknow, Uttar Pradesh. Estimated 370 incidents.",Uttar Pradesh,Lucknow,2022,370
+9033c676-f4e1-41ea-9b86-91610bf6fa41,2016-10-24,Kidnapping,19.067674,90.767172,"Kidnapping reported in Noida, Uttar Pradesh. Estimated 1757 incidents.",Uttar Pradesh,Noida,2022,1757
+c0070da5-3324-499d-bd50-d583234e1209,2017-04-22,Domestic Violence,27.605363,80.048996,"Domestic Violence reported in Indore, Madhya Pradesh. Estimated 1219 incidents.",Madhya Pradesh,Indore,2023,1219
+da45ea2e-2905-43e3-8da6-3d44574c5f88,2017-11-14,Murder,22.620196,81.199752,"Murder reported in Dwarka, Delhi. Estimated 478 incidents.",Delhi,Dwarka,2020,478
+66f5f160-1f5e-47dc-89ba-f91696f06dec,2019-07-03,Murder,9.563354,95.391939,"Murder reported in Hubli, Karnataka. Estimated 1740 incidents.",Karnataka,Hubli,2023,1740
+07cf2796-2a9e-48cc-9efa-1e1b9dff0ed3,2022-11-22,Cyber Crime,32.144578,87.822798,"Cyber Crime reported in Thane, Maharashtra. Estimated 1085 incidents.",Maharashtra,Thane,2019,1085
+924cde0c-bc30-417e-95b6-79f9d67bd199,2024-12-28,Assault,27.197146,88.39336,"Assault reported in Kota, Rajasthan. Estimated 436 incidents.",Rajasthan,Kota,2020,436
+fb389f76-cece-42e5-9538-ef3304cd86e4,2018-07-21,Fraud,32.1018,86.115974,"Fraud reported in Siliguri, West Bengal. Estimated 1210 incidents.",West Bengal,Siliguri,2018,1210
+d66e0454-0288-49ad-92a5-6e988f1ca18e,2024-03-19,Assault,32.359869,68.543727,"Assault reported in Ajmer, Rajasthan. Estimated 1510 incidents.",Rajasthan,Ajmer,2022,1510
+3af5b03d-9bc1-4438-ac89-3ab39fdf71c8,2019-04-26,Murder,8.871585,72.284305,"Murder reported in Muzaffarpur, Bihar. Estimated 1166 incidents.",Bihar,Muzaffarpur,2023,1166
+5512ef29-cc77-4d4b-91e4-83038f489f52,2022-03-18,Assault,10.841572,74.734234,"Assault reported in Pune, Maharashtra. Estimated 842 incidents.",Maharashtra,Pune,2018,842
+78f2b872-bbcf-4872-a9b8-c0d3ed86d5c2,2021-06-25,Fraud,33.032635,81.715092,"Fraud reported in Asansol, West Bengal. Estimated 777 incidents.",West Bengal,Asansol,2023,777
+2ab9eb92-41dc-452b-888a-65c3a30c44dc,2015-12-03,Kidnapping,15.795736,90.962832,"Kidnapping reported in Bangalore, Karnataka. Estimated 1174 incidents.",Karnataka,Bangalore,2024,1174
+2cbb076b-c4ff-4609-80ff-46588ca99e70,2024-05-04,Robbery,8.100952,80.41137,"Robbery reported in Patna, Bihar. Estimated 1475 incidents.",Bihar,Patna,2024,1475
+33387218-b427-44b6-b97b-e714ef9c7198,2018-04-22,Cyber Crime,13.156441,94.550842,"Cyber Crime reported in Thane, Maharashtra. Estimated 1177 incidents.",Maharashtra,Thane,2019,1177
+7a301bf6-c142-4273-8373-162f0a97a041,2019-06-18,Robbery,28.288727,81.642502,"Robbery reported in Kanpur, Uttar Pradesh. Estimated 962 incidents.",Uttar Pradesh,Kanpur,2023,962
+9907cbfd-f216-4914-91af-c2a1d5b6b9b0,2024-05-16,Fraud,14.269101,77.501902,"Fraud reported in Udaipur, Rajasthan. Estimated 512 incidents.",Rajasthan,Udaipur,2016,512
+0efe114e-73f3-49b6-b571-9467284ba83b,2023-04-27,Murder,34.675737,70.543927,"Murder reported in Bangalore, Karnataka. Estimated 909 incidents.",Karnataka,Bangalore,2016,909
+baf976c5-a360-49ec-b848-50e16cd5f581,2021-02-08,Assault,18.013001,90.990155,"Assault reported in Kanpur, Uttar Pradesh. Estimated 1049 incidents.",Uttar Pradesh,Kanpur,2016,1049
+7f428e5d-635a-43e3-b4c3-001a91f1f97f,2022-09-20,Cyber Crime,17.648456,88.78818,"Cyber Crime reported in Rohini, Delhi. Estimated 1526 incidents.",Delhi,Rohini,2020,1526
+928cf0dc-baef-4bfb-a507-3271d7829f20,2019-09-30,Assault,32.062636,68.17706,"Assault reported in Kolkata, West Bengal. Estimated 1176 incidents.",West Bengal,Kolkata,2016,1176
+067c9b88-2c35-4915-b5e3-de3e645151c1,2016-06-07,Drug Trafficking,12.555527,80.527991,"Drug Trafficking reported in Varanasi, Uttar Pradesh. Estimated 829 incidents.",Uttar Pradesh,Varanasi,2015,829
+3d5c2330-48fb-43a4-a6d4-a9933dc1c8c7,2023-11-08,Fraud,32.57159,91.301199,"Fraud reported in Kanpur, Uttar Pradesh. Estimated 495 incidents.",Uttar Pradesh,Kanpur,2022,495
+a41c15e5-ae0f-4be4-8523-b4f8e880cd2b,2015-03-04,Fraud,25.012422,94.663265,"Fraud reported in Mangalore, Karnataka. Estimated 1033 incidents.",Karnataka,Mangalore,2024,1033
+5025c023-13c0-44eb-b30f-30265773b39e,2023-07-08,Drug Trafficking,11.445866,76.349378,"Drug Trafficking reported in Belgaum, Karnataka. Estimated 334 incidents.",Karnataka,Belgaum,2020,334
+a2ff0cab-836a-4cd0-86f4-a1cbb434a9ee,2022-07-21,Murder,16.980744,91.868127,"Murder reported in Patna, Bihar. Estimated 125 incidents.",Bihar,Patna,2019,125
+395fcc28-1204-46dd-b89f-1a20cd74d813,2023-07-19,Assault,19.897833,81.226224,"Assault reported in Surat, Gujarat. Estimated 638 incidents.",Gujarat,Surat,2015,638
+929eed2e-824a-49ef-9284-c62058f6bd3c,2024-01-12,Domestic Violence,24.424298,78.236917,"Domestic Violence reported in Bhagalpur, Bihar. Estimated 113 incidents.",Bihar,Bhagalpur,2022,113
+12bce99b-6228-4b12-9ccb-46cb8ebc51fb,2021-12-15,Kidnapping,9.920121,83.349055,"Kidnapping reported in Thane, Maharashtra. Estimated 1540 incidents.",Maharashtra,Thane,2022,1540
+ef3c5ecb-c75b-4282-bd36-1d528ab5aa59,2017-11-04,Assault,29.159929,68.565219,"Assault reported in Patna, Bihar. Estimated 354 incidents.",Bihar,Patna,2016,354
+7865f4fd-8223-4898-8a0c-eacdf91443c8,2017-05-28,Cyber Crime,11.353262,69.397065,"Cyber Crime reported in Gaya, Bihar. Estimated 1303 incidents.",Bihar,Gaya,2021,1303
+2182bfd1-5d0e-4030-9754-8a33204e3bed,2019-05-08,Drug Trafficking,25.105896,86.117936,"Drug Trafficking reported in Ujjain, Madhya Pradesh. Estimated 1809 incidents.",Madhya Pradesh,Ujjain,2019,1809
+d5640b25-25ed-4ce1-85d1-2205b20b4067,2024-12-05,Assault,22.437392,93.598863,"Assault reported in Muzaffarpur, Bihar. Estimated 1236 incidents.",Bihar,Muzaffarpur,2020,1236
+863f03ee-ca00-42e9-9909-a3784bccab1e,2024-11-14,Cyber Crime,30.649103,88.199792,"Cyber Crime reported in Thane, Maharashtra. Estimated 1570 incidents.",Maharashtra,Thane,2022,1570
+84dd6f21-0863-40e2-839e-40cde67de9f8,2020-01-03,Cyber Crime,14.586525,95.173294,"Cyber Crime reported in Madurai, Tamil Nadu. Estimated 1817 incidents.",Tamil Nadu,Madurai,2017,1817
+b43ada55-3f20-497b-9c45-946ae780d0d8,2020-01-17,Cyber Crime,27.590872,78.2145,"Cyber Crime reported in Chennai, Tamil Nadu. Estimated 1950 incidents.",Tamil Nadu,Chennai,2020,1950
+520306d8-aa7f-4a1a-98d7-1ac7660132b1,2015-09-28,Cyber Crime,17.235072,73.05544,"Cyber Crime reported in Bhavnagar, Gujarat. Estimated 1248 incidents.",Gujarat,Bhavnagar,2023,1248
+c4d62ff6-c903-4bc1-a389-7194102f38f4,2022-12-22,Cyber Crime,23.173571,81.103255,"Cyber Crime reported in Asansol, West Bengal. Estimated 1133 incidents.",West Bengal,Asansol,2020,1133
+98e8da32-b41e-42a0-85d3-b7f89c33cdaf,2015-07-11,Assault,27.29371,74.509767,"Assault reported in Gaya, Bihar. Estimated 1932 incidents.",Bihar,Gaya,2022,1932
+559182ff-f719-46c5-bfb6-841e5d798baa,2019-02-14,Murder,32.368431,72.813846,"Murder reported in Jabalpur, Madhya Pradesh. Estimated 1797 incidents.",Madhya Pradesh,Jabalpur,2024,1797
+4080c5e9-7909-4cd7-91dc-0eb244e1bb93,2021-09-26,Domestic Violence,20.045339,71.349072,"Domestic Violence reported in Jaipur, Rajasthan. Estimated 1606 incidents.",Rajasthan,Jaipur,2017,1606
+59346761-e3a0-4e95-8e5e-929b279a5673,2023-03-21,Murder,10.204707,87.767746,"Murder reported in Rohini, Delhi. Estimated 1172 incidents.",Delhi,Rohini,2018,1172
+74898c9f-02f2-4b8e-aa8d-56d2510f6f96,2016-07-20,Fraud,28.032582,73.650864,"Fraud reported in Ahmedabad, Gujarat. Estimated 703 incidents.",Gujarat,Ahmedabad,2019,703
+c5653493-7b30-4c7c-aeec-1335f9fa53b2,2016-07-01,Kidnapping,8.672731,91.069198,"Kidnapping reported in Siliguri, West Bengal. Estimated 935 incidents.",West Bengal,Siliguri,2020,935
+17083856-f724-4c82-83c8-ea4f7c3cdd96,2023-06-18,Drug Trafficking,22.290474,75.603827,"Drug Trafficking reported in Patna, Bihar. Estimated 1273 incidents.",Bihar,Patna,2023,1273
+f2bd32c7-ded1-4afd-a8ca-5927ff9c7eb9,2016-03-30,Murder,16.786183,76.762507,"Murder reported in Bangalore, Karnataka. Estimated 1175 incidents.",Karnataka,Bangalore,2024,1175
+ad528c30-7c8a-4f78-959e-61fac0c3da45,2015-11-03,Cyber Crime,19.482881,78.038918,"Cyber Crime reported in Darbhanga, Bihar. Estimated 1579 incidents.",Bihar,Darbhanga,2016,1579
+106bc831-f515-47e1-8cea-36e9cadf523b,2019-04-20,Robbery,32.572694,96.465736,"Robbery reported in Coimbatore, Tamil Nadu. Estimated 66 incidents.",Tamil Nadu,Coimbatore,2018,66
+ce2b5475-f85e-41cf-91b1-85b7b26203f7,2015-01-28,Fraud,17.695918,91.427881,"Fraud reported in Kota, Rajasthan. Estimated 1192 incidents.",Rajasthan,Kota,2019,1192
+afaa5553-048e-4d82-a3c9-473f47fd338a,2019-09-30,Drug Trafficking,30.69046,73.724946,"Drug Trafficking reported in Coimbatore, Tamil Nadu. Estimated 981 incidents.",Tamil Nadu,Coimbatore,2021,981
+33114aa2-5466-4331-9a3e-a45c89e4bdf3,2018-11-06,Fraud,20.005321,82.822783,"Fraud reported in Mumbai, Maharashtra. Estimated 1250 incidents.",Maharashtra,Mumbai,2017,1250
+6dcb81bd-dff7-47e6-8580-575027ec7573,2020-12-15,Kidnapping,8.674337,68.95976,"Kidnapping reported in Ujjain, Madhya Pradesh. Estimated 1327 incidents.",Madhya Pradesh,Ujjain,2020,1327
+610d7ddb-bd9f-4177-a928-515d68d77e14,2022-09-22,Robbery,30.614544,68.044195,"Robbery reported in Nashik, Maharashtra. Estimated 1226 incidents.",Maharashtra,Nashik,2022,1226
+40b20235-ae58-45a7-8a34-e8f512546ac3,2020-12-30,Robbery,22.170019,83.834542,"Robbery reported in Pune, Maharashtra. Estimated 1895 incidents.",Maharashtra,Pune,2024,1895
+d128640f-bddc-40e3-8186-b3028a1145b2,2016-06-21,Assault,25.544078,90.754577,"Assault reported in Jodhpur, Rajasthan. Estimated 1718 incidents.",Rajasthan,Jodhpur,2019,1718
+b7594cac-1e4a-4e4f-88c4-058e913be471,2018-08-08,Assault,32.62457,69.148599,"Assault reported in Trichy, Tamil Nadu. Estimated 1223 incidents.",Tamil Nadu,Trichy,2022,1223
+8692be74-367d-4431-be44-5a28aa8294ec,2020-05-20,Assault,14.093449,91.608282,"Assault reported in Nashik, Maharashtra. Estimated 452 incidents.",Maharashtra,Nashik,2023,452
+86736cad-ca3e-4b96-8768-5ba8278c4b63,2016-09-30,Murder,23.455912,69.489081,"Murder reported in Salem, Tamil Nadu. Estimated 1769 incidents.",Tamil Nadu,Salem,2024,1769
+aba7d379-8494-4954-bf21-c493483e5dc1,2021-02-17,Murder,10.408486,89.980304,"Murder reported in Kanpur, Uttar Pradesh. Estimated 1857 incidents.",Uttar Pradesh,Kanpur,2018,1857
+21c04f10-9f6c-4cbf-9b62-7c716adcdd42,2019-08-27,Domestic Violence,14.547562,68.837338,"Domestic Violence reported in Jaipur, Rajasthan. Estimated 214 incidents.",Rajasthan,Jaipur,2020,214
+15b1004a-1725-4aac-87fe-18f4be802b57,2017-05-12,Domestic Violence,10.507199,96.269846,"Domestic Violence reported in Dwarka, Delhi. Estimated 289 incidents.",Delhi,Dwarka,2020,289
+44ed6c7b-2e05-4e06-9d18-c94f2bf2df79,2017-11-13,Drug Trafficking,10.866906,73.651413,"Drug Trafficking reported in Surat, Gujarat. Estimated 957 incidents.",Gujarat,Surat,2015,957
+7996c1e2-a1e6-46c0-981b-245111539191,2015-12-26,Kidnapping,15.399326,80.733842,"Kidnapping reported in Trichy, Tamil Nadu. Estimated 59 incidents.",Tamil Nadu,Trichy,2015,59
+2fe7e510-565c-41e1-b0e3-99a12feb71a3,2022-05-25,Assault,19.882817,86.932159,"Assault reported in Lucknow, Uttar Pradesh. Estimated 1740 incidents.",Uttar Pradesh,Lucknow,2017,1740
+c59321ea-d086-4594-9868-ed4e9874ad91,2021-08-16,Drug Trafficking,19.898585,90.938141,"Drug Trafficking reported in Ajmer, Rajasthan. Estimated 731 incidents.",Rajasthan,Ajmer,2017,731
+fc15b440-2549-4fab-99b7-b66dab7639fd,2021-01-10,Fraud,25.960995,77.445065,"Fraud reported in Kota, Rajasthan. Estimated 1360 incidents.",Rajasthan,Kota,2015,1360
+19087710-7f08-4a63-9762-2e27805f06df,2019-07-07,Robbery,33.258221,72.118897,"Robbery reported in Salem, Tamil Nadu. Estimated 220 incidents.",Tamil Nadu,Salem,2016,220
+1af4e53b-1c20-45a8-83b9-30523a0dbb6d,2022-03-16,Kidnapping,26.683075,90.604971,"Kidnapping reported in Kolkata, West Bengal. Estimated 600 incidents.",West Bengal,Kolkata,2017,600
+e5f95c2c-c5ca-4cc9-ac44-0858be18c612,2021-04-01,Assault,9.282118,96.94212,"Assault reported in Saket, Delhi. Estimated 1781 incidents.",Delhi,Saket,2023,1781
+f28c0542-9f28-4102-8ff1-bda606b7d921,2020-03-18,Domestic Violence,23.385151,70.621756,"Domestic Violence reported in Pune, Maharashtra. Estimated 227 incidents.",Maharashtra,Pune,2020,227
+669bd1bd-a09b-4b20-a13b-ab30a6c34d5c,2020-07-12,Domestic Violence,10.075087,91.254913,"Domestic Violence reported in Chennai, Tamil Nadu. Estimated 761 incidents.",Tamil Nadu,Chennai,2024,761
+6a3c8be0-f9bd-4c1a-b957-92183b678dad,2017-10-21,Assault,9.383347,95.805184,"Assault reported in Darbhanga, Bihar. Estimated 1503 incidents.",Bihar,Darbhanga,2020,1503
+23a000f6-e4d9-4620-87ef-6069d1975bb7,2022-03-24,Cyber Crime,20.785544,83.389917,"Cyber Crime reported in Thane, Maharashtra. Estimated 1464 incidents.",Maharashtra,Thane,2022,1464
+a0e8e296-09bd-4257-af48-0580be1d5a89,2019-03-29,Kidnapping,13.593284,88.116893,"Kidnapping reported in Bhopal, Madhya Pradesh. Estimated 1625 incidents.",Madhya Pradesh,Bhopal,2015,1625
+703205b4-9db6-4c79-a836-5c7aa2d46c3d,2018-10-08,Kidnapping,9.809024,84.885141,"Kidnapping reported in Coimbatore, Tamil Nadu. Estimated 577 incidents.",Tamil Nadu,Coimbatore,2018,577
+bd0a76f3-ae9a-4966-a4b0-8565c675f34d,2022-07-15,Drug Trafficking,9.019302,85.60184,"Drug Trafficking reported in Coimbatore, Tamil Nadu. Estimated 1079 incidents.",Tamil Nadu,Coimbatore,2022,1079
+1bc872ba-6466-4b6d-9b37-1ba65773c64e,2017-10-14,Kidnapping,16.559286,93.785529,"Kidnapping reported in Udaipur, Rajasthan. Estimated 179 incidents.",Rajasthan,Udaipur,2016,179
+09389ff9-2259-42eb-ad26-975cdd758b6d,2017-03-23,Assault,20.009838,78.65355,"Assault reported in Bhopal, Madhya Pradesh. Estimated 812 incidents.",Madhya Pradesh,Bhopal,2023,812
+abda121b-b145-49e3-bd2f-b1ba06f9d223,2018-10-31,Assault,13.066881,94.466941,"Assault reported in Mumbai, Maharashtra. Estimated 902 incidents.",Maharashtra,Mumbai,2023,902
+7c58ae48-490c-45b4-8450-b41f0a3ee3b1,2017-02-12,Robbery,32.182489,78.569972,"Robbery reported in Howrah, West Bengal. Estimated 120 incidents.",West Bengal,Howrah,2017,120
+f6e56675-d90c-4e97-82fa-9562bb2c417e,2015-04-06,Fraud,19.880765,70.134666,"Fraud reported in Mumbai, Maharashtra. Estimated 586 incidents.",Maharashtra,Mumbai,2016,586
+4f334b61-d384-4380-bf8e-ec3a5977c8a7,2017-07-18,Drug Trafficking,10.981295,73.418071,"Drug Trafficking reported in Jabalpur, Madhya Pradesh. Estimated 411 incidents.",Madhya Pradesh,Jabalpur,2018,411
+4b57118c-7160-4b05-a9f6-b6a5bc21f637,2022-05-06,Murder,28.157995,89.51148,"Murder reported in Bhopal, Madhya Pradesh. Estimated 480 incidents.",Madhya Pradesh,Bhopal,2016,480
+cec8b0c3-c2d5-4b4b-88a3-e559683402a6,2019-05-13,Assault,22.021843,80.520454,"Assault reported in Muzaffarpur, Bihar. Estimated 460 incidents.",Bihar,Muzaffarpur,2018,460
+6ed8e126-40f9-40ab-8ec5-e04c407d4560,2021-08-07,Kidnapping,28.739404,81.362236,"Kidnapping reported in Coimbatore, Tamil Nadu. Estimated 586 incidents.",Tamil Nadu,Coimbatore,2023,586
+a45988b4-6c67-4694-8a76-cb04a3e67867,2023-06-10,Kidnapping,27.252752,84.582667,"Kidnapping reported in Bhavnagar, Gujarat. Estimated 885 incidents.",Gujarat,Bhavnagar,2017,885
+0a527b76-ef00-4aaa-b87f-7bcfe653d70e,2016-06-06,Assault,28.591215,94.337691,"Assault reported in Kanpur, Uttar Pradesh. Estimated 1301 incidents.",Uttar Pradesh,Kanpur,2021,1301
+cf4c0b0c-50ef-4544-a370-2efc084a1a46,2016-06-07,Domestic Violence,16.148023,85.09122,"Domestic Violence reported in Chennai, Tamil Nadu. Estimated 402 incidents.",Tamil Nadu,Chennai,2021,402
+2bd1a50f-3a8b-4d05-8bf9-8ce63f8aae9a,2017-09-07,Robbery,11.63928,86.300566,"Robbery reported in Ajmer, Rajasthan. Estimated 205 incidents.",Rajasthan,Ajmer,2020,205
+9a908fbe-1126-4441-9f77-910c710f69b8,2022-07-29,Kidnapping,17.268146,77.467981,"Kidnapping reported in Indore, Madhya Pradesh. Estimated 245 incidents.",Madhya Pradesh,Indore,2020,245
+6d47c3c0-349a-47e8-a2ad-c5949c0caea5,2015-05-31,Murder,14.491218,69.410868,"Murder reported in Bhavnagar, Gujarat. Estimated 1817 incidents.",Gujarat,Bhavnagar,2017,1817
+f2dd719a-85b0-4211-8063-98e3cecc74a3,2017-12-14,Cyber Crime,19.80828,92.01076,"Cyber Crime reported in Udaipur, Rajasthan. Estimated 1466 incidents.",Rajasthan,Udaipur,2017,1466
+52781e2c-e68d-4ace-b035-efffb43f6c30,2021-12-15,Robbery,14.3633,72.7865,"Robbery reported in Varanasi, Uttar Pradesh. Estimated 1517 incidents.",Uttar Pradesh,Varanasi,2017,1517
+4f16db6e-cc73-4f26-96ef-618cf54817fb,2019-03-12,Drug Trafficking,16.206969,72.623646,"Drug Trafficking reported in Chennai, Tamil Nadu. Estimated 1046 incidents.",Tamil Nadu,Chennai,2022,1046
+41d363d5-2124-4f67-ba65-db4acc930e65,2018-06-07,Kidnapping,8.488033,71.492459,"Kidnapping reported in Muzaffarpur, Bihar. Estimated 1215 incidents.",Bihar,Muzaffarpur,2021,1215
+302f7d26-987e-4788-8fb6-95a75b04e073,2016-04-26,Drug Trafficking,23.598786,78.334878,"Drug Trafficking reported in Ahmedabad, Gujarat. Estimated 638 incidents.",Gujarat,Ahmedabad,2018,638
+a5ef7c18-f12f-49f7-844a-7bc8f3470fab,2021-01-05,Cyber Crime,17.328968,86.693368,"Cyber Crime reported in Bhavnagar, Gujarat. Estimated 321 incidents.",Gujarat,Bhavnagar,2024,321
+0fafd8ae-6933-403c-8875-058c55b16b10,2019-11-17,Fraud,13.580014,90.61821,"Fraud reported in Thane, Maharashtra. Estimated 1346 incidents.",Maharashtra,Thane,2021,1346
+770b2ab2-9ed6-46a6-9663-1a87a35c8d78,2023-07-17,Domestic Violence,34.364053,68.127313,"Domestic Violence reported in Kanpur, Uttar Pradesh. Estimated 1060 incidents.",Uttar Pradesh,Kanpur,2015,1060
+052e37a2-900b-4a62-be03-d849128a5fa2,2023-07-20,Domestic Violence,28.95178,88.009227,"Domestic Violence reported in Nagpur, Maharashtra. Estimated 1666 incidents.",Maharashtra,Nagpur,2023,1666
+40a5b59b-d116-4e6a-98f4-30d23687f7d6,2021-03-25,Assault,16.022726,69.330964,"Assault reported in Pune, Maharashtra. Estimated 445 incidents.",Maharashtra,Pune,2023,445
+b0e988c5-cd63-4852-9fbd-d727ab74a9ce,2023-01-21,Murder,17.288892,70.650281,"Murder reported in Durgapur, West Bengal. Estimated 1830 incidents.",West Bengal,Durgapur,2020,1830
+1520e0a0-0fcd-4899-9fd5-bd029374ead8,2019-02-09,Robbery,12.682726,82.984798,"Robbery reported in Bhavnagar, Gujarat. Estimated 1039 incidents.",Gujarat,Bhavnagar,2021,1039
+673bfe0a-d1ba-4cf8-9075-501fa3aa4fb4,2022-05-08,Assault,21.797785,84.713557,"Assault reported in Ahmedabad, Gujarat. Estimated 193 incidents.",Gujarat,Ahmedabad,2015,193
+4a4c1954-17ee-4e74-9777-3fdfc94ea163,2015-09-09,Assault,12.283653,82.815538,"Assault reported in Noida, Uttar Pradesh. Estimated 992 incidents.",Uttar Pradesh,Noida,2023,992
+cd0fc490-e23b-4811-a399-41bce4209e5d,2018-08-07,Domestic Violence,30.542094,68.682042,"Domestic Violence reported in Durgapur, West Bengal. Estimated 883 incidents.",West Bengal,Durgapur,2015,883
+bfe0d77c-f5ad-4558-a641-f8e144023888,2018-01-11,Robbery,8.986678,89.486458,"Robbery reported in Mangalore, Karnataka. Estimated 338 incidents.",Karnataka,Mangalore,2015,338
+8c08a624-8bb1-4c11-afb4-5fb212ee837d,2023-11-09,Robbery,12.804416,78.970554,"Robbery reported in Noida, Uttar Pradesh. Estimated 1471 incidents.",Uttar Pradesh,Noida,2020,1471
+ba3fe3d8-be35-4479-ba14-a05536c6452d,2023-10-22,Drug Trafficking,32.710134,78.590229,"Drug Trafficking reported in Mangalore, Karnataka. Estimated 96 incidents.",Karnataka,Mangalore,2022,96
+f216eec5-b46e-42b2-bf19-a1cd4104c893,2022-06-01,Fraud,21.489521,83.139154,"Fraud reported in Vadodara, Gujarat. Estimated 941 incidents.",Gujarat,Vadodara,2021,941
+13bf52a8-83f3-46c4-a0f2-cd79a7103041,2024-12-14,Fraud,24.064133,87.017645,"Fraud reported in Ahmedabad, Gujarat. Estimated 1655 incidents.",Gujarat,Ahmedabad,2016,1655
+c485a95d-4178-43ff-a517-c924f87c3c22,2020-03-19,Domestic Violence,33.94404,69.598234,"Domestic Violence reported in Gaya, Bihar. Estimated 220 incidents.",Bihar,Gaya,2020,220
+2de78f50-3915-4944-a3a6-3a96bddcfb99,2015-04-29,Domestic Violence,18.257302,94.301604,"Domestic Violence reported in Agra, Uttar Pradesh. Estimated 1635 incidents.",Uttar Pradesh,Agra,2018,1635
+597636f6-4d69-4f58-8014-74e4316d83ad,2020-08-01,Robbery,21.154366,76.918448,"Robbery reported in Hubli, Karnataka. Estimated 574 incidents.",Karnataka,Hubli,2015,574
+bf3c2264-44e9-424b-96a7-d5994205e9a8,2021-05-20,Domestic Violence,22.445793,69.108056,"Domestic Violence reported in Darbhanga, Bihar. Estimated 632 incidents.",Bihar,Darbhanga,2018,632
+332a960c-1de0-464e-bf83-a0c4025affa1,2021-10-29,Murder,14.750268,77.974513,"Murder reported in Mumbai, Maharashtra. Estimated 1196 incidents.",Maharashtra,Mumbai,2017,1196
+628a2015-10ac-4888-9594-2bba98ff223c,2021-05-30,Robbery,25.892652,87.60948,"Robbery reported in Bhagalpur, Bihar. Estimated 252 incidents.",Bihar,Bhagalpur,2022,252
+e61ede08-7b4c-4ba7-9913-867bba8a090d,2022-02-07,Assault,14.838177,85.954459,"Assault reported in Noida, Uttar Pradesh. Estimated 1304 incidents.",Uttar Pradesh,Noida,2021,1304
+1c09e706-9fa4-4aa3-9914-35092384a200,2018-10-18,Robbery,20.402857,82.572256,"Robbery reported in Gaya, Bihar. Estimated 616 incidents.",Bihar,Gaya,2023,616
+c8f2f3e6-5dab-41a8-ac5e-7c9a54477108,2023-11-22,Kidnapping,9.449736,81.847748,"Kidnapping reported in Chennai, Tamil Nadu. Estimated 918 incidents.",Tamil Nadu,Chennai,2023,918
+0af33909-66aa-46cb-9954-3a394398a6e4,2016-01-22,Domestic Violence,14.61278,79.635377,"Domestic Violence reported in Durgapur, West Bengal. Estimated 1023 incidents.",West Bengal,Durgapur,2020,1023
+2598a7fd-a035-4a9e-84a6-04c595b35af1,2024-12-30,Drug Trafficking,31.308496,79.44487,"Drug Trafficking reported in Bhagalpur, Bihar. Estimated 836 incidents.",Bihar,Bhagalpur,2016,836
+7510f90c-5603-42ff-a234-a1cd271414e6,2020-01-22,Kidnapping,9.783495,85.374702,"Kidnapping reported in Mumbai, Maharashtra. Estimated 1443 incidents.",Maharashtra,Mumbai,2019,1443
+9c56faf5-0f46-465a-b910-1169c6002cb1,2016-10-15,Cyber Crime,30.931631,89.15267,"Cyber Crime reported in Jaipur, Rajasthan. Estimated 1167 incidents.",Rajasthan,Jaipur,2024,1167
+4a91e8d8-2b3f-476a-aa4d-c1a977bf58ca,2017-03-05,Drug Trafficking,17.937948,76.968372,"Drug Trafficking reported in Jaipur, Rajasthan. Estimated 247 incidents.",Rajasthan,Jaipur,2020,247
+2165f616-1f96-4489-b5ac-0a9dc53ac4b4,2023-12-30,Murder,12.345276,96.142553,"Murder reported in Gwalior, Madhya Pradesh. Estimated 403 incidents.",Madhya Pradesh,Gwalior,2018,403
+9d6bdf0d-eb68-4408-aa21-163e4356b0bf,2020-03-30,Robbery,34.365133,83.040785,"Robbery reported in Surat, Gujarat. Estimated 1027 incidents.",Gujarat,Surat,2015,1027
+d35cc819-f10c-45e6-9ede-f78f549e4112,2016-02-20,Drug Trafficking,28.737611,87.174697,"Drug Trafficking reported in Durgapur, West Bengal. Estimated 739 incidents.",West Bengal,Durgapur,2022,739
+8caf1858-20b4-4bdb-8a46-778f18ebf7cd,2022-12-16,Drug Trafficking,14.889023,87.992116,"Drug Trafficking reported in Jabalpur, Madhya Pradesh. Estimated 1908 incidents.",Madhya Pradesh,Jabalpur,2020,1908
+7e874536-dd5b-4a63-8f39-a61863e897f6,2020-12-20,Assault,20.56176,68.575465,"Assault reported in Durgapur, West Bengal. Estimated 1139 incidents.",West Bengal,Durgapur,2024,1139
+63709b47-4582-4b9d-a423-bdca6c95a115,2018-05-15,Domestic Violence,28.956713,79.094604,"Domestic Violence reported in Udaipur, Rajasthan. Estimated 1239 incidents.",Rajasthan,Udaipur,2023,1239
+52b7ffe5-c6ee-4176-ad58-2cb2733fbe3c,2016-07-26,Murder,15.458695,79.433964,"Murder reported in Nagpur, Maharashtra. Estimated 738 incidents.",Maharashtra,Nagpur,2019,738
+268d483b-f463-450b-a27f-0b45039f2711,2019-01-03,Cyber Crime,8.696034,88.587029,"Cyber Crime reported in Thane, Maharashtra. Estimated 369 incidents.",Maharashtra,Thane,2020,369
+2b0904bd-2281-4604-8f7d-b9bcc3bfb160,2021-11-04,Cyber Crime,13.648232,81.873603,"Cyber Crime reported in Howrah, West Bengal. Estimated 890 incidents.",West Bengal,Howrah,2017,890
+393fb888-7619-4810-a1ce-cdca633ec282,2022-05-28,Kidnapping,34.504826,82.632815,"Kidnapping reported in Jaipur, Rajasthan. Estimated 1364 incidents.",Rajasthan,Jaipur,2021,1364
+535dbe65-1cf6-48cc-8db9-10271c0b2f5c,2017-06-27,Drug Trafficking,25.119636,91.483824,"Drug Trafficking reported in Asansol, West Bengal. Estimated 1503 incidents.",West Bengal,Asansol,2016,1503
+af3d8058-dc7c-49ef-9ee2-4896c921e7c2,2016-12-29,Drug Trafficking,16.980144,80.220679,"Drug Trafficking reported in Jodhpur, Rajasthan. Estimated 169 incidents.",Rajasthan,Jodhpur,2017,169
+7f330b2b-13da-46eb-84bb-3a64dd0e0a73,2017-01-20,Cyber Crime,17.67288,69.324307,"Cyber Crime reported in Coimbatore, Tamil Nadu. Estimated 525 incidents.",Tamil Nadu,Coimbatore,2016,525
+bb3ec58c-c21c-4cc3-b968-c5534846ea23,2020-10-18,Kidnapping,20.507793,80.620188,"Kidnapping reported in Surat, Gujarat. Estimated 476 incidents.",Gujarat,Surat,2017,476
+85ea64ff-9342-45c8-adb8-2adde7a3297c,2023-01-20,Murder,29.405717,94.948677,"Murder reported in Asansol, West Bengal. Estimated 918 incidents.",West Bengal,Asansol,2018,918
+314c7ccc-eae9-4f86-aaca-e7c8d83d1a67,2020-06-19,Kidnapping,20.460945,86.286914,"Kidnapping reported in New Delhi, Delhi. Estimated 1647 incidents.",Delhi,New Delhi,2017,1647
+6b579e43-6a98-4b3a-a4af-e95de6bde7fe,2016-05-28,Fraud,14.787184,79.050676,"Fraud reported in Lucknow, Uttar Pradesh. Estimated 93 incidents.",Uttar Pradesh,Lucknow,2020,93
+0756f7d5-0114-4fd4-a1b3-ac86e2617d8a,2023-07-21,Robbery,33.711568,84.315156,"Robbery reported in Ujjain, Madhya Pradesh. Estimated 1444 incidents.",Madhya Pradesh,Ujjain,2019,1444
+cce5027c-48d0-43eb-984d-5b89df976446,2019-04-29,Fraud,24.761551,88.093683,"Fraud reported in Pune, Maharashtra. Estimated 1767 incidents.",Maharashtra,Pune,2018,1767
+2b62d1b1-c84f-49aa-8383-d45a84dff458,2021-02-17,Murder,23.380138,90.325422,"Murder reported in Ahmedabad, Gujarat. Estimated 1304 incidents.",Gujarat,Ahmedabad,2022,1304
+43544280-03bf-4947-9070-105f80c28d66,2023-03-07,Assault,33.92502,80.112591,"Assault reported in Muzaffarpur, Bihar. Estimated 1094 incidents.",Bihar,Muzaffarpur,2022,1094
+802b8bb0-9fb3-4ac5-a769-0a7aef2430b8,2017-06-11,Assault,21.598172,88.339952,"Assault reported in Kota, Rajasthan. Estimated 663 incidents.",Rajasthan,Kota,2017,663
+2266efc8-1128-4b0a-874f-909ee7ae9c93,2021-03-19,Drug Trafficking,14.861183,79.911688,"Drug Trafficking reported in Rohini, Delhi. Estimated 603 incidents.",Delhi,Rohini,2018,603
+cd616044-fa62-48a5-8818-156c291f9bcf,2020-09-20,Cyber Crime,26.314827,85.38878,"Cyber Crime reported in Ajmer, Rajasthan. Estimated 1133 incidents.",Rajasthan,Ajmer,2017,1133
+4ba1e7e1-847d-4ff6-9809-1cf4b139852c,2019-01-13,Fraud,32.013221,78.262575,"Fraud reported in Nashik, Maharashtra. Estimated 904 incidents.",Maharashtra,Nashik,2019,904
+0a93a5d9-7def-490e-aabc-660b5d9a8f94,2018-07-12,Cyber Crime,15.544763,83.285603,"Cyber Crime reported in Bangalore, Karnataka. Estimated 538 incidents.",Karnataka,Bangalore,2024,538
+91ecac22-3001-4bcf-8297-cbb1e13b8582,2017-09-07,Domestic Violence,29.378077,82.307481,"Domestic Violence reported in Nashik, Maharashtra. Estimated 371 incidents.",Maharashtra,Nashik,2017,371
+99f14d7e-5f79-47fc-ab73-a4426cff3381,2024-11-23,Fraud,34.128723,85.83965,"Fraud reported in Dwarka, Delhi. Estimated 1659 incidents.",Delhi,Dwarka,2016,1659
+8c2ff13b-cc32-423d-8d08-957a889de6f1,2018-09-12,Drug Trafficking,23.098361,69.763265,"Drug Trafficking reported in Dwarka, Delhi. Estimated 71 incidents.",Delhi,Dwarka,2019,71
+5ca55299-d309-480b-97af-39dc819d03ad,2015-07-14,Domestic Violence,10.162116,72.35092,"Domestic Violence reported in Rohini, Delhi. Estimated 221 incidents.",Delhi,Rohini,2016,221
+fd182fc7-73d3-41fd-bd1a-33292f954466,2016-01-05,Cyber Crime,16.212058,96.828254,"Cyber Crime reported in Gwalior, Madhya Pradesh. Estimated 978 incidents.",Madhya Pradesh,Gwalior,2017,978
+2d4592de-0a57-42d1-b3d7-9ba4d0afb2b4,2022-12-25,Kidnapping,17.237012,75.414206,"Kidnapping reported in Indore, Madhya Pradesh. Estimated 678 incidents.",Madhya Pradesh,Indore,2016,678
+20e542bd-8d32-421b-9a2d-b8ba02e73771,2021-06-30,Murder,20.900304,85.153214,"Murder reported in New Delhi, Delhi. Estimated 378 incidents.",Delhi,New Delhi,2023,378
+5ed39dba-9fb6-40c1-a799-a466c71e8987,2019-01-04,Cyber Crime,19.281131,81.859877,"Cyber Crime reported in Chennai, Tamil Nadu. Estimated 864 incidents.",Tamil Nadu,Chennai,2021,864
+3b0b73ea-14e5-4be0-b118-404568422a7b,2016-04-15,Murder,21.57615,73.096697,"Murder reported in Jaipur, Rajasthan. Estimated 1717 incidents.",Rajasthan,Jaipur,2022,1717
+142188af-c708-43f9-93c4-39e54dc2f69a,2024-02-06,Kidnapping,13.777725,79.192634,"Kidnapping reported in Coimbatore, Tamil Nadu. Estimated 867 incidents.",Tamil Nadu,Coimbatore,2020,867
+a8481e7f-bb02-4160-b570-dba3159364d0,2020-05-14,Murder,31.882217,78.935385,"Murder reported in Gaya, Bihar. Estimated 423 incidents.",Bihar,Gaya,2023,423
+e143f05f-a751-4ba7-a750-cc7db25269a0,2017-03-12,Robbery,27.059817,88.533558,"Robbery reported in Salem, Tamil Nadu. Estimated 637 incidents.",Tamil Nadu,Salem,2018,637
+2a68dd6c-cc7c-4d54-9f5f-069e4fe9fb0e,2016-06-26,Domestic Violence,31.458459,73.553391,"Domestic Violence reported in Pune, Maharashtra. Estimated 1197 incidents.",Maharashtra,Pune,2018,1197
+bcac0e23-3764-4440-9501-c25306ada124,2022-07-30,Fraud,26.556838,84.403094,"Fraud reported in Trichy, Tamil Nadu. Estimated 903 incidents.",Tamil Nadu,Trichy,2019,903
+07cd829d-e997-4fda-b142-297950ca59b5,2017-05-16,Drug Trafficking,17.857594,90.711632,"Drug Trafficking reported in Jaipur, Rajasthan. Estimated 864 incidents.",Rajasthan,Jaipur,2019,864
+e98d941d-dba1-46ec-92dd-4cf88a440890,2019-12-11,Fraud,24.659043,73.594659,"Fraud reported in Dwarka, Delhi. Estimated 883 incidents.",Delhi,Dwarka,2023,883
+e4c3dd6e-f015-45c2-9f8f-0399a1d82c18,2021-12-31,Murder,16.620155,79.262711,"Murder reported in Saket, Delhi. Estimated 521 incidents.",Delhi,Saket,2023,521
+72fe2744-f04a-4941-8935-af7351a4b963,2020-03-08,Drug Trafficking,18.937675,86.185858,"Drug Trafficking reported in Bangalore, Karnataka. Estimated 175 incidents.",Karnataka,Bangalore,2023,175
+cf097edb-ffc0-4f7b-b70c-b34b9665f400,2015-04-25,Assault,23.939638,92.374638,"Assault reported in Vadodara, Gujarat. Estimated 597 incidents.",Gujarat,Vadodara,2019,597
+bac29176-0f7b-4e29-83b6-ed7d5088e4e7,2021-12-08,Murder,33.784322,93.196498,"Murder reported in Varanasi, Uttar Pradesh. Estimated 956 incidents.",Uttar Pradesh,Varanasi,2016,956
+d99af795-0895-4112-8464-f31c0b037fca,2017-12-08,Domestic Violence,16.905506,77.007832,"Domestic Violence reported in Coimbatore, Tamil Nadu. Estimated 1674 incidents.",Tamil Nadu,Coimbatore,2015,1674
+8686e8da-a15a-4676-9c63-2a87ad17369c,2021-05-26,Domestic Violence,23.302747,84.098609,"Domestic Violence reported in Varanasi, Uttar Pradesh. Estimated 1067 incidents.",Uttar Pradesh,Varanasi,2021,1067
+580b04e1-96f7-42c1-8c21-b1d0bcc8d535,2024-08-04,Cyber Crime,34.237025,79.584746,"Cyber Crime reported in Jabalpur, Madhya Pradesh. Estimated 839 incidents.",Madhya Pradesh,Jabalpur,2019,839
+0cff42bf-6133-416f-8d8b-c48bdef7d76f,2024-06-09,Robbery,30.399314,86.613686,"Robbery reported in Siliguri, West Bengal. Estimated 348 incidents.",West Bengal,Siliguri,2018,348
+511a622d-1dd0-4aeb-aa09-a9da2711556b,2023-02-03,Domestic Violence,11.762122,74.416594,"Domestic Violence reported in Ajmer, Rajasthan. Estimated 1679 incidents.",Rajasthan,Ajmer,2015,1679
+acdabfe9-f0dd-494d-b3b3-c250b873fa13,2015-07-26,Drug Trafficking,29.731203,95.204675,"Drug Trafficking reported in Bhagalpur, Bihar. Estimated 123 incidents.",Bihar,Bhagalpur,2015,123
+84b34784-2317-4214-95c3-13aae5519e27,2015-11-14,Fraud,11.207174,77.336259,"Fraud reported in Bhagalpur, Bihar. Estimated 209 incidents.",Bihar,Bhagalpur,2017,209
+5b343ca0-be3f-44c6-80d4-c16d87681a81,2023-06-03,Murder,17.243277,89.853049,"Murder reported in Noida, Uttar Pradesh. Estimated 1298 incidents.",Uttar Pradesh,Noida,2020,1298
+42e6c675-2979-426a-a730-58b0444c523e,2018-01-31,Robbery,32.973287,82.263777,"Robbery reported in Howrah, West Bengal. Estimated 1149 incidents.",West Bengal,Howrah,2019,1149
+00d40455-b819-487d-a65d-7a08348172b8,2021-04-26,Robbery,29.479571,96.161066,"Robbery reported in Darbhanga, Bihar. Estimated 132 incidents.",Bihar,Darbhanga,2022,132
+c45c4972-4c96-435b-9d5b-ca65f7fc3f50,2024-12-31,Robbery,31.454163,70.842076,"Robbery reported in Madurai, Tamil Nadu. Estimated 554 incidents.",Tamil Nadu,Madurai,2019,554
+41523027-53e6-4d85-8897-2686d6dd1118,2020-06-14,Fraud,14.635891,78.073189,"Fraud reported in Surat, Gujarat. Estimated 344 incidents.",Gujarat,Surat,2023,344
+c178b191-771d-460b-aac3-50a4bab46b36,2016-12-31,Cyber Crime,34.543681,78.301246,"Cyber Crime reported in Ujjain, Madhya Pradesh. Estimated 616 incidents.",Madhya Pradesh,Ujjain,2022,616
+6b406ef8-f738-46f8-a609-61eadfbb8f99,2016-10-18,Cyber Crime,24.785696,77.166196,"Cyber Crime reported in Varanasi, Uttar Pradesh. Estimated 419 incidents.",Uttar Pradesh,Varanasi,2016,419
+c5a9cc3f-4c76-4d69-9bfe-171395f6ab5d,2018-06-12,Murder,21.471341,84.091346,"Murder reported in Agra, Uttar Pradesh. Estimated 976 incidents.",Uttar Pradesh,Agra,2021,976
+4a04571d-278b-41b4-8a6c-cbeb7c41ddab,2021-05-26,Murder,29.299827,88.260549,"Murder reported in Howrah, West Bengal. Estimated 1853 incidents.",West Bengal,Howrah,2017,1853
+c73a0ede-eeb2-496b-a341-37ddf93cf412,2016-01-05,Murder,33.29829,85.073591,"Murder reported in Bhopal, Madhya Pradesh. Estimated 705 incidents.",Madhya Pradesh,Bhopal,2020,705
+73523d36-1e60-4214-9033-43f562276025,2015-11-19,Kidnapping,24.999635,88.902162,"Kidnapping reported in Nagpur, Maharashtra. Estimated 1777 incidents.",Maharashtra,Nagpur,2023,1777
+dc913722-7fbd-4fb5-b066-523aad4a65c7,2023-01-17,Cyber Crime,10.846424,94.551131,"Cyber Crime reported in Rajkot, Gujarat. Estimated 1641 incidents.",Gujarat,Rajkot,2016,1641
+3d951bb6-dceb-496a-ac51-db3df932c861,2018-11-12,Kidnapping,33.372392,88.873059,"Kidnapping reported in Gaya, Bihar. Estimated 1234 incidents.",Bihar,Gaya,2021,1234
+0ab647ef-ec3b-417f-98f0-9234081c04b7,2023-05-11,Kidnapping,21.691183,86.108319,"Kidnapping reported in Chennai, Tamil Nadu. Estimated 1197 incidents.",Tamil Nadu,Chennai,2024,1197
+1de7e02f-a7a4-4746-9b53-1f9def904eb4,2023-08-03,Drug Trafficking,17.510512,76.833775,"Drug Trafficking reported in Madurai, Tamil Nadu. Estimated 821 incidents.",Tamil Nadu,Madurai,2023,821
+b76e2578-d22e-426e-b85e-0af9df444d8b,2017-12-24,Murder,18.151795,81.199033,"Murder reported in Salem, Tamil Nadu. Estimated 1528 incidents.",Tamil Nadu,Salem,2015,1528
+586e3ddb-9cbe-4509-9998-fdb32beb7381,2023-03-10,Robbery,11.789685,87.946253,"Robbery reported in Gaya, Bihar. Estimated 1122 incidents.",Bihar,Gaya,2016,1122
+737de335-6652-4a16-897a-0981968a8979,2016-12-09,Robbery,12.87637,79.717284,"Robbery reported in Nashik, Maharashtra. Estimated 776 incidents.",Maharashtra,Nashik,2024,776
+e1a86882-9049-4ab5-bd9d-7ce693ad9169,2021-02-10,Drug Trafficking,26.221631,83.962504,"Drug Trafficking reported in Bhagalpur, Bihar. Estimated 654 incidents.",Bihar,Bhagalpur,2023,654
+d9d47a31-c923-49af-9ffe-1802cf0a65e8,2020-06-15,Domestic Violence,12.439252,85.693017,"Domestic Violence reported in Trichy, Tamil Nadu. Estimated 1393 incidents.",Tamil Nadu,Trichy,2024,1393
+894eb501-ef6f-4982-a906-63262e6263ec,2020-06-27,Cyber Crime,34.412228,68.459454,"Cyber Crime reported in Madurai, Tamil Nadu. Estimated 1601 incidents.",Tamil Nadu,Madurai,2016,1601
+1c413cba-e36c-4967-94c4-1ac2e53c18bc,2023-12-07,Domestic Violence,9.263812,71.901178,"Domestic Violence reported in Jabalpur, Madhya Pradesh. Estimated 288 incidents.",Madhya Pradesh,Jabalpur,2024,288
+adba66fb-e7f9-40f9-bbc5-1bd9ae9534fe,2024-02-02,Kidnapping,24.284805,96.757282,"Kidnapping reported in Jabalpur, Madhya Pradesh. Estimated 1143 incidents.",Madhya Pradesh,Jabalpur,2020,1143
+94d4248b-1b3f-4919-b8c8-7a3c88f423c6,2019-01-11,Drug Trafficking,34.891798,92.144261,"Drug Trafficking reported in Bangalore, Karnataka. Estimated 109 incidents.",Karnataka,Bangalore,2019,109
+52e9c12b-2d7c-4b43-816c-94b422f6d0ae,2015-11-05,Domestic Violence,33.372409,77.486929,"Domestic Violence reported in Kolkata, West Bengal. Estimated 318 incidents.",West Bengal,Kolkata,2023,318
+142c728a-d380-48ea-ada2-2ed161f85d81,2023-10-06,Fraud,30.302601,94.420506,"Fraud reported in Rohini, Delhi. Estimated 858 incidents.",Delhi,Rohini,2024,858
+fd3408f1-a738-499c-adc6-6f1cb4fd1aa3,2020-10-26,Assault,20.783814,80.567105,"Assault reported in New Delhi, Delhi. Estimated 875 incidents.",Delhi,New Delhi,2015,875
+3d98dcd8-dfee-4550-9e4b-05703ab9651d,2022-07-08,Drug Trafficking,33.82108,82.515488,"Drug Trafficking reported in New Delhi, Delhi. Estimated 1156 incidents.",Delhi,New Delhi,2021,1156
+89a10230-71b7-4a5a-9e95-c4310c87d4a9,2020-12-22,Cyber Crime,31.791176,83.952939,"Cyber Crime reported in Coimbatore, Tamil Nadu. Estimated 1659 incidents.",Tamil Nadu,Coimbatore,2015,1659
+01badcd9-eed2-4d8b-969d-44f38df982a0,2021-01-11,Fraud,29.59898,80.640212,"Fraud reported in Surat, Gujarat. Estimated 879 incidents.",Gujarat,Surat,2020,879
+fe0e9eba-f1fd-47d0-8e4c-5acb0ab63d4a,2018-04-01,Fraud,18.707788,87.426818,"Fraud reported in Jaipur, Rajasthan. Estimated 1384 incidents.",Rajasthan,Jaipur,2017,1384
+21692b4d-1c79-4069-8ea6-25825e353758,2019-12-09,Domestic Violence,20.488214,72.339516,"Domestic Violence reported in Ajmer, Rajasthan. Estimated 652 incidents.",Rajasthan,Ajmer,2015,652
+8c1f6aae-b459-4c7b-b18f-dc9aa17dfb39,2021-09-03,Cyber Crime,12.428104,89.093272,"Cyber Crime reported in Hubli, Karnataka. Estimated 178 incidents.",Karnataka,Hubli,2022,178
+5dfd2101-7f0c-4f23-996b-1dca9c535405,2017-12-21,Robbery,12.878384,77.950383,"Robbery reported in Bhavnagar, Gujarat. Estimated 299 incidents.",Gujarat,Bhavnagar,2019,299
+0b640e50-da22-4a42-bc30-1ad906556a81,2023-05-09,Drug Trafficking,10.385218,87.609835,"Drug Trafficking reported in Vadodara, Gujarat. Estimated 942 incidents.",Gujarat,Vadodara,2016,942
+3c5baef8-e01f-4138-8df1-1fcd8fe5c1ab,2019-06-11,Drug Trafficking,22.094679,71.144612,"Drug Trafficking reported in Muzaffarpur, Bihar. Estimated 76 incidents.",Bihar,Muzaffarpur,2015,76
+9b2fa606-0cef-4e65-8380-d2af29c2392d,2020-07-21,Assault,20.261669,70.265374,"Assault reported in Ajmer, Rajasthan. Estimated 1346 incidents.",Rajasthan,Ajmer,2023,1346
+c661fe9e-ad07-4562-993b-1f0766ba70e6,2020-07-20,Kidnapping,30.115134,92.720473,"Kidnapping reported in Madurai, Tamil Nadu. Estimated 1314 incidents.",Tamil Nadu,Madurai,2018,1314
+037ea0da-d61c-4a4f-857d-6884e0a1b554,2022-07-17,Drug Trafficking,34.581682,68.683743,"Drug Trafficking reported in Salem, Tamil Nadu. Estimated 803 incidents.",Tamil Nadu,Salem,2019,803
+0794a600-a7aa-439f-92f6-5daa166a60ab,2019-04-01,Domestic Violence,32.635099,72.550907,"Domestic Violence reported in Kolkata, West Bengal. Estimated 547 incidents.",West Bengal,Kolkata,2015,547
+cbce0c97-d194-42cb-904e-9b1bdd55befe,2015-10-17,Domestic Violence,25.113223,79.246018,"Domestic Violence reported in Noida, Uttar Pradesh. Estimated 670 incidents.",Uttar Pradesh,Noida,2024,670
+0b4732c0-5187-4914-baf8-a404658acf50,2016-10-09,Fraud,27.292755,94.157125,"Fraud reported in Madurai, Tamil Nadu. Estimated 188 incidents.",Tamil Nadu,Madurai,2022,188
+e2a7f06a-02bb-4109-a2a1-0e67b6250c47,2020-07-26,Fraud,16.651722,71.974579,"Fraud reported in Pune, Maharashtra. Estimated 1697 incidents.",Maharashtra,Pune,2023,1697
+4438f4b5-e09a-4f56-96ca-5478b0a2de85,2021-04-14,Cyber Crime,34.123603,88.665804,"Cyber Crime reported in Belgaum, Karnataka. Estimated 1102 incidents.",Karnataka,Belgaum,2024,1102
+343c0978-19f7-427b-b881-9b04254cbf65,2017-08-31,Domestic Violence,12.784826,96.425888,"Domestic Violence reported in Rajkot, Gujarat. Estimated 342 incidents.",Gujarat,Rajkot,2023,342
+a1142296-4627-49b4-a1f9-e1cedd547faa,2018-09-27,Robbery,9.26347,93.783692,"Robbery reported in Durgapur, West Bengal. Estimated 1245 incidents.",West Bengal,Durgapur,2023,1245
+ca099bc1-0d28-4d86-8df8-7245a2ee5656,2015-01-04,Kidnapping,28.022728,79.602644,"Kidnapping reported in Bhavnagar, Gujarat. Estimated 1832 incidents.",Gujarat,Bhavnagar,2021,1832
+2e907264-1601-48e1-a8b3-0570b42ff765,2015-04-27,Drug Trafficking,18.051884,92.841091,"Drug Trafficking reported in Ajmer, Rajasthan. Estimated 1988 incidents.",Rajasthan,Ajmer,2015,1988
+ed011ece-4813-4ca2-a7b3-9dbdcda14832,2021-08-26,Domestic Violence,30.31608,70.34018,"Domestic Violence reported in Darbhanga, Bihar. Estimated 1801 incidents.",Bihar,Darbhanga,2015,1801
+19ee5487-5171-4ca8-a4ab-8176b2b0cd5c,2022-12-20,Kidnapping,31.508661,79.844269,"Kidnapping reported in Lucknow, Uttar Pradesh. Estimated 981 incidents.",Uttar Pradesh,Lucknow,2015,981
+3b7b3587-b746-462d-9055-7785f3ebbf47,2017-06-10,Drug Trafficking,16.062821,74.257874,"Drug Trafficking reported in Nashik, Maharashtra. Estimated 714 incidents.",Maharashtra,Nashik,2018,714
+2ec5df2a-cc83-4163-83da-7293aabcd7e0,2022-05-24,Robbery,23.870119,89.756896,"Robbery reported in Rajkot, Gujarat. Estimated 955 incidents.",Gujarat,Rajkot,2022,955
+7f72ae50-fd57-4110-962f-c82cbe15bc27,2017-02-06,Robbery,10.442295,95.893148,"Robbery reported in Surat, Gujarat. Estimated 1013 incidents.",Gujarat,Surat,2020,1013
+646b44ed-d6c7-4c9a-a366-a67bbd7b9860,2021-01-24,Domestic Violence,13.762157,87.840776,"Domestic Violence reported in Asansol, West Bengal. Estimated 161 incidents.",West Bengal,Asansol,2015,161
+ac4c6911-e249-4ffa-8d1d-b580ad392707,2020-06-13,Murder,23.739774,83.121174,"Murder reported in Chennai, Tamil Nadu. Estimated 901 incidents.",Tamil Nadu,Chennai,2019,901
+540b876d-51a8-4ae2-aca4-5e757af15884,2021-12-20,Cyber Crime,11.771814,73.225961,"Cyber Crime reported in Asansol, West Bengal. Estimated 818 incidents.",West Bengal,Asansol,2018,818
+ae5505da-57b1-44ee-8d43-a7feed84e0bb,2021-12-05,Drug Trafficking,22.83371,78.124607,"Drug Trafficking reported in Hubli, Karnataka. Estimated 140 incidents.",Karnataka,Hubli,2023,140
+f45061ee-d7a5-49e2-b895-fb2039bcf90f,2021-04-26,Robbery,21.445481,70.795888,"Robbery reported in Durgapur, West Bengal. Estimated 544 incidents.",West Bengal,Durgapur,2024,544
+ddd0ef2b-e42f-4a97-aa1f-21440e03ce7e,2020-03-20,Kidnapping,31.917767,86.970512,"Kidnapping reported in Bhopal, Madhya Pradesh. Estimated 910 incidents.",Madhya Pradesh,Bhopal,2023,910
+2af9b5a6-1fa1-4723-8a84-22f045bb5d6f,2019-11-23,Cyber Crime,34.047431,85.992511,"Cyber Crime reported in Jodhpur, Rajasthan. Estimated 347 incidents.",Rajasthan,Jodhpur,2019,347
+5f6e8cbe-ba3f-44b2-b6d2-25f7ea9c1605,2020-11-26,Cyber Crime,17.265262,74.439592,"Cyber Crime reported in Vadodara, Gujarat. Estimated 116 incidents.",Gujarat,Vadodara,2022,116
+b0cb1bc2-74c9-45c3-b9c3-760b21de7d69,2024-01-30,Murder,25.270486,90.359438,"Murder reported in Bhopal, Madhya Pradesh. Estimated 1723 incidents.",Madhya Pradesh,Bhopal,2023,1723
+5e2c5674-3c08-4450-a8f0-9dda4054e68e,2016-09-26,Murder,29.865683,81.033424,"Murder reported in Bhopal, Madhya Pradesh. Estimated 1876 incidents.",Madhya Pradesh,Bhopal,2017,1876
+dcc8bef8-a0d2-4a4a-992f-8a9e55aec73b,2017-04-16,Robbery,19.151976,85.458629,"Robbery reported in Bhagalpur, Bihar. Estimated 1294 incidents.",Bihar,Bhagalpur,2021,1294
+17bf9f05-8ef4-42c0-8d9c-a505161f2ec2,2021-03-23,Robbery,12.034277,70.425537,"Robbery reported in Madurai, Tamil Nadu. Estimated 1462 incidents.",Tamil Nadu,Madurai,2020,1462
+4dd90822-7835-4e88-bd57-c4dfb9c802a4,2021-10-27,Robbery,18.429516,76.068281,"Robbery reported in Rohini, Delhi. Estimated 369 incidents.",Delhi,Rohini,2022,369
+5c98086b-1241-428f-85b7-4d20a8b9d000,2016-03-19,Fraud,32.036249,96.111673,"Fraud reported in Ujjain, Madhya Pradesh. Estimated 914 incidents.",Madhya Pradesh,Ujjain,2021,914
+55625e2e-a381-4736-8b21-4955c92fcaf4,2023-05-10,Fraud,21.324289,87.807586,"Fraud reported in Udaipur, Rajasthan. Estimated 1615 incidents.",Rajasthan,Udaipur,2023,1615
+3e13d607-9931-4971-b427-722a31fd69bf,2023-06-24,Drug Trafficking,27.426094,84.512866,"Drug Trafficking reported in Lucknow, Uttar Pradesh. Estimated 1000 incidents.",Uttar Pradesh,Lucknow,2017,1000
+f29a1866-bf93-469f-9cfc-84c360c5cb3b,2018-06-22,Domestic Violence,21.904526,78.705393,"Domestic Violence reported in Thane, Maharashtra. Estimated 159 incidents.",Maharashtra,Thane,2023,159
+b205a6c7-74d0-4957-af57-27cb01f7ec46,2016-08-04,Murder,9.521704,69.556714,"Murder reported in Surat, Gujarat. Estimated 1333 incidents.",Gujarat,Surat,2020,1333
+271e725e-06a5-4a46-a33d-a79e91d36ab9,2022-09-21,Fraud,17.909007,90.570484,"Fraud reported in Agra, Uttar Pradesh. Estimated 1676 incidents.",Uttar Pradesh,Agra,2022,1676
+cd84331d-99e9-48ee-a3d1-672767437e38,2020-05-14,Robbery,32.997529,85.792599,"Robbery reported in Jodhpur, Rajasthan. Estimated 1808 incidents.",Rajasthan,Jodhpur,2020,1808
+e93a9585-e6c0-43a1-bfdc-f7bec752e928,2016-03-02,Domestic Violence,15.568002,87.497987,"Domestic Violence reported in Asansol, West Bengal. Estimated 1671 incidents.",West Bengal,Asansol,2021,1671
+3f1d885a-841d-45ba-a04e-d42088d3a039,2022-02-07,Robbery,18.836198,82.376095,"Robbery reported in Bangalore, Karnataka. Estimated 829 incidents.",Karnataka,Bangalore,2023,829
+f04445cf-a743-4c09-aaaa-5836b5113cf4,2022-07-08,Drug Trafficking,25.391629,71.644232,"Drug Trafficking reported in Ajmer, Rajasthan. Estimated 827 incidents.",Rajasthan,Ajmer,2024,827
+9776a08e-f876-439a-92e3-91579cd776ca,2016-01-28,Robbery,29.892942,75.454566,"Robbery reported in Varanasi, Uttar Pradesh. Estimated 554 incidents.",Uttar Pradesh,Varanasi,2016,554
+2a42ac9f-b1af-436c-a48f-c10a1f02a045,2022-06-27,Assault,17.760603,83.300542,"Assault reported in Mumbai, Maharashtra. Estimated 669 incidents.",Maharashtra,Mumbai,2018,669
+adc3fad2-eac9-4f9d-b3fd-f239a32727ba,2017-02-10,Murder,18.971672,88.510892,"Murder reported in Belgaum, Karnataka. Estimated 999 incidents.",Karnataka,Belgaum,2020,999
+3d4bdaff-a1c7-4c80-9326-2f779178eb30,2024-10-19,Cyber Crime,34.635382,81.060162,"Cyber Crime reported in Durgapur, West Bengal. Estimated 715 incidents.",West Bengal,Durgapur,2021,715
+ffc2ea13-af66-48db-abe8-cf0817c22fce,2015-08-29,Domestic Violence,12.355456,94.454844,"Domestic Violence reported in Belgaum, Karnataka. Estimated 567 incidents.",Karnataka,Belgaum,2024,567
+5de1cf1a-64e1-42af-b91f-9d9abe834f38,2024-07-30,Murder,18.165683,85.974816,"Murder reported in Belgaum, Karnataka. Estimated 205 incidents.",Karnataka,Belgaum,2018,205
+f547b8d8-5117-4e11-9dac-e00a06268fd7,2020-08-21,Domestic Violence,32.562555,95.467336,"Domestic Violence reported in Thane, Maharashtra. Estimated 1386 incidents.",Maharashtra,Thane,2018,1386
+c01f77b3-7c3a-4ee9-9645-6b6c432c32c9,2015-01-09,Assault,18.178773,69.243595,"Assault reported in Gaya, Bihar. Estimated 953 incidents.",Bihar,Gaya,2018,953
+56913b23-3604-4d27-8315-61f9df4784a6,2016-09-16,Domestic Violence,22.250803,69.715257,"Domestic Violence reported in Mangalore, Karnataka. Estimated 366 incidents.",Karnataka,Mangalore,2018,366
+51726de3-689d-4247-8635-75afe9c9bd37,2019-09-07,Murder,31.265098,79.748069,"Murder reported in Kolkata, West Bengal. Estimated 1087 incidents.",West Bengal,Kolkata,2019,1087
+337306c4-ed07-4e1a-b53f-7c227c76b8c4,2018-01-24,Domestic Violence,25.182861,82.255315,"Domestic Violence reported in Kanpur, Uttar Pradesh. Estimated 1470 incidents.",Uttar Pradesh,Kanpur,2020,1470
+ddc2f209-fecd-4da5-9d6e-154361014955,2021-05-25,Cyber Crime,32.712452,78.302271,"Cyber Crime reported in Ajmer, Rajasthan. Estimated 786 incidents.",Rajasthan,Ajmer,2024,786
+3d2ce5d2-4048-4ef5-b9d6-27d6dc57a7f5,2022-01-01,Domestic Violence,20.672434,96.388156,"Domestic Violence reported in Asansol, West Bengal. Estimated 1825 incidents.",West Bengal,Asansol,2021,1825
+ec080912-858b-48ed-afad-d60981f3d799,2021-06-12,Robbery,13.139851,83.383314,"Robbery reported in Bhopal, Madhya Pradesh. Estimated 262 incidents.",Madhya Pradesh,Bhopal,2022,262
+c87e732f-58d7-4a03-80ce-44ee1febe980,2021-01-22,Robbery,33.1726,75.236449,"Robbery reported in Bhopal, Madhya Pradesh. Estimated 575 incidents.",Madhya Pradesh,Bhopal,2024,575
+10b7d888-62d3-4d1e-9dab-e17070a73725,2021-09-08,Murder,27.060888,79.945917,"Murder reported in Kanpur, Uttar Pradesh. Estimated 1478 incidents.",Uttar Pradesh,Kanpur,2018,1478
+3ef06a8f-316c-4871-92d7-81fbb85e74a7,2019-07-05,Robbery,16.473157,71.749593,"Robbery reported in New Delhi, Delhi. Estimated 586 incidents.",Delhi,New Delhi,2023,586
+09f9c8a9-82b5-471d-9a0c-c5b268cd16d5,2024-09-06,Robbery,11.294844,72.804588,"Robbery reported in New Delhi, Delhi. Estimated 1585 incidents.",Delhi,New Delhi,2021,1585
+738d976e-2e86-4a54-bda2-2852c5eeea1c,2015-11-17,Kidnapping,14.620791,95.368253,"Kidnapping reported in Jodhpur, Rajasthan. Estimated 759 incidents.",Rajasthan,Jodhpur,2021,759
+0e6ce89e-1799-4692-9e3d-85d0e800028d,2020-09-16,Murder,29.164327,68.484864,"Murder reported in Hubli, Karnataka. Estimated 1749 incidents.",Karnataka,Hubli,2020,1749
+d50defcd-fc2c-4bcf-a66e-cdf2ed7d85fa,2017-02-05,Drug Trafficking,20.409573,87.449524,"Drug Trafficking reported in Coimbatore, Tamil Nadu. Estimated 481 incidents.",Tamil Nadu,Coimbatore,2020,481
+ab56bf6e-e43c-4311-9476-eb2066e0dd61,2021-10-06,Domestic Violence,12.689778,88.28451,"Domestic Violence reported in Jaipur, Rajasthan. Estimated 1831 incidents.",Rajasthan,Jaipur,2021,1831
+0235768c-becf-45ac-b08d-efa9475c058a,2021-02-13,Cyber Crime,21.560224,72.215551,"Cyber Crime reported in Trichy, Tamil Nadu. Estimated 928 incidents.",Tamil Nadu,Trichy,2017,928
+63015a17-fd78-417e-9a8e-559911f74111,2024-12-30,Kidnapping,33.560296,78.323368,"Kidnapping reported in Belgaum, Karnataka. Estimated 1884 incidents.",Karnataka,Belgaum,2019,1884
+89d0d3fc-bc35-4aae-be03-ba5be5acfe67,2018-08-30,Murder,30.35154,79.108384,"Murder reported in Chennai, Tamil Nadu. Estimated 708 incidents.",Tamil Nadu,Chennai,2023,708
+966603de-3019-492a-b583-429efcfc4ddc,2023-03-10,Cyber Crime,29.081981,77.981057,"Cyber Crime reported in Gaya, Bihar. Estimated 1261 incidents.",Bihar,Gaya,2019,1261
+7b3d0ed9-4ed7-486e-b508-6542c5a2762b,2024-03-02,Kidnapping,31.098275,94.381061,"Kidnapping reported in Gaya, Bihar. Estimated 1828 incidents.",Bihar,Gaya,2018,1828
+b75e6a73-8864-4f19-af64-7c15d37f8d15,2021-07-14,Robbery,33.836522,81.274612,"Robbery reported in Jodhpur, Rajasthan. Estimated 1912 incidents.",Rajasthan,Jodhpur,2017,1912
+40449ef4-f4e1-4a41-a20f-a64611667fa7,2022-02-02,Robbery,18.865197,83.8476,"Robbery reported in Mysore, Karnataka. Estimated 1395 incidents.",Karnataka,Mysore,2017,1395
+502e387b-595b-4720-bb96-f7792e31620b,2023-04-06,Robbery,20.607937,79.604074,"Robbery reported in Bhavnagar, Gujarat. Estimated 98 incidents.",Gujarat,Bhavnagar,2023,98
+535cd8f6-ad94-4845-ac3a-9aea70b4eaf1,2021-08-20,Assault,33.56183,95.852575,"Assault reported in Kolkata, West Bengal. Estimated 364 incidents.",West Bengal,Kolkata,2022,364
+ffeb5170-0cad-4524-a289-00f3e46af887,2024-11-09,Kidnapping,32.92785,85.5584,"Kidnapping reported in Asansol, West Bengal. Estimated 351 incidents.",West Bengal,Asansol,2020,351
+f802bf6b-347c-4640-8a73-5853dd66f56a,2018-07-13,Drug Trafficking,17.931221,96.286999,"Drug Trafficking reported in Dwarka, Delhi. Estimated 1966 incidents.",Delhi,Dwarka,2015,1966
+91c71f8b-4eb9-4793-a2f4-b59f89ba138e,2023-08-01,Domestic Violence,12.701755,73.093597,"Domestic Violence reported in Surat, Gujarat. Estimated 1404 incidents.",Gujarat,Surat,2017,1404
+e9dde473-c4c9-4804-bbb3-7e9c3bdebc3d,2022-12-07,Robbery,10.87058,77.273768,"Robbery reported in Hubli, Karnataka. Estimated 456 incidents.",Karnataka,Hubli,2023,456
+5fd7e883-55aa-4958-9824-4a8170a76ae5,2021-06-27,Murder,25.040704,69.527747,"Murder reported in Rohini, Delhi. Estimated 1786 incidents.",Delhi,Rohini,2023,1786
+1972923a-750e-4133-8f99-15ad4e310dc3,2017-03-09,Assault,32.155745,72.965998,"Assault reported in Noida, Uttar Pradesh. Estimated 1605 incidents.",Uttar Pradesh,Noida,2019,1605
+863f99bb-1ca0-433e-a3e3-63e2dc86cac9,2023-07-05,Robbery,31.867997,89.838011,"Robbery reported in Belgaum, Karnataka. Estimated 623 incidents.",Karnataka,Belgaum,2019,623
+d648bd31-fc94-4d7b-bea8-d79ebc80e971,2024-06-02,Murder,23.229001,87.827089,"Murder reported in Kota, Rajasthan. Estimated 181 incidents.",Rajasthan,Kota,2020,181
+dd85436e-6719-4e5e-9130-b53df6fff92e,2020-12-08,Kidnapping,25.189899,81.552501,"Kidnapping reported in Vadodara, Gujarat. Estimated 952 incidents.",Gujarat,Vadodara,2019,952
+cdb2627c-19cd-460c-a63c-ffa3dab24fce,2015-03-12,Drug Trafficking,10.749124,74.803244,"Drug Trafficking reported in New Delhi, Delhi. Estimated 1131 incidents.",Delhi,New Delhi,2020,1131
+333493a7-d8dc-46b3-9f2d-dd28d18c14c7,2016-05-11,Domestic Violence,15.487286,77.482227,"Domestic Violence reported in Pune, Maharashtra. Estimated 1970 incidents.",Maharashtra,Pune,2015,1970
+65d1a17d-99c4-4b38-b07a-a4b182c55168,2023-11-09,Murder,10.515559,72.626095,"Murder reported in Asansol, West Bengal. Estimated 1378 incidents.",West Bengal,Asansol,2017,1378
+68b840b7-5a6d-4cb5-a8fc-5cf2588a25de,2019-08-31,Robbery,26.228987,72.74747,"Robbery reported in Rajkot, Gujarat. Estimated 790 incidents.",Gujarat,Rajkot,2022,790
+8cfc8c5d-e936-4865-8b2e-7bfec1e5bff9,2015-12-20,Fraud,26.080883,68.670347,"Fraud reported in Siliguri, West Bengal. Estimated 521 incidents.",West Bengal,Siliguri,2015,521
+57ed934e-d78f-43fe-9c20-fa912b0a5ab9,2018-01-29,Robbery,23.680459,79.222124,"Robbery reported in Patna, Bihar. Estimated 1985 incidents.",Bihar,Patna,2016,1985
+79565b06-c2ab-4e66-9257-6916dcfd8292,2018-03-09,Murder,14.881671,86.231721,"Murder reported in Asansol, West Bengal. Estimated 1484 incidents.",West Bengal,Asansol,2018,1484
+bfe40f32-63ed-4a77-89e4-bbaab092dc9e,2017-12-10,Murder,31.42455,93.262077,"Murder reported in Jabalpur, Madhya Pradesh. Estimated 1959 incidents.",Madhya Pradesh,Jabalpur,2015,1959
+33320178-16d2-4d02-8bc0-73a92a38249d,2019-01-05,Kidnapping,19.757183,85.301526,"Kidnapping reported in Jabalpur, Madhya Pradesh. Estimated 1836 incidents.",Madhya Pradesh,Jabalpur,2017,1836
+1f0cc33b-9dea-41c6-b211-bf6ccdb1ed23,2017-03-19,Drug Trafficking,19.88472,69.619975,"Drug Trafficking reported in Saket, Delhi. Estimated 549 incidents.",Delhi,Saket,2022,549
+0f041416-c3d0-46cb-aa0b-1e5c59457d0b,2017-03-11,Kidnapping,11.954408,72.955506,"Kidnapping reported in Nashik, Maharashtra. Estimated 1877 incidents.",Maharashtra,Nashik,2021,1877
+7a3a9c5f-deec-476b-8918-ccad906ea29d,2017-10-28,Murder,25.790018,68.698719,"Murder reported in Bangalore, Karnataka. Estimated 1811 incidents.",Karnataka,Bangalore,2015,1811
+94265f71-8469-4116-8af5-a4881f6fb83a,2017-04-02,Drug Trafficking,14.955671,93.304244,"Drug Trafficking reported in Kolkata, West Bengal. Estimated 1550 incidents.",West Bengal,Kolkata,2019,1550
+6f5057b3-a3bd-4bef-8b69-bf8aaf5be1a4,2016-08-30,Robbery,28.648993,83.074835,"Robbery reported in Kolkata, West Bengal. Estimated 1654 incidents.",West Bengal,Kolkata,2021,1654
+2f077ad8-8e12-4504-b018-c25a64c7ccb6,2016-02-16,Assault,17.044018,72.155067,"Assault reported in Gwalior, Madhya Pradesh. Estimated 1723 incidents.",Madhya Pradesh,Gwalior,2015,1723
+94cee5d0-1a3f-42a9-b09e-c09065cd82b7,2022-08-06,Fraud,12.039189,84.745424,"Fraud reported in Coimbatore, Tamil Nadu. Estimated 528 incidents.",Tamil Nadu,Coimbatore,2024,528
+b712393d-8ae0-4047-94ca-25ff1f3b17b3,2022-05-25,Assault,12.412456,91.866487,"Assault reported in Durgapur, West Bengal. Estimated 1881 incidents.",West Bengal,Durgapur,2018,1881
+fb5339a2-58ff-41c6-a68c-6f907ae621f1,2020-11-07,Fraud,9.212405,74.293637,"Fraud reported in Ujjain, Madhya Pradesh. Estimated 946 incidents.",Madhya Pradesh,Ujjain,2024,946
+f81d9576-a76d-42b5-a933-78004e67c3b9,2015-03-03,Assault,13.951391,82.026771,"Assault reported in Howrah, West Bengal. Estimated 1889 incidents.",West Bengal,Howrah,2017,1889
+e07a2d49-b7e6-4498-bb06-40586da2eee3,2024-12-07,Drug Trafficking,8.594766,76.978099,"Drug Trafficking reported in Darbhanga, Bihar. Estimated 1158 incidents.",Bihar,Darbhanga,2021,1158
+d1040c31-788f-4786-b912-0999080d012d,2022-04-23,Kidnapping,21.889471,81.119792,"Kidnapping reported in Karol Bagh, Delhi. Estimated 1000 incidents.",Delhi,Karol Bagh,2020,1000
+8ee240d1-541d-41a2-ac9c-89d99bf03afa,2015-11-20,Robbery,25.467692,78.424231,"Robbery reported in Nagpur, Maharashtra. Estimated 405 incidents.",Maharashtra,Nagpur,2016,405
+e62b0527-7374-45ed-9b49-9637de2b9af8,2019-11-02,Assault,8.120743,73.207517,"Assault reported in Kota, Rajasthan. Estimated 72 incidents.",Rajasthan,Kota,2022,72
+08e34a69-52c7-4370-9dbf-5a97d606780b,2021-02-02,Robbery,25.66689,82.963027,"Robbery reported in Surat, Gujarat. Estimated 1340 incidents.",Gujarat,Surat,2015,1340
+0ef7c0db-3020-4f7e-a42d-cce90c15c984,2023-04-02,Murder,22.705787,94.922124,"Murder reported in Bangalore, Karnataka. Estimated 1081 incidents.",Karnataka,Bangalore,2020,1081
+26031648-75c3-4c88-b328-50fe9a416dd3,2015-04-18,Murder,20.412077,80.644817,"Murder reported in Howrah, West Bengal. Estimated 240 incidents.",West Bengal,Howrah,2024,240
+cc22c169-dff1-4040-938d-6acee1fe94ab,2019-05-08,Cyber Crime,20.219023,87.844402,"Cyber Crime reported in Ajmer, Rajasthan. Estimated 469 incidents.",Rajasthan,Ajmer,2018,469
+7442736c-8c5c-4044-a262-66b6c4848ec6,2020-03-19,Murder,26.239829,73.82381,"Murder reported in Mysore, Karnataka. Estimated 1554 incidents.",Karnataka,Mysore,2020,1554
+f5377a9d-77e1-4934-81a7-5f66f5c6c05f,2021-01-16,Drug Trafficking,29.657676,77.832963,"Drug Trafficking reported in Muzaffarpur, Bihar. Estimated 478 incidents.",Bihar,Muzaffarpur,2020,478
+1f39abad-4b59-414e-9a4d-55857af6e472,2015-08-01,Kidnapping,8.367047,78.16909,"Kidnapping reported in Jaipur, Rajasthan. Estimated 196 incidents.",Rajasthan,Jaipur,2016,196
+78301b0f-1b8a-46c0-af89-aaf5faa0a46a,2020-01-15,Cyber Crime,22.914216,78.444119,"Cyber Crime reported in Surat, Gujarat. Estimated 583 incidents.",Gujarat,Surat,2021,583
+7a0b626d-5848-4430-8787-a2d03787ae4f,2015-09-15,Murder,22.780761,93.649008,"Murder reported in Thane, Maharashtra. Estimated 1083 incidents.",Maharashtra,Thane,2017,1083
+83085c98-f3d0-4132-9eb1-c81fbcabb609,2023-01-31,Robbery,22.228083,87.957222,"Robbery reported in Mysore, Karnataka. Estimated 78 incidents.",Karnataka,Mysore,2023,78
+fbf90766-079b-480d-b8b7-eb09537f5ca6,2018-12-30,Kidnapping,14.533792,82.234805,"Kidnapping reported in Darbhanga, Bihar. Estimated 1781 incidents.",Bihar,Darbhanga,2024,1781
+0bd13196-6423-451c-925e-5b13e45b75c8,2016-10-28,Assault,27.012841,78.244245,"Assault reported in Nashik, Maharashtra. Estimated 1026 incidents.",Maharashtra,Nashik,2023,1026
+236236b5-0d00-4a33-b5b8-0a5476b2d1fe,2016-04-10,Robbery,33.122461,89.504893,"Robbery reported in Mumbai, Maharashtra. Estimated 1202 incidents.",Maharashtra,Mumbai,2021,1202
+8f0ed430-99cd-449f-b653-dc97a2614043,2017-11-11,Domestic Violence,26.210633,88.862472,"Domestic Violence reported in Howrah, West Bengal. Estimated 1616 incidents.",West Bengal,Howrah,2017,1616
+0807f335-f1bd-4edb-8112-c0d1c1d227cc,2019-04-15,Murder,24.948362,86.740331,"Murder reported in Ujjain, Madhya Pradesh. Estimated 424 incidents.",Madhya Pradesh,Ujjain,2015,424
+484e6ad1-4074-42eb-b9f4-19393f31697b,2024-09-05,Fraud,10.304131,93.125523,"Fraud reported in Dwarka, Delhi. Estimated 1449 incidents.",Delhi,Dwarka,2018,1449
+60af8e70-e109-4147-801b-6750d7e068c4,2023-07-26,Drug Trafficking,30.307785,78.876607,"Drug Trafficking reported in Chennai, Tamil Nadu. Estimated 554 incidents.",Tamil Nadu,Chennai,2020,554
+296f1f70-196b-4327-a461-46da92368530,2020-01-04,Kidnapping,19.948462,84.095815,"Kidnapping reported in Bangalore, Karnataka. Estimated 211 incidents.",Karnataka,Bangalore,2021,211
+be55938a-73f6-4611-a527-40aeacd3a86c,2015-09-18,Drug Trafficking,21.19114,88.535849,"Drug Trafficking reported in Bangalore, Karnataka. Estimated 1389 incidents.",Karnataka,Bangalore,2018,1389
+636b8179-d564-43f7-ba01-e301313b68a0,2020-09-10,Robbery,31.583828,92.688628,"Robbery reported in Mumbai, Maharashtra. Estimated 1563 incidents.",Maharashtra,Mumbai,2019,1563
+f7b02e22-8473-4012-83e7-60f5b50bb4fc,2017-10-08,Cyber Crime,10.971764,96.422988,"Cyber Crime reported in Varanasi, Uttar Pradesh. Estimated 1760 incidents.",Uttar Pradesh,Varanasi,2022,1760
+312893ac-2a2d-4de5-8774-27d90da45432,2020-09-07,Domestic Violence,8.274365,88.981977,"Domestic Violence reported in Bangalore, Karnataka. Estimated 693 incidents.",Karnataka,Bangalore,2024,693
+73c5092b-acd0-479d-8f51-aaea913092b0,2021-04-04,Robbery,11.256578,77.740452,"Robbery reported in Kolkata, West Bengal. Estimated 86 incidents.",West Bengal,Kolkata,2019,86
+5cc47819-dd89-4e2d-beb7-5462d6bd0e9f,2022-01-05,Fraud,9.965806,71.355722,"Fraud reported in Karol Bagh, Delhi. Estimated 520 incidents.",Delhi,Karol Bagh,2024,520
+79b311a2-7044-470b-a348-8ad349708eee,2017-04-10,Cyber Crime,8.809804,88.90223,"Cyber Crime reported in Agra, Uttar Pradesh. Estimated 685 incidents.",Uttar Pradesh,Agra,2021,685
+89dea574-323d-4a2a-ab58-fef4e568f049,2019-10-13,Assault,10.200459,89.785211,"Assault reported in Bangalore, Karnataka. Estimated 1132 incidents.",Karnataka,Bangalore,2019,1132
+f6f33c53-dcf7-4f70-bddb-f11bcb80be46,2018-09-07,Murder,14.114163,78.717938,"Murder reported in Bangalore, Karnataka. Estimated 1686 incidents.",Karnataka,Bangalore,2023,1686
+48fdc535-b6db-4969-a423-4bfd6da5ec44,2017-10-26,Murder,8.915377,96.580707,"Murder reported in Lucknow, Uttar Pradesh. Estimated 1363 incidents.",Uttar Pradesh,Lucknow,2022,1363
+343c59c6-6a8d-4642-988f-08b47b2c2a6e,2019-03-09,Drug Trafficking,23.38989,93.554526,"Drug Trafficking reported in Lucknow, Uttar Pradesh. Estimated 848 incidents.",Uttar Pradesh,Lucknow,2022,848
+06f1f2d3-d218-46bb-8ff5-e8c1aba7f9b5,2015-09-24,Fraud,31.594239,71.219767,"Fraud reported in Hubli, Karnataka. Estimated 788 incidents.",Karnataka,Hubli,2023,788
+0f3562d7-4d0f-4a68-a93e-18c45a5aa45c,2019-06-25,Assault,19.569252,78.40329,"Assault reported in Vadodara, Gujarat. Estimated 89 incidents.",Gujarat,Vadodara,2017,89
+1057882b-f9fa-452f-b45d-63b72a37b06c,2015-11-04,Assault,23.038241,74.175049,"Assault reported in Siliguri, West Bengal. Estimated 1697 incidents.",West Bengal,Siliguri,2024,1697
+3e3b8d91-5459-46c8-8144-0df50a8b646f,2021-01-28,Assault,26.763407,69.45372,"Assault reported in Salem, Tamil Nadu. Estimated 1140 incidents.",Tamil Nadu,Salem,2021,1140
+6b6a6900-9772-41dd-9a26-78a586e2a1d3,2015-05-19,Fraud,23.90466,81.259532,"Fraud reported in Bhavnagar, Gujarat. Estimated 1435 incidents.",Gujarat,Bhavnagar,2023,1435
+1c174e1f-8e17-48b0-972f-e5a28dc47877,2016-07-20,Assault,15.639894,81.017939,"Assault reported in Rajkot, Gujarat. Estimated 1918 incidents.",Gujarat,Rajkot,2016,1918
+996e5c36-dedf-474f-9ce8-5730e2c2370e,2020-07-21,Assault,28.220308,82.125061,"Assault reported in Ajmer, Rajasthan. Estimated 1992 incidents.",Rajasthan,Ajmer,2017,1992
+a81bf3e3-11ad-4ed0-a042-609c61fb01ab,2022-02-05,Drug Trafficking,25.295524,87.84032,"Drug Trafficking reported in Saket, Delhi. Estimated 315 incidents.",Delhi,Saket,2022,315
+aaab16b4-9ea1-4feb-b208-8ce1a3699590,2016-01-17,Domestic Violence,34.38721,75.693199,"Domestic Violence reported in Bhagalpur, Bihar. Estimated 594 incidents.",Bihar,Bhagalpur,2023,594
+aeb86e8d-c34f-42b5-a459-2a779de8b4f4,2016-02-14,Murder,25.495881,68.632328,"Murder reported in Mumbai, Maharashtra. Estimated 1010 incidents.",Maharashtra,Mumbai,2015,1010
+9efee1c7-c5c7-41f3-9b3e-ff27f513c011,2023-04-04,Domestic Violence,23.897916,85.019198,"Domestic Violence reported in Bhagalpur, Bihar. Estimated 845 incidents.",Bihar,Bhagalpur,2015,845
+d9a2d9b0-e6cc-4dbc-86ef-1b2a1b31e882,2020-02-27,Murder,15.991761,95.918518,"Murder reported in Howrah, West Bengal. Estimated 1917 incidents.",West Bengal,Howrah,2022,1917
+58949686-00b7-4951-a717-1513d58cab8a,2023-11-08,Kidnapping,10.832299,95.920047,"Kidnapping reported in Bhavnagar, Gujarat. Estimated 1449 incidents.",Gujarat,Bhavnagar,2017,1449
+85cc1a5e-eef6-410c-89e5-63ae956ce436,2017-10-08,Drug Trafficking,32.685993,84.156572,"Drug Trafficking reported in Indore, Madhya Pradesh. Estimated 862 incidents.",Madhya Pradesh,Indore,2020,862
+6a581342-6ea1-4e27-8070-5b6e23544d0e,2017-03-19,Assault,23.152193,95.322831,"Assault reported in Kota, Rajasthan. Estimated 266 incidents.",Rajasthan,Kota,2018,266
+126d1cdf-7560-4d8e-be17-ee1a238316f9,2020-08-20,Murder,10.868284,85.948218,"Murder reported in Nashik, Maharashtra. Estimated 685 incidents.",Maharashtra,Nashik,2023,685
+b33f30cf-8385-4091-a4b7-75863689505a,2015-04-26,Assault,9.081415,85.347545,"Assault reported in Karol Bagh, Delhi. Estimated 168 incidents.",Delhi,Karol Bagh,2016,168
+752cd048-bf2f-4c3a-9b48-37d01684d077,2017-11-29,Domestic Violence,21.905125,72.92952,"Domestic Violence reported in Udaipur, Rajasthan. Estimated 1216 incidents.",Rajasthan,Udaipur,2023,1216
+a5bf5e30-80cf-40d2-9d7e-02be0adaddcc,2016-06-06,Domestic Violence,17.346202,68.684128,"Domestic Violence reported in Jaipur, Rajasthan. Estimated 1222 incidents.",Rajasthan,Jaipur,2021,1222
+51744baa-d988-4918-98a5-55b3c6badb1d,2015-04-27,Murder,15.119586,85.764911,"Murder reported in Madurai, Tamil Nadu. Estimated 1021 incidents.",Tamil Nadu,Madurai,2020,1021
+1e1e3e62-e4a8-40f0-8165-4e8273ad842f,2023-08-04,Kidnapping,10.819374,94.936937,"Kidnapping reported in Jabalpur, Madhya Pradesh. Estimated 1231 incidents.",Madhya Pradesh,Jabalpur,2019,1231
+81fe1085-895b-4eaa-8d6b-5a76147fb461,2023-08-10,Robbery,13.932945,86.118244,"Robbery reported in Bhagalpur, Bihar. Estimated 517 incidents.",Bihar,Bhagalpur,2021,517
+8419db11-db87-44f7-a10f-8f617cb597fc,2020-08-29,Robbery,30.201306,74.559893,"Robbery reported in Ahmedabad, Gujarat. Estimated 1950 incidents.",Gujarat,Ahmedabad,2023,1950
+306fd6bd-4909-4c97-8554-2f93957a956e,2018-06-28,Kidnapping,34.473086,71.49268,"Kidnapping reported in Thane, Maharashtra. Estimated 1749 incidents.",Maharashtra,Thane,2017,1749
+9f0a1ea3-bb36-4671-b470-362a34621220,2015-04-10,Fraud,13.303781,87.021926,"Fraud reported in Belgaum, Karnataka. Estimated 1363 incidents.",Karnataka,Belgaum,2020,1363
+205d88b4-7a63-4bb2-bc76-4aec9ac44edd,2019-03-29,Drug Trafficking,33.473554,89.619392,"Drug Trafficking reported in Ajmer, Rajasthan. Estimated 1418 incidents.",Rajasthan,Ajmer,2019,1418
+fa917ea1-648e-41ad-8e87-3ea93f9d07d1,2015-09-29,Domestic Violence,15.477777,87.727477,"Domestic Violence reported in Mysore, Karnataka. Estimated 1463 incidents.",Karnataka,Mysore,2022,1463
+f0935fa8-f5cd-4336-b0b4-d2c396561c04,2019-01-25,Assault,21.856899,75.830224,"Assault reported in Jodhpur, Rajasthan. Estimated 1641 incidents.",Rajasthan,Jodhpur,2021,1641
+5d714934-3f3b-4b04-8f27-0e036aebac74,2017-04-16,Domestic Violence,34.781322,92.226774,"Domestic Violence reported in Thane, Maharashtra. Estimated 1837 incidents.",Maharashtra,Thane,2022,1837
+02a911aa-7698-4b63-9327-7ba2735eadb7,2017-07-09,Robbery,12.255021,78.944482,"Robbery reported in Ahmedabad, Gujarat. Estimated 1403 incidents.",Gujarat,Ahmedabad,2021,1403
+4dac1b35-def1-4d2e-8455-c43f9a4f7a19,2015-05-06,Assault,28.789827,95.271711,"Assault reported in Saket, Delhi. Estimated 763 incidents.",Delhi,Saket,2024,763
+9e304021-39cf-4b76-86a2-f4244b11fb78,2024-10-08,Kidnapping,14.717655,89.180556,"Kidnapping reported in Saket, Delhi. Estimated 492 incidents.",Delhi,Saket,2023,492
+66889b9b-ab05-4240-bcb1-f586c34ee016,2023-10-30,Cyber Crime,31.28398,85.35616,"Cyber Crime reported in Durgapur, West Bengal. Estimated 1087 incidents.",West Bengal,Durgapur,2015,1087
+32008aa4-af69-406f-aed8-d04300d4e595,2017-04-27,Fraud,11.83457,71.45539,"Fraud reported in Pune, Maharashtra. Estimated 478 incidents.",Maharashtra,Pune,2018,478
+54bfdc9a-f740-48d0-bbc3-de74c016173f,2016-12-30,Robbery,14.395342,82.39773,"Robbery reported in Bangalore, Karnataka. Estimated 1383 incidents.",Karnataka,Bangalore,2015,1383

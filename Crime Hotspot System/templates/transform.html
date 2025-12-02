@@ -1,0 +1,67 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="page-card">
+<h3 class="mb-3">CSV Transformation</h3>
+<p class="text-muted">
+  Upload a raw crime CSV here. The system will normalize column names,
+  parse dates, clean latitude/longitude, drop invalid rows, and prepare
+  a clean dataset for the dashboard, lookup and forecast modules.
+</p>
+
+<form method="post" enctype="multipart/form-data" class="mb-4">
+  <div class="mb-3">
+    <label for="file" class="form-label">Choose raw CSV file</label>
+    <input class="form-control" type="file" id="file" name="file" accept=".csv" required>
+  </div>
+  <button type="submit" class="btn btn-primary">Transform &amp; Save</button>
+</form>
+
+{% if error %}
+  <div class="alert alert-danger">{{ error }}</div>
+{% endif %}
+
+{% if summary %}
+  <div class="card shadow-sm mt-3">
+    <div class="card-body">
+      <h5 class="card-title">Transformation Summary</h5>
+      <div class="row">
+        <div class="col-md-4">
+          <p><strong>Original rows:</strong> {{ summary["original_rows"] }}</p>
+        </div>
+        <div class="col-md-4">
+          <p><strong>Cleaned rows:</strong> {{ summary["cleaned_rows"] }}</p>
+        </div>
+        <div class="col-md-4">
+          <p><strong>Dropped rows:</strong> {{ summary["dropped_rows"] }}</p>
+        </div>
+      </div>
+
+      <p class="mb-1"><strong>Final columns:</strong></p>
+      <ul class="small">
+        {% for col in summary["final_columns"] %}
+        <li>{{ col }}</li>
+        {% endfor %}
+      </ul>
+
+      {% if summary["warnings"] %}
+        <p class="mb-1"><strong>Warnings:</strong></p>
+        <ul class="small text-warning">
+          {% for w in summary["warnings"] %}
+          <li>{{ w }}</li>
+          {% endfor %}
+        </ul>
+      {% endif %}
+
+      <div class="mt-3">
+        <a class="btn btn-success me-2" href="{{ url_for('dashboard') }}">
+          Go to Dashboard with Cleaned Data
+        </a>
+        <a class="btn btn-outline-secondary" href="{{ url_for('forecast') }}">
+          View Forecast
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+{% endif %}
+{% endblock %}

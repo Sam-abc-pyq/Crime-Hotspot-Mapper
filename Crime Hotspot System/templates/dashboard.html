@@ -1,0 +1,161 @@
+{% extends "base.html" %}
+{% block body_class %}{% endblock %}
+{% block content %}
+<h3 class="mb-3">Analytics Dashboard</h3>
+<script src="{{ url_for('static', filename='js/charts.js') }}"></script>
+
+<div class="row">
+  <div class="col-lg-8 mb-3">
+    <div class="card shadow-sm h-100">
+      <div class="card-body">
+        <h5 class="card-title">Crime Hotspot Map
+          {% if india_clipped %}
+            <span class="badge bg-light text-muted ms-2">Showing India-only hotspots</span>
+          {% endif %}
+        </h5>
+        <div class="map-container mt-2">
+          {{ map_html|safe }}
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-lg-4 mb-3">
+    <div class="card shadow-sm mb-3">
+      <div class="card-body">
+        <h5 class="card-title">Crime Types Distribution</h5>
+        <canvas id="typeChart"></canvas>
+      </div>
+    </div>
+
+    <div class="card shadow-sm">
+      <div class="card-body">
+        <h5 class="card-title">Hourly Distribution</h5>
+        <canvas id="hourChart"></canvas>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="row mt-4">
+  <div class="col-lg-6 mb-3">
+    <div class="card shadow-sm">
+      <div class="card-body">
+        <h5 class="card-title">Top Crime Types</h5>
+        <div class="table-responsive">
+          <table class="table table-sm align-middle">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Crime Type</th>
+                <th>Count</th>
+              </tr>
+            </thead>
+            <tbody>
+              {% for row in pattern_rows %}
+              <tr>
+                <td>{{ loop.index }}</td>
+                <td>{{ row["crime_type"] }}</td>
+                <td>{{ row["count"] }}</td>
+              </tr>
+              {% endfor %}
+              {% if pattern_rows|length == 0 %}
+              <tr><td colspan="3" class="text-muted">No data.</td></tr>
+              {% endif %}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-lg-6 mb-3">
+    <div class="card shadow-sm">
+      <div class="card-body">
+        <h5 class="card-title">Top Regions (if available)</h5>
+        <div class="table-responsive">
+          <table class="table table-sm align-middle">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Region</th>
+                <th>Count</th>
+              </tr>
+            </thead>
+            <tbody>
+              {% for row in region_rows %}
+              <tr>
+                <td>{{ loop.index }}</td>
+                <td>{{ row["region"] }}</td>
+                <td>{{ row["count"] }}</td>
+              </tr>
+              {% endfor %}
+              {% if region_rows|length == 0 %}
+              <tr><td colspan="3" class="text-muted">No region column in dataset.</td></tr>
+              {% endif %}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="d-flex justify-content-between align-items-center mt-3">
+  <a class="btn btn-outline-primary" href="{{ url_for('download_report') }}">
+    Download Summary Report (CSV)
+  </a>
+  <span class="small text-muted">Tip: Use the Forecast tab to see future trend estimates.</span>
+</div>
+
+<script>
+  const typeData = {{ type_counts|tojson }};
+  const hourData = {{ hourly|tojson }};
+  const monthlyData = {{ monthly|tojson }};
+
+  const typeLabels = Object.keys(typeData);
+  const typeValues = Object.values(typeData);
+
+  const hourLabels = Object.keys(hourData);
+  const hourValues = Object.values(hourData);
+
+  if (typeLabels.length > 0) {
+    new Chart(document.getElementById('typeChart'), {
+      type: 'bar',
+      data: {
+        labels: typeLabels,
+        datasets: [{
+          label: 'Count',
+          data: typeValues
+        }]
+      },
+      options: {
+        responsive: true,
+        plugins: { legend: { display: false } }
+      }
+    });
+  }
+
+  if (hourLabels.length > 0) {
+    new Chart(document.getElementById('hourChart'), {
+      type: 'line',
+      data: {
+        labels: hourLabels,
+        datasets: [{
+          label: 'Incidents',
+          data: hourValues,
+          fill: true,
+          tension: 0.3
+        }]
+      },
+      options: {
+        responsive: true,
+        plugins: { legend: { display: false } },
+        scales: {
+          x: { title: { display: true, text: 'Hour of Day' } }
+        }
+      }
+    });
+  }
+</script>
+{% endblock %}

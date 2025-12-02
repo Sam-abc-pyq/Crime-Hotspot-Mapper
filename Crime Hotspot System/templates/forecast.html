@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="page-card">
+<h3 class="mb-3">Crime Forecast</h3>
+<p class="text-muted">
+  Simple monthly forecast based on historical crime counts using linear regression.
+  This is for academic demonstration only, not real-world deployment.
+</p>
+
+<div class="card shadow-sm">
+  <div class="card-body">
+    <h5 class="card-title">Monthly Crime Trend &amp; Forecast</h5>
+    <canvas id="forecastChart"></canvas>
+  </div>
+</div>
+</div>
+<script>
+  const histLabels = {{ hist_labels|tojson }};
+  const histValues = {{ hist_values|tojson }};
+  const forecastLabels = {{ forecast_labels|tojson }};
+  const forecastValues = {{ forecast_values|tojson }};
+
+  const allLabels = histLabels.concat(forecastLabels);
+  const allValues = histValues.concat(forecastValues);
+
+  const historySpan = histLabels.length;
+
+  const data = {
+    labels: allLabels,
+    datasets: [
+      {
+        label: 'Historical',
+        data: allValues.map((v, idx) => idx < historySpan ? v : null),
+        borderWidth: 2,
+        tension: 0.3
+      },
+      {
+        label: 'Forecast',
+        data: allValues.map((v, idx) => idx >= historySpan ? v : null),
+        borderDash: [5, 5],
+        borderWidth: 2,
+        tension: 0.3
+      }
+    ]
+  };
+
+  new Chart(document.getElementById('forecastChart'), {
+    type: 'line',
+    data: data,
+    options: {
+      responsive: true,
+      scales: {
+        x: { title: { display: true, text: 'Month' } },
+        y: { title: { display: true, text: 'Incidents (count)' } }
+      }
+    }
+  });
+</script>
+
+{% endblock %}

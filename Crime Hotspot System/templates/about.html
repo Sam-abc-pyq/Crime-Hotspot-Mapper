@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="page-card">
+<h3 class="mb-3">About This Project</h3>
+<p>
+  <strong>CrimeHotspot AI</strong> is an academic project that demonstrates how
+  machine learning and data visualization can be used to analyze crime patterns
+  and identify potential hotspots.
+</p>
+
+<ul>
+  <li>Backend: Python, Flask, SQLite</li>
+  <li>ML: scikit-learn (KMeans + RandomForest, Linear Regression)</li>
+  <li>Visualization: Folium (maps), Chart.js (charts), Bootstrap (UI)</li>
+  <li>Data: Open crime statistics for India (NCRB / open data platforms)</li>
+</ul>
+
+<p class="text-muted small">
+  Disclaimer: This project is for learning and demonstration only. The risk
+  scores and forecasts are approximate and must not be used for real-world
+  policing or policy decisions.
+</p>
+</div>
+{% endblock %}

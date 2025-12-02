@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="page-card">
+<div class="row align-items-center mt-4">
+  <div class="col-md-7">
+    <h1 class="display-5 fw-bold mb-3">
+      Crime Pattern Prediction &amp; Hotspot Mapping System
+    </h1>
+    <p class="lead">
+      Upload India-wide crime data, visualize hotspots, discover patterns
+      and forecast future trends with machine learning.
+    </p>
+    <div class="mt-4">
+      <a class="btn btn-primary btn-lg me-2" href="{{ url_for('upload') }}">Get Started</a>
+      <a class="btn btn-outline-light btn-lg" href="{{ url_for('dashboard') }}">View Dashboard</a>
+    </div>
+  </div>
+  <div class="col-md-5 mt-4 mt-md-0">
+    <div class="hero-card p-4 shadow-sm rounded-4">
+      <h5 class="mb-3">Key Features</h5>
+      <ul class="list-unstyled small mb-0">
+        <li>• Interactive heatmaps of crime hotspots</li>
+        <li>• Pattern analysis by crime type &amp; region</li>
+        <li>• Location-based risk scoring</li>
+        <li>• Monthly crime forecasting</li>
+      </ul>
+    </div>
+  </div>
+</div>
+</div>
+{% endblock %}

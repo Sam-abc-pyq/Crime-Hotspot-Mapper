@@ -1,0 +1,194 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="page-card">
+  <div class="d-flex justify-content-between align-items-start mb-3">
+    <div>
+      <h3 class="mb-1">Help — User Guide & Troubleshooting</h3>
+      <div class="muted-small">Quickstart, recommended workflow, troubleshooting, FAQ and references.</div>
+    </div>
+    <div class="text-end">
+      <button class="btn btn-outline-secondary btn-sm" onclick="window.print()">
+        <i class="bi bi-printer"></i> Print / Save PDF
+      </button>
+    </div>
+  </div>
+
+  <hr>
+
+  <!-- Quick links -->
+  <div class="mb-3">
+    <strong>Jump to:</strong>
+    <a href="#quickstart" class="ms-2 small">Quickstart</a> ·
+    <a href="#format" class="ms-2 small">CSV format</a> ·
+    <a href="#workflow" class="ms-2 small">Recommended workflow</a> ·
+    <a href="#train" class="ms-2 small">Training</a> ·
+    <a href="#troubleshoot" class="ms-2 small">Troubleshooting</a> ·
+    <a href="#faq" class="ms-2 small">FAQ</a>
+  </div>
+
+  <!-- Accordion -->
+  <div class="accordion" id="helpAccordion">
+
+    <!-- Quickstart -->
+    <div class="accordion-item" id="quickstart">
+      <h2 class="accordion-header" id="headingOne">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+          Quickstart — get the project running
+        </button>
+      </h2>
+      <div id="collapseOne" class="accordion-collapse collapse" data-bs-parent="#helpAccordion">
+        <div class="accordion-body">
+          <ol class="small">
+            <li><strong>Install dependencies:</strong>
+              <pre class="small bg-dark text-light p-2 rounded">pip install -r requirements.txt</pre>
+            </li>
+            <li><strong>Run the app:</strong>
+              <pre class="small bg-dark text-light p-2 rounded">python app.py</pre>
+            </li>
+            <li>Open <code>http://localhost:5000</code> in your browser. Use <strong>Upload</strong> → <strong>Transform</strong> to load data.</li>
+            <li>Train model manually (once) or use Retrain → Start Background Training to build the model.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    <!-- CSV format -->
+    <div class="accordion-item" id="format">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFormat">
+          CSV format & recommended columns
+        </button>
+      </h2>
+      <div id="collapseFormat" class="accordion-collapse collapse" data-bs-parent="#helpAccordion">
+        <div class="accordion-body small">
+          <p>Required/expected columns (case-insensitive):</p>
+          <ul>
+            <li><code>date</code> — full timestamp (e.g. <code>2021-01-15 21:30:00</code>). ISO formats are accepted.</li>
+            <li><code>latitude</code>, <code>longitude</code> — numeric coordinates in decimal degrees.</li>
+            <li><code>crime_type</code> — textual label for the incident.</li>
+          </ul>
+          <p>Optional but recommended:</p>
+          <ul>
+            <li><code>state</code> or <code>region</code> for state-level aggregation and choropleth</li>
+            <li>Ensure the CSV uses UTF‑8 encoding and has a header row.</li>
+          </ul>
+          <p class="mb-0"><strong>Note:</strong> The Transform tab normalizes column names and attempts to parse common date formats.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Recommended workflow -->
+    <div class="accordion-item" id="workflow">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseWorkflow">
+          Recommended workflow (best practice)
+        </button>
+      </h2>
+      <div id="collapseWorkflow" class="accordion-collapse collapse" data-bs-parent="#helpAccordion">
+        <div class="accordion-body small">
+          <ol>
+            <li><strong>Upload</strong> your CSV (or use the sample). Validate on the Transform tab — fix column mapping if needed.</li>
+            <li><strong>Transform</strong> — use the transformation UI to ensure <code>date</code>, <code>lat</code>, <code>lon</code>, and <code>crime_type</code> are correct. Save the cleaned CSV.</li>
+            <li><strong>Retrain</strong> — open Retrain, upload the cleaned CSV or choose existing data, and start background training. Monitor logs.</li>
+            <li><strong>Dashboard</strong> — verify hotspots, type distribution and hourly patterns.</li>
+            <li><strong>Lookup</strong> — click locations on the map to get risk estimates and the most-likely crime type.</li>
+            <li><strong>Iterate</strong> — if results look off, add more data and retrain; inspect Model output in Retrain logs.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    <!-- Training -->
+    <div class="accordion-item" id="train">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTrain">
+          Training & model details
+        </button>
+      </h2>
+      <div id="collapseTrain" class="accordion-collapse collapse" data-bs-parent="#helpAccordion">
+        <div class="accordion-body small">
+          <p><strong>What trains:</strong> a KMeans spatial clustering (lat/lon) and a RandomForest classifier trained to mark 'high-risk' clusters. The trainer script: <code>train_model.py</code>.</p>
+
+          <p><strong>Where the model is saved:</strong> <code>models/crime_model.pkl</code>. The Lookup page loads this file. If it says "Model not trained", run training again.</p>
+
+          <p><strong>Background training:</strong> the Retrain page runs training in the background and streams logs. For long jobs, use the background trainer and check logs on the Retrain page.</p>
+
+          <p><strong>Tips:</strong></p>
+          <ul>
+            <li>Make sure data has enough rows and varied labels. If the trainer finds only one class, the lookup probabilities will be degenerate.</li>
+            <li>To debug training, inspect the trainer output shown in Retrain → Live trainer output.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Troubleshooting -->
+    <div class="accordion-item" id="troubleshoot">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTroubleshoot">
+          Troubleshooting (common issues)
+        </button>
+      </h2>
+      <div id="collapseTroubleshoot" class="accordion-collapse collapse" data-bs-parent="#helpAccordion">
+        <div class="accordion-body small">
+          <h6>Charts are blank</h6>
+          <p class="mb-2">Ensure CSV contains a valid <code>date</code> column and <code>crime_type</code>. Use Transform to normalize headers.</p>
+
+          <h6>Lookup always returns 0% or identical values</h6>
+          <p class="mb-2">Likely causes: the model was trained with a single class, or the model/kmeans file in <code>models/</code> is stale. Retrain on a balanced dataset and confirm <code>models/crime_model.pkl</code> was written.</p>
+
+          <h6>Heatmap shows a rectangular glow outside India</h6>
+          <p class="mb-2">Folium heat tiles are rasterized rectangles by default. The app uses India clipping on visual layers (choropleth) or an advanced JS mask to limit heatmap pixels to India. See the advanced section (contact me to enable JS clipping).</p>
+
+          <h6>Upload errors</h6>
+          <p class="mb-0">Check file encoding and that your CSV has a header row. Keep file sizes reasonable for browser upload (use aggregated CSVs for country-wide visualizations).</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- FAQ -->
+    <div class="accordion-item" id="faq">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFAQ">
+          FAQ
+        </button>
+      </h2>
+      <div id="collapseFAQ" class="accordion-collapse collapse" data-bs-parent="#helpAccordion">
+        <div class="accordion-body small">
+          <p><strong>Q:</strong> Can I export charts or the map?<br>
+            <strong>A:</strong> Charts can be exported by right-clicking or adding client-side export code; maps can be exported as HTML snapshots.</p>
+
+          <p><strong>Q:</strong> Can the model run on a schedule?<br>
+            <strong>A:</strong> Yes — a scheduler (cron, RQ) can trigger retraining..</p>
+
+          <p><strong>Q:</strong> Will this scale to very large datasets?<br>
+            <strong>A:</strong> For millions of rows, use server-side aggregation, Postgres (PostGIS), and a job queue for model training. The current app is ready for moderate datasets.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Advanced & Contact -->
+    <div class="accordion-item" id="advanced">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseAdvanced">
+          Advanced: masking, exports & enhancements
+        </button>
+      </h2>
+      <div id="collapseAdvanced" class="accordion-collapse collapse" data-bs-parent="#helpAccordion">
+        <div class="accordion-body small">
+          <p><strong>India-only softened heatmap:</strong> Achievable via a client-side Leaflet mask that clips the heat tiles to the India polygon. This requires a small JS snippet (Leaflet.heat + TileLayer.Mask).</p>
+
+          <p><strong>Improved forecasting:</strong> Swap the lightweight linear trend for Prophet/ARIMA for better multi‑season forecasting. Needs longer historical series.</p>
+
+         
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <hr class="my-4">
+
+
+{% endblock %}

@@ -1,0 +1,249 @@
+/* Layout: full-height with footer at bottom */
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #0f172a;
+}
+
+/* Background gradient asset */
+.bg-gradient {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background: radial-gradient(circle at top left, #172554 0, transparent 50%),
+              radial-gradient(circle at bottom right, #1d4ed8 0, transparent 50%),
+              linear-gradient(135deg, #0f172a, #020617);
+  animation: gradientMove 18s ease-in-out infinite alternate;
+}
+
+/* Blur panel effect behind navbar/main/footer */
+.nav-blur,
+.app-main,
+.footer {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* Centering for non-dashboard pages */
+.page-centered .app-main {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* Card container used on most pages */
+.page-card {
+  width: 100%;
+  max-width: 900px;
+  background: rgba(248, 250, 252, 0.96);
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.35);
+  border: 1px solid rgba(148, 163, 184, 0.4);
+}
+
+/* Dashboard uses multiple cards, so smaller radius */
+.card {
+  background: rgba(248, 250, 252, 0.96);
+  border-radius: 0.9rem;
+  border: 1px solid rgba(148, 163, 184, 0.5);
+}
+
+.card-title {
+  color: #0f172a;
+  font-weight: 600;
+}
+
+.navbar {
+  background: rgba(15, 23, 42, 0.85) !important;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.4);
+}
+
+.navbar-brand {
+  font-weight: 700;
+}
+
+.nav-link {
+  font-size: 0.95rem;
+}
+
+.nav-link.active,
+.nav-link:hover {
+  color: #bfdbfe !important;
+}
+
+/* Map container */
+.map-container {
+  height: 500px;
+}
+
+.map-container iframe {
+  width: 100%;
+  height: 100%;
+  border-radius: 0.75rem;
+  border: none;
+}
+
+/* Tables */
+.table {
+  color: #0f172a;
+}
+
+/* Footer */
+.footer {
+  flex-shrink: 0;
+  background: rgba(10, 15, 25, 0.95); /* darker, solid */
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+  color: #f1f5f9; /* MUCH brighter */
+  font-size: 0.9rem;
+  padding: 1rem 0;
+}
+
+.footer span {
+  color: #f8fafc !important; /* pure bright white */
+  letter-spacing: 0.3px;
+  text-shadow: 0 0 4px rgba(255, 255, 255, 0.35);
+}
+
+
+/* Main must be allowed to grow */
+.app-main {
+  flex: 1 0 auto;
+}
+
+/* Small helper */
+.muted-small {
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+
+/* Animated background keyframes */
+@keyframes gradientMove {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  100% {
+    transform: translate3d(-20px, 20px, 0) scale(1.05);
+  }
+}
+
+/* Hamburger dropdown smoothing */
+.navbar-collapse {
+  transition: 0.35s ease-in-out;
+}
+
+.nav-link {
+  padding: 10px 15px;
+  border-radius: 6px;
+  transition: 0.2s;
+}
+
+/* Hover glow */
+.nav-link:hover,
+.nav-link.active {
+  background: rgba(255,255,255,0.14);
+  color: #fff !important;
+}
+
+/* Mobile dropdown spacing */
+.navbar-nav {
+  padding-block: 10px;
+}
+
+@media(max-width: 768px) {
+  .navbar-nav .nav-link {
+    font-size: 1rem;
+    padding-block: 12px;
+  }
+}
+
+.navbar-dark .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(255,255,255,0.9)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+/* ----------------------------
+ ANIMATED HAMBURGER ICON
+ ----------------------------*/
+.toggle-btn {
+  width: 40px;
+  height: 32px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 6px 4px;
+}
+
+.toggle-btn div {
+  background: #fff;
+  height: 3px;
+  border-radius: 3px;
+  transition: 0.35s ease;
+}
+
+/* Transform to "X" when menu is open */
+.toggle-btn.open .bar1 {
+  transform: translateY(9px) rotate(45deg);
+}
+.toggle-btn.open .bar2 {
+  opacity: 0;
+}
+.toggle-btn.open .bar3 {
+  transform: translateY(-9px) rotate(-45deg);
+}
+
+/* Sidebar / offcanvas look */
+.sidebar-offcanvas {
+  width: 260px;
+  background: rgba(15, 23, 42, 0.98);
+  border-right: 1px solid rgba(148, 163, 184, 0.35);
+}
+
+.sidebar-offcanvas .offcanvas-title {
+  font-weight: 600;
+}
+
+.sidebar-offcanvas .nav-link {
+  color: #e5e7eb;
+  padding: 0.6rem 0.4rem;
+  border-radius: 0.5rem;
+}
+
+.sidebar-offcanvas .nav-link:hover {
+  background: rgba(148, 163, 184, 0.25);
+  color: #fff;
+}
+
+/* Animated hamburger (reuse what we had, in case it’s not there) */
+.toggle-btn {
+  width: 40px;
+  height: 32px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 6px 4px;
+}
+
+.toggle-btn div {
+  background: #fff;
+  height: 3px;
+  border-radius: 3px;
+  transition: 0.35s ease;
+}
+
+.toggle-btn.open .bar1 {
+  transform: translateY(9px) rotate(45deg);
+}
+.toggle-btn.open .bar2 {
+  opacity: 0;
+}
+.toggle-btn.open .bar3 {
+  transform: translateY(-9px) rotate(-45deg);
+}

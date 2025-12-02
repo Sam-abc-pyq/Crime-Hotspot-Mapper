@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Crime Hotspot Intelligence</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    >
+    <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""
+  />
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""
+  ></script>
+
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='css/styles.css') }}"
+    >
+
+    <!-- Chart.js should be here so pages can use it -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.3.0/dist/chart.umd.min.js"></script>
+  </head>
+  {# default body has 'page-centered' so all pages are centered unless overridden #}
+  <body class="{% block body_class %}page-centered{% endblock %}">
+    <!-- Background animated gradient -->
+    <div class="bg-gradient"></div>
+
+<nav class="navbar navbar-dark nav-blur py-2">
+  <div class="container-fluid">
+
+    <a class="navbar-brand fw-bold" href="{{ url_for('index') }}">
+      CrimeHotspot AI
+    </a>
+
+    <!-- Animated hamburger toggles sidebar -->
+    <button class="navbar-toggler toggle-btn shadow-none border-0"
+            type="button"
+            data-bs-toggle="offcanvas"
+            data-bs-target="#sidebarMenu"
+            aria-controls="sidebarMenu"
+            aria-label="Toggle navigation">
+      <div class="bar1"></div>
+      <div class="bar2"></div>
+      <div class="bar3"></div>
+    </button>
+
+  </div>
+</nav>
+
+<!-- Sidebar / Offcanvas -->
+<div class="offcanvas offcanvas-start sidebar-offcanvas text-bg-dark"
+     tabindex="-1"
+     id="sidebarMenu"
+     aria-labelledby="sidebarMenuLabel">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title" id="sidebarMenuLabel">Navigation</h5>
+    <button type="button" class="btn-close btn-close-white"
+            data-bs-dismiss="offcanvas"
+            aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body">
+    <ul class="navbar-nav gap-1">
+
+      <li class="nav-item">
+        <a class="nav-link" href="{{ url_for('upload') }}">Upload CSV</a>
+      </li>
+
+      <li class="nav-item">
+        <a class="nav-link" href="{{ url_for('transform') }}">Transform</a>
+      </li>
+
+      <li class="nav-item">
+        <a class="nav-link" href="{{ url_for('dashboard') }}">Dashboard</a>
+      </li>
+
+      <li class="nav-item">
+        <a class="nav-link" href="{{ url_for('lookup') }}">Lookup</a>
+      </li>
+
+      <li class="nav-item">
+        <a class="nav-link" href="{{ url_for('retrain') }}">Retrain / Train Model</a>
+      </li>
+
+      <li class="nav-item">
+        <a class="nav-link" href="{{ url_for('forecast') }}">Forecast</a>
+      </li>
+
+      <li class="nav-item">
+        <a class="nav-link" href="{{ url_for('about') }}">About</a>
+      </li>
+
+      <li class="nav-item">
+        <a class="nav-link" href="{{ url_for('help_page') }}">Help</a>
+      </li>
+
+    </ul>
+  </div>
+</div>
+
+
+    <main class="container app-main my-4">
+      {% block content %}{% endblock %}
+    </main>
+
+    <footer class="footer mt-auto py-3">
+      <div class="container text-center text-muted small">
+        <span>
+          CrimeHotspot AI · Academic Project · Flask · ML · Folium
+        </span>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const btn = document.querySelector(".toggle-btn");
+        const sidebar = document.getElementById("sidebarMenu");
+        if (!btn || !sidebar) return;
+
+        // Use Bootstrap offcanvas events to toggle animation
+        sidebar.addEventListener("show.bs.offcanvas", () => {
+          btn.classList.add("open");
+        });
+
+        sidebar.addEventListener("hide.bs.offcanvas", () => {
+          btn.classList.remove("open");
+        });
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,33 @@
+incident_id,date,crime_type,state,latitude,longitude,description
+1,2021-01-15 21:30:00,Theft,Maharashtra,19.0760,72.8777,Phone snatched near railway station
+2,2021-01-18 18:10:00,Assault,Delhi,28.7041,77.1025,Street fight reported in market area
+3,2021-02-05 02:45:00,Burglary,Karnataka,12.9716,77.5946,House break-in during night
+4,2021-02-20 20:15:00,Robbery,Tamil Nadu,13.0827,80.2707,Gold chain snatching incident
+5,2021-03-03 13:00:00,Theft,West Bengal,22.5726,88.3639,Wallet stolen on public bus
+6,2021-03-12 23:40:00,Assault,Uttar Pradesh,26.8467,80.9462,Fight outside shopping complex
+7,2021-04-09 19:25:00,Rioting,Delhi,28.7041,77.1025,Group violence near protest site
+8,2021-04-21 08:15:00,Robbery,Maharashtra,18.5204,73.8567,Bank robbery attempt foiled
+9,2021-05-02 16:30:00,Theft,Gujarat,23.0225,72.5714,Bike theft from parking lot
+10,2021-05-17 03:10:00,Burglary,Kerala,10.8505,76.2711,Shop break-in reported
+11,2021-06-11 21:45:00,Assault,Rajasthan,26.9124,75.7873,Assault during local festival
+12,2021-06-25 11:05:00,Theft,Telangana,17.3850,78.4867,Laptop stolen from office
+13,2021-07-04 22:20:00,Robbery,Bihar,25.0961,85.3131,Highway robbery of truck
+14,2021-07-19 07:30:00,Theft,Madhya Pradesh,22.9734,78.6569,Pickpocketing at bus stop
+15,2021-08-13 18:55:00,Assault,Punjab,31.1471,75.3412,Bar fight reported
+16,2021-09-01 10:20:00,Theft,Tamil Nadu,11.0168,76.9558,Vehicle parts stolen
+17,2021-10-09 21:05:00,Burglary,West Bengal,22.9868,87.8550,Warehouse burglary
+18,2021-11-16 19:50:00,Robbery,Uttar Pradesh,27.1767,78.0081,Robbery near tourist spot
+19,2021-12-05 23:15:00,Assault,Karnataka,15.3173,75.7139,Road rage incident
+20,2021-12-22 17:40:00,Theft,Maharashtra,19.2183,72.9781,Handbag stolen in mall
+21,2022-01-14 14:30:00,Theft,Delhi,28.5355,77.3910,Jewelry theft at home
+22,2022-02-11 20:00:00,Assault,Maharashtra,19.0760,72.8777,Assault in parking lot
+23,2022-03-08 09:15:00,Burglary,Kerala,10.8505,76.2711,Office break-in reported
+24,2022-04-22 18:45:00,Robbery,Tamil Nadu,13.0827,80.2707,Street robbery incident
+25,2022-05-30 12:00:00,Theft,Gujarat,23.0225,72.5714,Theft at marketplace
+26,2022-06-15 22:30:00,Assault,Uttar Pradesh,26.8467,80.9462,Assault outside nightclub
+27,2022-07-19 16:20:00,Rioting,Delhi,28.7041,77.1025,Civil unrest in neighborhood
+28,2022-08-25 07:50:00,Robbery,Maharashtra,18.5204,73.8567,ATM robbery attempt
+29,2022-09-14 15:10:00,Theft,Bihar,25.0961,85.3131,Theft from parked vehicle
+30,2022-10-03 01:30:00,Burglary,Rajasthan,26.9124,75.7873,Home burglary at night
+31,2022-11-21 20:40:00,Assault,Punjab,31.1471,75.3412,Assault in public park
+32,2022-12-12 11:55:00,Theft,Tamil Nadu,11.0168,76.9558,Theft at train station
